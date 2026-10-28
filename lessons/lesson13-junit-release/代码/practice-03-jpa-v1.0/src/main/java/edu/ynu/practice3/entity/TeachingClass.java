@@ -1,0 +1,3 @@
+package edu.ynu.practice3.entity;
+import jakarta.persistence.*;
+@Entity @Table(name="teaching_classes") public class TeachingClass { @Id @Column(length=20) private String id; @ManyToOne(optional=false,fetch=FetchType.LAZY) private Course course; @ManyToOne(optional=false,fetch=FetchType.LAZY) private AcademicTerm term; @Column(nullable=false) private int capacity; protected TeachingClass(){} public TeachingClass(String id,Course c,AcademicTerm t,int capacity){this.id=id;this.course=c;this.term=t;this.capacity=capacity;} public String getId(){return id;} public int getCapacity(){return capacity;} public Course getCourse(){return course;} }

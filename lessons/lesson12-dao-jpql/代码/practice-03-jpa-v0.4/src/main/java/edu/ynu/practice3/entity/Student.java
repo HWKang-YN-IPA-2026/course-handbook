@@ -1,0 +1,3 @@
+package edu.ynu.practice3.entity;
+import jakarta.persistence.*;
+@Entity @Table(name="students") public class Student { @Id @Column(name="student_no",length=20) private String studentNo; @Column(nullable=false,length=80) private String name; @Column(nullable=false) private boolean active=true; @ManyToOne(optional=false,fetch=FetchType.LAZY) private School school; protected Student(){} public Student(String no,String name,School school){this.studentNo=no;this.name=name;this.school=school;} public String getStudentNo(){return studentNo;} public String getName(){return name;} public School getSchool(){return school;} public boolean isActive(){return active;} public void rename(String n){name=n;} }

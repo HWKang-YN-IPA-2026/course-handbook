@@ -1,0 +1,3 @@
+package edu.ynu.practice3.entity;
+import jakarta.persistence.*;
+@Entity @Table(name="enrollments",uniqueConstraints=@UniqueConstraint(columnNames={"student_no","teaching_class_id"})) public class Enrollment { @Id @GeneratedValue(strategy=GenerationType.IDENTITY) private Long id; @ManyToOne(optional=false,fetch=FetchType.LAZY) @JoinColumn(name="student_no") private Student student; @ManyToOne(optional=false,fetch=FetchType.LAZY) @JoinColumn(name="teaching_class_id") private TeachingClass teachingClass; @Column(nullable=false) private String status="ENROLLED"; protected Enrollment(){} public Enrollment(Student s,TeachingClass t){student=s;teachingClass=t;} public Long getId(){return id;} }

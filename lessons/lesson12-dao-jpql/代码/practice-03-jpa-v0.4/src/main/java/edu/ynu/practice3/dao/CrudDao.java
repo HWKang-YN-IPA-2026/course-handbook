@@ -1,0 +1,1 @@
+package edu.ynu.practice3.dao; import java.util.*; public interface CrudDao<T,ID>{T save(T e);Optional<T> find(ID id);List<T> findAll();void delete(T e);}

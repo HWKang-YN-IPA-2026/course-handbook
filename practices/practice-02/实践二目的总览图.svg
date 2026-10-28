@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">实践二的目的</title>
+  <desc id="desc">将实践一能运行的个人项目，经过可重复构建、可追踪协作、可评审发布三个阶段，转化为可交接、可验证、可恢复、可发布的团队工程。</desc>
+  <defs>
+    <filter id="shadow" x="-10%" y="-15%" width="120%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#17243a" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#c04c68"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#fbfaf8"/>
+  <rect x="0" y="0" width="22" height="900" fill="#c04c68"/>
+
+  <text x="92" y="90" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="52" font-weight="700" fill="#23324a">实践二的目的</text>
+  <text x="92" y="142" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="25" fill="#6b7280">不增加业务功能，而是改变项目被团队接手、修改和交付的方式</text>
+
+  <g filter="url(#shadow)">
+    <rect x="92" y="225" width="280" height="340" rx="22" fill="#23324a"/>
+    <rect x="122" y="256" width="86" height="34" rx="17" fill="#c04c68"/>
+    <text x="165" y="280" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#ffffff">输入</text>
+    <text x="122" y="345" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="31" font-weight="700" fill="#ffffff">实践一项目</text>
+    <text x="122" y="395" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="23" fill="#dbe4f1">原负责人能够运行</text>
+    <line x1="122" y1="432" x2="326" y2="432" stroke="#718096" stroke-width="2"/>
+    <text x="122" y="475" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" fill="#f4dce3">但接手依赖口头说明</text>
+    <text x="122" y="513" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" fill="#f4dce3">修改与发布缺少证据</text>
+  </g>
+
+  <line x1="392" y1="395" x2="468" y2="395" stroke="#c04c68" stroke-width="6" marker-end="url(#arrow)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="496" y="205" width="650" height="380" rx="24" fill="#ffffff" stroke="#ead6dc" stroke-width="2"/>
+    <text x="821" y="259" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#23324a">三次课完成一次工程化转换</text>
+
+    <rect x="532" y="300" width="174" height="214" rx="18" fill="#f7ecef"/>
+    <circle cx="568" cy="340" r="22" fill="#c04c68"/>
+    <text x="568" y="348" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">07</text>
+    <text x="548" y="393" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#23324a">可重复构建</text>
+    <text x="548" y="432" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#525f73">岗位交接</text>
+    <text x="548" y="464" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#525f73">Maven基线</text>
+    <text x="548" y="496" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#525f73">同伴复现</text>
+
+    <line x1="717" y1="407" x2="750" y2="407" stroke="#c04c68" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <rect x="766" y="300" width="174" height="214" rx="18" fill="#f4f1f2"/>
+    <circle cx="802" cy="340" r="22" fill="#c04c68"/>
+    <text x="802" y="348" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">08</text>
+    <text x="782" y="393" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#23324a">可追踪协作</text>
+    <text x="782" y="432" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#525f73">Issue与分支</text>
+    <text x="782" y="464" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#525f73">原子Commit</text>
+    <text x="782" y="496" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#525f73">安全同步</text>
+
+    <line x1="951" y1="407" x2="984" y2="407" stroke="#c04c68" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <rect x="1000" y="300" width="110" height="214" rx="18" fill="#e7f2ee"/>
+    <circle cx="1036" cy="340" r="22" fill="#2f826c"/>
+    <text x="1036" y="348" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">09</text>
+    <text x="1017" y="390" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#23324a">评审</text>
+    <text x="1017" y="425" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#23324a">恢复</text>
+    <text x="1017" y="460" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#23324a">发布</text>
+    <text x="1017" y="496" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#40685d">PR · 回归</text>
+  </g>
+
+  <line x1="1166" y1="395" x2="1242" y2="395" stroke="#c04c68" stroke-width="6" marker-end="url(#arrow)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="1270" y="225" width="244" height="340" rx="22" fill="#2f826c"/>
+    <rect x="1300" y="256" width="86" height="34" rx="17" fill="#ffffff" fill-opacity="0.2"/>
+    <text x="1343" y="280" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#ffffff">输出</text>
+    <text x="1300" y="345" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#ffffff">团队工程</text>
+    <text x="1300" y="399" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" fill="#e7f6f1">别人能够接手</text>
+    <text x="1300" y="438" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" fill="#e7f6f1">过程能够追踪</text>
+    <text x="1300" y="477" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" fill="#e7f6f1">失败能够恢复</text>
+    <text x="1300" y="516" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" fill="#e7f6f1">版本能够发布</text>
+  </g>
+
+  <rect x="92" y="650" width="1422" height="146" rx="22" fill="#f1e6e9"/>
+  <text x="126" y="704" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#23324a">判断是否真正完成：不用“我做过”作证明，而用仓库中的事实回答</text>
+  <text x="126" y="754" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="23" fill="#4b5563">干净环境能否构建？每次修改能否追到 Issue、Commit 与 PR？冲突恢复后测试是否通过？Release 与标签是否指向同一 Commit？</text>
+
+  <text x="1512" y="854" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#8a9099">实践二｜团队协作、构建与发布</text>
+</svg>

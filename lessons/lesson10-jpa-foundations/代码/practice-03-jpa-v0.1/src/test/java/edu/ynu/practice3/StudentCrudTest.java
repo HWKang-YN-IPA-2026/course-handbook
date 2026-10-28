@@ -1,0 +1,6 @@
+package edu.ynu.practice3;
+import edu.ynu.practice3.config.*; import edu.ynu.practice3.entity.*; import jakarta.persistence.*; import org.junit.jupiter.api.*; import static org.junit.jupiter.api.Assertions.*;
+class StudentCrudTest { static JpaFactory f; @BeforeAll static void open(){f=new JpaFactory();} @AfterAll static void close(){f.close();}
+ @Test void createReadUpdateDelete(){try(EntityManager em=f.create()){em.getTransaction().begin();em.persist(new Student("S001","张三"));em.getTransaction().commit();assertEquals("张三",em.find(Student.class,"S001").getName());em.getTransaction().begin();em.find(Student.class,"S001").rename("张三丰");em.getTransaction().commit();assertEquals("张三丰",em.find(Student.class,"S001").getName());em.getTransaction().begin();em.remove(em.find(Student.class,"S001"));em.getTransaction().commit();assertNull(em.find(Student.class,"S001"));}}
+ @Test void rollbackDoesNotPersist(){try(EntityManager em=f.create()){em.getTransaction().begin();em.persist(new Student("S002","待回滚"));em.getTransaction().rollback();assertNull(em.find(Student.class,"S002"));}}
+}

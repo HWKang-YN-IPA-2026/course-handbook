@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">实践三的目的</title>
+  <desc id="desc">在保持业务规则不变的前提下，将可协作的JDBC项目重构为对象关系可映射、数据访问可复用、行为可测试、版本可发布的JPA持久化系统。</desc>
+  <defs>
+    <filter id="shadow" x="-10%" y="-15%" width="120%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#17243a" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#c04c68"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#fbfaf8"/>
+  <rect x="0" y="0" width="22" height="900" fill="#c04c68"/>
+
+  <text x="92" y="90" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="52" font-weight="700" fill="#23324a">实践三的目的</text>
+  <text x="92" y="142" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="25" fill="#6b7280">保持业务规则不变，用可验证的重构替换分散的JDBC持久化实现</text>
+
+  <g filter="url(#shadow)">
+    <rect x="92" y="225" width="280" height="340" rx="22" fill="#23324a"/>
+    <rect x="122" y="256" width="86" height="34" rx="17" fill="#c04c68"/>
+    <text x="165" y="280" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#ffffff">输入</text>
+    <text x="122" y="345" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#ffffff">JDBC基线</text>
+    <text x="122" y="394" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" fill="#dbe4f1">业务已经可以运行</text>
+    <line x1="122" y1="432" x2="326" y2="432" stroke="#718096" stroke-width="2"/>
+    <text x="122" y="472" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#f4dce3">对象转换分散</text>
+    <text x="122" y="506" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#f4dce3">事务与查询重复</text>
+    <text x="122" y="540" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#f4dce3">边界和回归缺少证明</text>
+  </g>
+
+  <line x1="392" y1="395" x2="454" y2="395" stroke="#c04c68" stroke-width="6" marker-end="url(#arrow)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="482" y="205" width="672" height="380" rx="24" fill="#ffffff" stroke="#ead6dc" stroke-width="2"/>
+    <text x="818" y="259" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#23324a">四次课完成一次持久化重构</text>
+
+    <rect x="518" y="300" width="130" height="214" rx="18" fill="#f7ecef"/>
+    <circle cx="554" cy="339" r="22" fill="#c04c68"/><text x="554" y="347" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">10</text>
+    <text x="536" y="393" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#23324a">实体</text>
+    <text x="536" y="426" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#23324a">生命周期</text>
+    <text x="536" y="476" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#596579">对象可持久化</text>
+
+    <line x1="655" y1="407" x2="675" y2="407" stroke="#c04c68" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <rect x="688" y="300" width="130" height="214" rx="18" fill="#f4f1f2"/>
+    <circle cx="724" cy="339" r="22" fill="#c04c68"/><text x="724" y="347" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">11</text>
+    <text x="706" y="393" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#23324a">关系</text>
+    <text x="706" y="426" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#23324a">边界</text>
+    <text x="706" y="476" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#596579">对象图可解释</text>
+
+    <line x1="825" y1="407" x2="845" y2="407" stroke="#c04c68" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <rect x="858" y="300" width="130" height="214" rx="18" fill="#f7ecef"/>
+    <circle cx="894" cy="339" r="22" fill="#c04c68"/><text x="894" y="347" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">12</text>
+    <text x="876" y="393" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#23324a">DAO</text>
+    <text x="876" y="426" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#23324a">JPQL</text>
+    <text x="876" y="476" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#596579">访问可复用</text>
+
+    <line x1="995" y1="407" x2="1015" y2="407" stroke="#2f826c" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <rect x="1028" y="300" width="90" height="214" rx="18" fill="#e7f2ee"/>
+    <circle cx="1064" cy="339" r="22" fill="#2f826c"/><text x="1064" y="347" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">13</text>
+    <text x="1046" y="393" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#23324a">测试</text>
+    <text x="1046" y="426" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#23324a">发布</text>
+    <text x="1046" y="476" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" fill="#40685d">回归证明</text>
+  </g>
+
+  <line x1="1174" y1="395" x2="1242" y2="395" stroke="#c04c68" stroke-width="6" marker-end="url(#arrow)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="1270" y="225" width="244" height="340" rx="22" fill="#2f826c"/>
+    <rect x="1300" y="256" width="86" height="34" rx="17" fill="#ffffff" fill-opacity="0.2"/>
+    <text x="1343" y="280" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#ffffff">输出</text>
+    <text x="1300" y="345" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="28" font-weight="700" fill="#ffffff">JPA版本</text>
+    <text x="1300" y="397" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" fill="#e7f6f1">映射能够解释</text>
+    <text x="1300" y="434" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" fill="#e7f6f1">查询能够复用</text>
+    <text x="1300" y="471" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" fill="#e7f6f1">测试能够隔离</text>
+    <text x="1300" y="508" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" fill="#e7f6f1">重构能够发布</text>
+  </g>
+
+  <rect x="92" y="650" width="1422" height="146" rx="22" fill="#f1e6e9"/>
+  <text x="126" y="704" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#23324a">判断是否真正完成：技术实现已经替换，但既有业务语义和数据库事实不能改变</text>
+  <text x="126" y="754" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="23" fill="#4b5563">关系映射是否正确？事务失败能否回滚？JPQL是否参数化？测试是否独立重复运行？新实现与全部旧场景是否同时通过？</text>
+
+  <text x="1512" y="854" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#8a9099">实践三｜JPA映射、DAO重构与JUnit验证</text>
+</svg>

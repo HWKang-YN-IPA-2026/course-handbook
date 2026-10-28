@@ -13,6 +13,15 @@
 - [第04次课教师演示：SQL数据操作](lessons/lesson04-sql-data-operations/README.md)
 - [第05次课教师演示：连接查询与JDBC](lessons/lesson05-jdbc-evolution/README.md)
 - [第06次课：发布验收](lessons/lesson06-release-acceptance/README.md)
+- [实践二：从可运行项目到可发布协作版本](practices/practice-02/README.md)
+- [第07次课：岗位接手与Maven可重复构建](lessons/lesson07-maven-handover/README.md)
+- [第08次课：配置基线与可追踪变更](lessons/lesson08-git-configuration/README.md)
+- [第09次课：评审、冲突恢复与发布](lessons/lesson09-collaboration-release/README.md)
+- [实践三：用户登录系统JPA与JUnit](practices/practice-03/README.md)
+- [第10次课：JPA基础与实体生命周期](lessons/lesson10-jpa-foundations/README.md)
+- [第11次课：JPA关系映射与边界](lessons/lesson11-jpa-relations/README.md)
+- [第12次课：DAO重构与JPQL](lessons/lesson12-dao-jpql/README.md)
+- [第13次课：JUnit验证与实践三发布](lessons/lesson13-junit-release/README.md)
 
 ## 课程项目
 
