@@ -1,0 +1,1 @@
+package edu.ynu.practice4.entity; import jakarta.persistence.*; @Entity @Table(name="schools") public class School{@Id @Column(length=20) private String code;@Column(nullable=false,length=80)private String name;protected School(){}public School(String c,String n){code=c;name=n;}public String getCode(){return code;}public String getName(){return name;}}

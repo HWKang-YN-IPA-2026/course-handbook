@@ -1,0 +1,1 @@
+<template><main><h1>选课系统</h1><nav><RouterLink to="/login">登录</RouterLink><RouterLink to="/courses">课程</RouterLink><RouterLink to="/my-enrollments">我的选课</RouterLink></nav><RouterView/></main></template>

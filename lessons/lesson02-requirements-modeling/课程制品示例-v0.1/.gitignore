@@ -1,0 +1,9 @@
+.idea/
+*.iml
+out/
+target/
+.DS_Store
+*.class
+.env
+application-local.properties
+

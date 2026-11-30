@@ -1,0 +1,1 @@
+export function validateLogin(no){return /^S\d{3,}$/.test(no)?'':'学号格式应为S加至少3位数字'}

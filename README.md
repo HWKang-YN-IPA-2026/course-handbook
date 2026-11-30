@@ -25,6 +25,16 @@
 
 ## 课程项目
 
+## 最新教学材料（2026-11-30）
+
+- [实践四](practices/practice-04/README.md)
+- [实践五](practices/practice-05/README.md)
+- [期末大作业](final-project/README.md)
+- [期末大作业要求 Word 文件](final-project/编程能力提升实践期末大作业要求2026.docx)
+- 第14—24次课材料分别位于 `lessons/lesson14` 至 `lessons/lesson24`，包含课程方案、课件、学生任务和示例制品。
+
+## 课程项目说明
+
 学生原则上3人一组，在课程组织内使用本组私有仓库完成贯穿项目。三个岗位按三轮迭代轮换：
 
 - A：产品经理＋测试；

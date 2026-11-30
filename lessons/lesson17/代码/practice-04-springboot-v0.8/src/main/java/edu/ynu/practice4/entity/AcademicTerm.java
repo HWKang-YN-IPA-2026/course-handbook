@@ -1,0 +1,1 @@
+package edu.ynu.practice4.entity; import jakarta.persistence.*; @Entity @Table(name="academic_terms") public class AcademicTerm{@Id @Column(length=20)private String code;@Column(nullable=false,length=60)private String name;protected AcademicTerm(){}public AcademicTerm(String c,String n){code=c;name=n;}public String getCode(){return code;}}

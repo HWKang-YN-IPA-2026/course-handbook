@@ -1,0 +1,1 @@
+package edu.ynu.practice4.repository; import edu.ynu.practice4.entity.TeachingClass; import org.springframework.data.jpa.repository.JpaRepository; public interface TeachingClassRepository extends JpaRepository<TeachingClass,String>{}

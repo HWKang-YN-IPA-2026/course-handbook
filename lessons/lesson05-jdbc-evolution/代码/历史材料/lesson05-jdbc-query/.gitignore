@@ -1,0 +1,5 @@
+/out/
+/lib/*.jar
+/resources/config.properties
+/.idea/
+/*.iml

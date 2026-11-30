@@ -1,0 +1,920 @@
+{"kind":"deck","id":"pr/z9jbt7","name":"Deck"}
+{"kind":"layout","layoutId":"2eafe7bf-be32-4aeb-b8d5-311553762af7","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"98dca13a-6ed0-4703-b6fc-1706f4cdec2d","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/ql008l","slide":1,"title":"编程能力提升｜实践一｜第05次课","textShapes":18}
+{"kind":"shape","id":"sh/9sny9cry","slide":1,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/mpcfyx87","slide":1,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/nqlw729s","slide":1,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/0nuxwnq1","slide":1,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/lo3e5srm","slide":1,"text":"01 / 28","textPreview":"01 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"textbox","id":"sh/y1cfud8b","slide":1,"text":"编程能力提升 · 实践一","textPreview":"编程能力提升 · 实践一","textChars":12,"textLines":1,"bbox":[68,55,520,34]}
+{"kind":"textbox","id":"sh/z2lw3i9w","slide":1,"text":"连接查询与 JDBC","textPreview":"连接查询与 JDBC","textChars":10,"textLines":1,"bbox":[68,130,720,68]}
+{"kind":"textbox","id":"sh/kjyx8rql","slide":1,"text":"把选课系统 v0.3 变成可运行的 v0.4","textPreview":"把选课系统 v0.3 变成可运行的 v0.4","textChars":22,"textLines":1,"bbox":[70,218,800,50]}
+{"kind":"shape","id":"sh/5k7yhwr6","slide":1,"bbox":[70,290,760,4]}
+{"kind":"textbox","id":"sh/10vmpgna","slide":1,"text":"第05次课｜教师教学版","textPreview":"第05次课｜教师教学版","textChars":11,"textLines":1,"bbox":[70,320,410,36]}
+{"kind":"textbox","id":"sh/gzmlwvmp","slide":1,"text":"JOIN　JAR　classpath　PreparedStatement　事务","textPreview":"JOIN　JAR　classpath　PreparedStatement　事务","textChars":39,"textLines":1,"bbox":[70,375,900,42]}
+{"kind":"shape","id":"sh/fet4nq54","slide":1,"bbox":[930,115,250,300]}
+{"kind":"textbox","id":"sh/edk3ul4z","slide":1,"text":"版本输出","textPreview":"版本输出","textChars":4,"textLines":1,"bbox":[955,145,200,30]}
+{"kind":"textbox","id":"sh/tcbmlgne","slide":1,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[955,205,200,70]}
+{"kind":"textbox","id":"sh/sb2lsbmt","slide":1,"text":"可运行\n可复现\n可验收","textPreview":"可运行 | 可复现 | 可验收","textChars":11,"textLines":3,"bbox":[970,300,170,90]}
+{"kind":"shape","id":"sh/rat4j658","slide":1,"bbox":[72,545,262,92]}
+{"kind":"textbox","id":"sh/69k3q14n","slide":1,"text":"读取v0.3证据","textPreview":"读取v0.3证据","textChars":8,"textLines":1,"bbox":[82,555,242,72]}
+{"kind":"textbox","id":"sh/d8fmx03i","slide":1,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[334,567,24,40]}
+{"kind":"shape","id":"sh/c7654fmx","slide":1,"bbox":[358,545,262,92]}
+{"kind":"textbox","id":"sh/wbe50ju9","slide":1,"text":"取得连接结果","textPreview":"取得连接结果","textChars":6,"textLines":1,"bbox":[368,555,242,72]}
+{"kind":"textbox","id":"sh/xcn69obu","slide":1,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[620,567,24,40]}
+{"kind":"shape","id":"sh/a9cny9c3","slide":1,"bbox":[644,545,262,92]}
+{"kind":"textbox","id":"sh/ba5o7eto","slide":1,"text":"接入Java程序","textPreview":"接入Java程序","textChars":8,"textLines":1,"bbox":[654,555,242,72]}
+{"kind":"textbox","id":"sh/o7u5wzux","slide":1,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[906,567,24,40]}
+{"kind":"shape","id":"sh/983654bi","slide":1,"bbox":[930,545,262,92]}
+{"kind":"textbox","id":"sh/mlcnu9c7","slide":1,"text":"形成v0.4","textPreview":"形成v0.4","textChars":6,"textLines":1,"bbox":[940,555,242,72]}
+{"kind":"notes","id":"nt/ql008l","slide":1,"text":""}
+{"kind":"slide","id":"sl/ekumb4","slide":2,"title":"编程能力提升｜实践一｜第05次课","textShapes":24}
+{"kind":"shape","id":"sh/m5c7ylcf","slide":2,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/98n690vq","slide":2,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/o7up0vul","slide":2,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/zilo36do","slide":2,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/ehc7ulw3","slide":2,"text":"02 / 28","textPreview":"02 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/1k365gvu","slide":2,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/0jupwbe9","slide":2,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/re1oz6ds","slide":2,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/qdsnq1w7","slide":2,"text":"本次课逐项落实课程周历","textPreview":"本次课逐项落实课程周历","textChars":11,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/sv29gr6d","slide":2,"bbox":[70,125,227,78.33]}
+{"kind":"textbox","id":"sh/twvq9w7y","slide":2,"text":"周历动作","textPreview":"周历动作","textChars":4,"textLines":1,"bbox":[80,130,207,68.33]}
+{"kind":"shape","id":"sh/6tkreho7","slide":2,"bbox":[297,125,474.64,78.33]}
+{"kind":"textbox","id":"sh/7ut87mps","slide":2,"text":"课堂操作","textPreview":"课堂操作","textChars":4,"textLines":1,"bbox":[307,130,454.64,68.33]}
+{"kind":"shape","id":"sh/k729c76h","slide":2,"bbox":[771.64,125,433.36,78.33]}
+{"kind":"textbox","id":"sh/5sbq5c72","slide":2,"text":"留下的证据","textPreview":"留下的证据","textChars":5,"textLines":1,"bbox":[781.64,130,413.36,68.33]}
+{"kind":"shape","id":"sh/i5krahob","slide":2,"bbox":[70,203.33,227,78.33]}
+{"kind":"textbox","id":"sh/j6t832pw","slide":2,"text":"多表连接","textPreview":"多表连接","textChars":4,"textLines":1,"bbox":[80,208.33,207,68.33]}
+{"kind":"shape","id":"sh/on69ob6l","slide":2,"bbox":[297,203.33,474.64,78.33]}
+{"kind":"textbox","id":"sh/pofahg76","slide":2,"text":"逐步JOIN并核对粒度","textPreview":"逐步JOIN并核对粒度","textChars":11,"textLines":1,"bbox":[307,208.33,454.64,68.33]}
+{"kind":"shape","id":"sh/xkbq1gza","slide":2,"bbox":[771.64,203.33,433.36,78.33]}
+{"kind":"textbox","id":"sh/cj29sbyp","slide":2,"text":"04_join_query.sql","textPreview":"04_join_query.sql","textChars":17,"textLines":1,"bbox":[781.64,208.33,413.36,68.33]}
+{"kind":"shape","id":"sh/bit8z6h4","slide":2,"bbox":[70,281.67,227,78.33]}
+{"kind":"textbox","id":"sh/ah0rq1gj","slide":2,"text":"Course0 / Course1","textPreview":"Course0 / Course1","textChars":17,"textLines":1,"bbox":[80,286.67,207,68.33]}
+{"kind":"shape","id":"sh/pgrqxwze","slide":2,"bbox":[297,281.67,474.64,78.33]}
+{"kind":"textbox","id":"sh/ofi9oryt","slide":2,"text":"先失败，再加入驱动运行","textPreview":"先失败，再加入驱动运行","textChars":11,"textLines":1,"bbox":[307,286.67,454.64,68.33]}
+{"kind":"shape","id":"sh/ne98vmh8","slide":2,"bbox":[771.64,281.67,433.36,78.33]}
+{"kind":"textbox","id":"sh/2d0rmhgn","slide":2,"text":"终端失败与恢复输出","textPreview":"终端失败与恢复输出","textChars":9,"textLines":1,"bbox":[781.64,286.67,413.36,68.33]}
+{"kind":"shape","id":"sh/1crqtwz2","slide":2,"bbox":[70,360,227,78.33]}
+{"kind":"textbox","id":"sh/gri9kryh","slide":2,"text":"PreparedStatement","textPreview":"PreparedStatement","textChars":17,"textLines":1,"bbox":[80,365,207,68.33]}
+{"kind":"shape","id":"sh/6xwnudwf","slide":2,"bbox":[297,360,474.64,78.33]}
+{"kind":"textbox","id":"sh/ri5o3ix0","slide":2,"text":"绑定学生编号并读取结果","textPreview":"绑定学生编号并读取结果","textChars":11,"textLines":1,"bbox":[307,365,454.64,68.33]}
+{"kind":"shape","id":"sh/sjy5wnel","slide":2,"bbox":[771.64,360,433.36,78.33]}
+{"kind":"textbox","id":"sh/tk765sf6","slide":2,"text":"Java源码与ROWS=1","textPreview":"Java源码与ROWS=1","textChars":13,"textLines":1,"bbox":[781.64,365,413.36,68.33]}
+{"kind":"shape","id":"sh/itwnqdw3","slide":2,"bbox":[70,438.33,227,78.33]}
+{"kind":"textbox","id":"sh/ju5ozixo","slide":2,"text":"错误分析","textPreview":"错误分析","textChars":4,"textLines":1,"bbox":[80,443.33,207,68.33]}
+{"kind":"shape","id":"sh/4ve5sne9","slide":2,"bbox":[297,438.33,474.64,78.33]}
+{"kind":"textbox","id":"sh/5wn61sfu","slide":2,"text":"笛卡尔积、字段、别名错误","textPreview":"笛卡尔积、字段、别名错误","textChars":12,"textLines":1,"bbox":[307,443.33,454.64,68.33]}
+{"kind":"shape","id":"sh/upcnmtw7","slide":2,"bbox":[771.64,438.33,433.36,78.33]}
+{"kind":"textbox","id":"sh/vqlovyxs","slide":2,"text":"原始信息与修复结果","textPreview":"原始信息与修复结果","textChars":9,"textLines":1,"bbox":[781.64,443.33,413.36,68.33]}
+{"kind":"shape","id":"sh/ni5k7eho","slide":2,"bbox":[70,516.67,227,78.33]}
+{"kind":"textbox","id":"sh/mhw3y903","slide":2,"text":"课后作业","textPreview":"课后作业","textChars":4,"textLines":1,"bbox":[80,521.67,207,68.33]}
+{"kind":"shape","id":"sh/9k729oze","slide":2,"bbox":[297,516.67,474.64,78.33]}
+{"kind":"textbox","id":"sh/8jel0jit","slide":2,"text":"JDBC增删改查、配置读取","textPreview":"JDBC增删改查、配置读取","textChars":13,"textLines":1,"bbox":[307,521.67,454.64,68.33]}
+{"kind":"shape","id":"sh/ze5k3uhc","slide":2,"bbox":[771.64,516.67,433.36,78.33]}
+{"kind":"textbox","id":"sh/ydwjup0r","slide":2,"text":"GitHub可复现制品","textPreview":"GitHub可复现制品","textChars":11,"textLines":1,"bbox":[781.64,521.67,413.36,68.33]}
+{"kind":"textbox","id":"sh/lgn254zi","slide":2,"text":"100分钟：10证据｜20连接｜15类路径｜20JDBC｜20事务｜12练习｜3提交","textPreview":"100分钟：10证据｜20连接｜15类路径｜20JDBC｜20事务｜12练习｜3提交","textChars":42,"textLines":1,"bbox":[90,615,1090,38]}
+{"kind":"notes","id":"nt/ekumb4","slide":2,"text":""}
+{"kind":"slide","id":"sl/s2762r","slide":3,"title":"编程能力提升｜实践一｜第05次课","textShapes":9}
+{"kind":"shape","id":"sh/250zu9ob","slide":3,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/p8ri54n2","slide":3,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/o7ihwj6h","slide":3,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/bat07e58","slide":3,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/q90zy9on","slide":3,"text":"03 / 28","textPreview":"03 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/dcbi9ony","slide":3,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/cb2h0j6t","slide":3,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/zet0by54","slide":3,"text":"v0.3","textPreview":"v0.3","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/ydkz2toj","slide":3,"text":"v0.3是本课唯一输入基线","textPreview":"v0.3是本课唯一输入基线","textChars":13,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/c7ix0zid","slide":3,"bbox":[70,130,535,460]}
+{"kind":"textbox","id":"sh/d8ryt4zy","slide":3,"text":"已经运行通过","textPreview":"已经运行通过","textChars":6,"textLines":1,"bbox":[92,144,491,31]}
+{"kind":"textbox","id":"sh/q50fyp0n","slide":3,"text":"Student、Course、TeachingClass、Enrollment\nSchool、CourseSharing、AcademicTerm\n同期同课程唯一约束\n共享协议、合作校配额与总容量","textPreview":"Student、Course、TeachingClass、Enrollment | School、CourseSharing、AcademicTerm | 同期同课程唯一约束 | 共享协议、合作校配额与总容量","textChars":98,"textLines":4,"bbox":[92,182,491,395]}
+{"kind":"shape","id":"sh/b69gruhs","slide":3,"bbox":[640,130,535,460]}
+{"kind":"textbox","id":"sh/0v2x4zip","slide":3,"text":"仍然无法回答","textPreview":"仍然无法回答","textChars":6,"textLines":1,"bbox":[662,144,491,31]}
+{"kind":"textbox","id":"sh/lwbyx4za","slide":3,"text":"历史成绩是多少？\n学生是否已经通过？\n课程允许哪种重修？\n最后一个名额会不会被同时占用？","textPreview":"历史成绩是多少？ | 学生是否已经通过？ | 课程允许哪种重修？ | 最后一个名额会不会被同时占用？","textChars":44,"textLines":4,"bbox":[662,182,491,395]}
+{"kind":"notes","id":"nt/s2762r","slide":3,"text":"引用第04次课运行证据，不重新建立另一套数据模型。"}
+{"kind":"slide","id":"sl/mf98ni","slide":4,"title":"编程能力提升｜实践一｜第05次课","textShapes":17}
+{"kind":"shape","id":"sh/bmxwb2xk","slide":4,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/cn6x47yp","slide":4,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/xofedcfa","slide":4,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/ypof6hgv","slide":4,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/zqxwf2xg","slide":4,"text":"04 / 28","textPreview":"04 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/kb6x87y1","slide":4,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/lczehcfm","slide":4,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/md8fahg7","slide":4,"text":"v0.3→v0.4","textPreview":"v0.3→v0.4","textChars":9,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/7ehwjmxc","slide":4,"text":"两个可复现问题触发v0.4","textPreview":"两个可复现问题触发v0.4","textChars":13,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/b61wvqdg","slide":4,"bbox":[70,135,530,190]}
+{"kind":"textbox","id":"sh/alsv2lwv","slide":4,"text":"业务请求","textPreview":"业务请求","textChars":4,"textLines":1,"bbox":[92,149,486,31]}
+{"kind":"textbox","id":"sh/x8jex0vm","slide":4,"text":"未通过者可以在后续学期重修；已通过者能否再次修读，由课程策略决定。","textPreview":"未通过者可以在后续学期重修；已通过者能否再次修读，由课程策略决定。","textChars":33,"textLines":1,"bbox":[92,187,486,125]}
+{"kind":"shape","id":"sh/w7ad4ve1","slide":4,"bbox":[635,135,540,190]}
+{"kind":"textbox","id":"sh/nihwr6dk","slide":4,"text":"并发实验","textPreview":"并发实验","textChars":4,"textLines":1,"bbox":[657,149,496,31]}
+{"kind":"textbox","id":"sh/mh8vy1wz","slide":4,"text":"两个请求先后查询时都看到余量为1，随后分别插入，结果可能超过容量。","textPreview":"两个请求先后查询时都看到余量为1，随后分别插入，结果可能超过容量。","textChars":33,"textLines":1,"bbox":[657,187,496,125]}
+{"kind":"shape","id":"sh/9kjetgva","slide":4,"bbox":[72,420,262,92]}
+{"kind":"textbox","id":"sh/ojad0bep","slide":4,"text":"需要历史结果","textPreview":"需要历史结果","textChars":6,"textLines":1,"bbox":[82,430,242,72]}
+{"kind":"textbox","id":"sh/7elw3ado","slide":4,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[334,442,24,40]}
+{"kind":"shape","id":"sh/6dcvu5w3","slide":4,"bbox":[358,420,262,92]}
+{"kind":"textbox","id":"sh/29wz29gb","slide":4,"text":"需要重修策略","textPreview":"需要重修策略","textChars":6,"textLines":1,"bbox":[368,430,242,72]}
+{"kind":"textbox","id":"sh/3apgvexw","slide":4,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[620,442,24,40]}
+{"kind":"shape","id":"sh/4byh4jyh","slide":4,"bbox":[644,420,262,92]}
+{"kind":"textbox","id":"sh/pw7yx4f2","slide":4,"text":"需要原子事务","textPreview":"需要原子事务","textChars":6,"textLines":1,"bbox":[654,430,242,72]}
+{"kind":"textbox","id":"sh/qxgz69g7","slide":4,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[906,442,24,40]}
+{"kind":"shape","id":"sh/rypgzexs","slide":4,"bbox":[930,420,262,92]}
+{"kind":"textbox","id":"sh/czyh8jyd","slide":4,"text":"需要并发验收","textPreview":"需要并发验收","textChars":6,"textLines":1,"bbox":[940,430,242,72]}
+{"kind":"textbox","id":"sh/d07y1ofy","slide":4,"text":"先有可观察缺口，再决定模型和程序怎样修改。","textPreview":"先有可观察缺口，再决定模型和程序怎样修改。","textChars":21,"textLines":1,"bbox":[100,565,1080,45]}
+{"kind":"notes","id":"nt/mf98ni","slide":4,"text":""}
+{"kind":"slide","id":"sl/bs9obg","slide":5,"title":"编程能力提升｜实践一｜第05次课","textShapes":27}
+{"kind":"shape","id":"sh/i1w3eh4b","slide":5,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/5onmpwnm","slide":5,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/k3elgrm1","slide":5,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/7qp4r65s","slide":5,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/6pw3i147","slide":5,"text":"05 / 28","textPreview":"05 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/ts7mtwny","slide":5,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/srylkrmd","slide":5,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/fup4v65o","slide":5,"text":"v0.3→v0.4","textPreview":"v0.3→v0.4","textChars":9,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/utgnm143","slide":5,"text":"v0.3到v0.4的完整证据链","textPreview":"v0.3到v0.4的完整证据链","textChars":15,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/srehsbm1","slide":5,"bbox":[60,125,179.27,85]}
+{"kind":"textbox","id":"sh/dsny1g3m","slide":5,"text":"层次","textPreview":"层次","textChars":2,"textLines":1,"bbox":[70,130,159.27,75]}
+{"kind":"shape","id":"sh/qpczql4v","slide":5,"bbox":[239.27,125,326.91,85]}
+{"kind":"textbox","id":"sh/rqlgz6lg","slide":5,"text":"v0.3缺口","textPreview":"v0.3缺口","textChars":6,"textLines":1,"bbox":[249.27,130,306.91,75]}
+{"kind":"shape","id":"sh/0fehwvmx","slide":5,"bbox":[566.18,125,390.18,85]}
+{"kind":"textbox","id":"sh/1gni503i","slide":5,"text":"v0.4增量","textPreview":"v0.4增量","textChars":6,"textLines":1,"bbox":[576.18,130,370.18,75]}
+{"kind":"shape","id":"sh/etwzul47","slide":5,"bbox":[956.36,125,263.64,85]}
+{"kind":"textbox","id":"sh/fe503qls","slide":5,"text":"验收证据","textPreview":"验收证据","textChars":4,"textLines":1,"bbox":[966.36,130,243.64,75]}
+{"kind":"shape","id":"sh/ojyh0vm9","slide":5,"bbox":[60,210,179.27,85]}
+{"kind":"textbox","id":"sh/pk7i903u","slide":5,"text":"需求","textPreview":"需求","textChars":2,"textLines":1,"bbox":[70,215,159.27,75]}
+{"kind":"shape","id":"sh/x03yt0vy","slide":5,"bbox":[239.27,210,326.91,85]}
+{"kind":"textbox","id":"sh/wzuhkved","slide":5,"text":"没有历史重修规则","textPreview":"没有历史重修规则","textChars":8,"textLines":1,"bbox":[249.27,215,306.91,75]}
+{"kind":"shape","id":"sh/belgrqds","slide":5,"bbox":[566.18,210,390.18,85]}
+{"kind":"textbox","id":"sh/adczilw7","slide":5,"text":"重修资格、原子选课","textPreview":"重修资格、原子选课","textChars":9,"textLines":1,"bbox":[576.18,215,370.18,75]}
+{"kind":"shape","id":"sh/l4nix0vu","slide":5,"bbox":[956.36,210,263.64,85]}
+{"kind":"textbox","id":"sh/k3uhofu9","slide":5,"text":"规则用例","textPreview":"规则用例","textChars":4,"textLines":1,"bbox":[966.36,215,243.64,75]}
+{"kind":"shape","id":"sh/j2lgvad4","slide":5,"bbox":[60,295,179.27,85]}
+{"kind":"textbox","id":"sh/y1czm5wj","slide":5,"text":"模型与数据","textPreview":"模型与数据","textChars":5,"textLines":1,"bbox":[70,300,159.27,75]}
+{"kind":"shape","id":"sh/18jylgvq","slide":5,"bbox":[239.27,295,326.91,85]}
+{"kind":"textbox","id":"sh/07ahcbe5","slide":5,"text":"无成绩、通过状态、策略","textPreview":"无成绩、通过状态、策略","textChars":11,"textLines":1,"bbox":[249.27,300,306.91,75]}
+{"kind":"shape","id":"sh/qdovmhc3","slide":5,"bbox":[566.18,295,390.18,85]}
+{"kind":"textbox","id":"sh/rehwvmto","slide":5,"text":"新增字段和历史样例","textPreview":"新增字段和历史样例","textChars":9,"textLines":1,"bbox":[576.18,300,370.18,75]}
+{"kind":"shape","id":"sh/cfqdorut","slide":5,"bbox":[956.36,295,263.64,85]}
+{"kind":"textbox","id":"sh/dgzexwbe","slide":5,"text":"AC-401—403","textPreview":"AC-401—403","textChars":10,"textLines":1,"bbox":[966.36,300,243.64,75]}
+{"kind":"shape","id":"sh/eh8fqhcz","slide":5,"bbox":[60,380,179.27,85]}
+{"kind":"textbox","id":"sh/zihwzmtk","slide":5,"text":"查询与程序","textPreview":"查询与程序","textChars":5,"textLines":1,"bbox":[70,385,159.27,75]}
+{"kind":"shape","id":"sh/0jqxsru5","slide":5,"bbox":[239.27,380,326.91,85]}
+{"kind":"textbox","id":"sh/1kze1wbq","slide":5,"text":"独立SQL","textPreview":"独立SQL","textChars":5,"textLines":1,"bbox":[249.27,385,306.91,75]}
+{"kind":"shape","id":"sh/ul4vexcv","slide":5,"bbox":[566.18,380,390.18,85]}
+{"kind":"textbox","id":"sh/fmxwn2tg","slide":5,"text":"JOIN、配置、JDBC服务","textPreview":"JOIN、配置、JDBC服务","textChars":14,"textLines":1,"bbox":[576.18,385,370.18,75]}
+{"kind":"shape","id":"sh/b65kvuhs","slide":5,"bbox":[956.36,380,263.64,85]}
+{"kind":"textbox","id":"sh/a5w32p07","slide":5,"text":"Course1","textPreview":"Course1","textChars":7,"textLines":1,"bbox":[966.36,385,243.64,75]}
+{"kind":"shape","id":"sh/xsn2x4zy","slide":5,"bbox":[60,465,179.27,85]}
+{"kind":"textbox","id":"sh/wrel4zid","slide":5,"text":"事务与并发","textPreview":"事务与并发","textChars":5,"textLines":1,"bbox":[70,470,159.27,75]}
+{"kind":"shape","id":"sh/ju5kzuh4","slide":5,"bbox":[239.27,465,326.91,85]}
+{"kind":"textbox","id":"sh/ytw3690j","slide":5,"text":"查询和写入分离","textPreview":"查询和写入分离","textChars":7,"textLines":1,"bbox":[249.27,470,306.91,75]}
+{"kind":"shape","id":"sh/lw7214zu","slide":5,"bbox":[566.18,465,390.18,85]}
+{"kind":"textbox","id":"sh/kvel8zip","slide":5,"text":"事务、行锁、统一回滚","textPreview":"事务、行锁、统一回滚","textChars":10,"textLines":1,"bbox":[576.18,470,370.18,75]}
+{"kind":"shape","id":"sh/7yp43eh0","slide":5,"bbox":[956.36,465,263.64,85]}
+{"kind":"textbox","id":"sh/6xg3a90f","slide":5,"text":"AC-404—411","textPreview":"AC-404—411","textChars":10,"textLines":1,"bbox":[966.36,470,243.64,75]}
+{"kind":"textbox","id":"sh/43y1kjet","slide":5,"text":"变化跨越需求、模型、数据、程序、事务和验收，因此形成v0.4。","textPreview":"变化跨越需求、模型、数据、程序、事务和验收，因此形成v0.4。","textChars":31,"textLines":1,"bbox":[85,585,1110,48]}
+{"kind":"textbox","id":"sh/p4r2tofe","slide":5,"text":"JDBC负责实现这些变化。","textPreview":"JDBC负责实现这些变化。","textChars":13,"textLines":1,"bbox":[420,635,440,28]}
+{"kind":"notes","id":"nt/bs9obg","slide":5,"text":""}
+{"kind":"slide","id":"sl/i6b48n","slide":6,"title":"编程能力提升｜实践一｜第05次课","textShapes":12}
+{"kind":"shape","id":"sh/jetsby9c","slide":6,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/4f29k3ah","slide":6,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/5gbad8r2","slide":6,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/6hkrmdsn","slide":6,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/r2tsfi98","slide":6,"text":"06 / 28","textPreview":"06 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/s329onat","slide":6,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/t4bahsre","slide":6,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/mlgra9sj","slide":6,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/76p83et4","slide":6,"text":"连接查询先定义结果粒度","textPreview":"连接查询先定义结果粒度","textChars":11,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"textbox","id":"sh/jytwrah8","slide":6,"text":"业务问题","textPreview":"业务问题","textChars":4,"textLines":1,"bbox":[78,135,210,32]}
+{"kind":"textbox","id":"sh/yxkvi50n","slide":6,"text":"查询S002的历史修读记录，用于判断能否重修。","textPreview":"查询S002的历史修读记录，用于判断能否重修。","textChars":23,"textLines":1,"bbox":[78,175,1010,45]}
+{"kind":"shape","id":"sh/l0betkzy","slide":6,"bbox":[70,270,500,160]}
+{"kind":"textbox","id":"sh/kz2dkfid","slide":6,"text":"一行代表","textPreview":"一行代表","textChars":4,"textLines":1,"bbox":[92,284,456,31]}
+{"kind":"textbox","id":"sh/butwnahw","slide":6,"text":"一名学生在一个学期的一次课程修读结果","textPreview":"一名学生在一个学期的一次课程修读结果","textChars":18,"textLines":1,"bbox":[92,322,456,95]}
+{"kind":"shape","id":"sh/a90ve50b","slide":6,"bbox":[610,270,565,160]}
+{"kind":"textbox","id":"sh/xwbep0z2","slide":6,"text":"结果必须包含","textPreview":"结果必须包含","textChars":6,"textLines":1,"bbox":[632,284,521,31]}
+{"kind":"textbox","id":"sh/wv2dgfih","slide":6,"text":"学生编号、姓名、课程、学期、最终成绩、是否通过","textPreview":"学生编号、姓名、课程、学期、最终成绩、是否通过","textChars":23,"textLines":1,"bbox":[632,322,521,95]}
+{"kind":"textbox","id":"sh/n69cjqh0","slide":6,"text":"先确定“一行代表什么”，才能判断JOIN是否重复或遗漏。","textPreview":"先确定“一行代表什么”，才能判断JOIN是否重复或遗漏。","textChars":28,"textLines":1,"bbox":[100,520,1080,48]}
+{"kind":"notes","id":"nt/i6b48n","slide":6,"text":""}
+{"kind":"slide","id":"sl/igyae3","slide":7,"title":"编程能力提升｜实践一｜第05次课","textShapes":16}
+{"kind":"shape","id":"sh/czit0729","slide":7,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/ry9c721o","slide":7,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/qd0byxk3","slide":7,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/pcru5sji","slide":7,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/4bytwn2x","slide":7,"text":"07 / 28","textPreview":"07 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/3aps3ilc","slide":7,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/29gbudkr","slide":7,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/h87a1s3m","slide":7,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/g7ytsn21","slide":7,"text":"四张表提供一次历史修读事实","textPreview":"四张表提供一次历史修读事实","textChars":13,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/qpwjixgn","slide":7,"bbox":[72,220,262,92]}
+{"kind":"textbox","id":"sh/rq50bih8","slide":7,"text":"Student\n学生身份","textPreview":"Student | 学生身份","textChars":12,"textLines":2,"bbox":[82,230,242,72]}
+{"kind":"textbox","id":"sh/cre1knyt","slide":7,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[334,242,24,40]}
+{"kind":"shape","id":"sh/dsnidsze","slide":7,"bbox":[358,220,262,92]}
+{"kind":"textbox","id":"sh/21czedgr","slide":7,"text":"Enrollment\n修读事实","textPreview":"Enrollment | 修读事实","textChars":15,"textLines":2,"bbox":[368,230,242,72]}
+{"kind":"textbox","id":"sh/32l07ihw","slide":7,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[620,242,24,40]}
+{"kind":"shape","id":"sh/4nuhgnyh","slide":7,"bbox":[644,220,262,92]}
+{"kind":"textbox","id":"sh/po3i9sz2","slide":7,"text":"Course\n课程名称","textPreview":"Course | 课程名称","textChars":11,"textLines":2,"bbox":[654,230,242,72]}
+{"kind":"textbox","id":"sh/uxszadgf","slide":7,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[906,242,24,40]}
+{"kind":"shape","id":"sh/fyl03yh0","slide":7,"bbox":[930,220,262,92]}
+{"kind":"textbox","id":"sh/j2hgbexs","slide":7,"text":"AcademicTerm\n学期名称","textPreview":"AcademicTerm | 学期名称","textChars":17,"textLines":2,"bbox":[940,230,242,72]}
+{"kind":"textbox","id":"sh/i18fi9w7","slide":7,"text":"连接键","textPreview":"连接键","textChars":3,"textLines":1,"bbox":[80,370,150,32]}
+{"kind":"textbox","id":"sh/54zyd4fy","slide":7,"text":"student_id　　　　　　course_id　　　　　　term_id","textPreview":"student_id　　　　　　course_id　　　　　　term_id","textChars":38,"textLines":1,"bbox":[230,370,920,40]}
+{"kind":"shape","id":"sh/k3qxkzed","slide":7,"bbox":[260,465,760,125]}
+{"kind":"textbox","id":"sh/761gfexo","slide":7,"text":"选择Enrollment作为中心","textPreview":"选择Enrollment作为中心","textChars":16,"textLines":1,"bbox":[282,479,716,31]}
+{"kind":"textbox","id":"sh/658fm9wj","slide":7,"text":"成绩、通过状态、课程和学期都属于一次修读记录。","textPreview":"成绩、通过状态、课程和学期都属于一次修读记录。","textChars":23,"textLines":1,"bbox":[282,517,716,60]}
+{"kind":"notes","id":"nt/igyae3","slide":7,"text":""}
+{"kind":"slide","id":"sl/3ucv3b","slide":8,"title":"编程能力提升｜实践一｜第05次课","textShapes":9}
+{"kind":"shape","id":"sh/6xwjuds3","slide":8,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/t0n2psru","slide":8,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/szelwna9","slide":8,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/julkji9s","slide":8,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/itcjqds7","slide":8,"text":"08 / 28","textPreview":"08 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/5wn2l8ri","slide":8,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/kvu1snax","slide":8,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/3qpkv29w","slide":8,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/2pg32xsb","slide":8,"text":"JOIN按业务路径逐步增加","textPreview":"JOIN按业务路径逐步增加","textChars":13,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/4ri1on6x","slide":8,"bbox":[65,125,760,490]}
+{"kind":"textbox","id":"sh/5sr2xs7i","slide":8,"text":"SQL","textPreview":"SQL","textChars":3,"textLines":1,"bbox":[85,137,720,25]}
+{"kind":"textbox","id":"sh/i50jmdor","slide":8,"text":"SELECT s.student_id, s.student_name,\n       c.course_name, t.term_name,\n       e.final_score, e.passed\nFROM student s\nJOIN enrollment e ON e.student_id=s.student_id\nJOIN course c ON c.course_id=e.course_id\nJOIN academic_term t ON t.term_id=e.term_id\nWHERE s.student_id='S002';","textPreview":"SELECT s.student_id, s.student_name, |        c.course_name, t.term_name, |        e.final_score, e.passed | FROM student s | JOIN enroll...","textChars":276,"textLines":8,"bbox":[85,169,720,434]}
+{"kind":"shape","id":"sh/369kvipc","slide":8,"bbox":[855,145,350,360]}
+{"kind":"textbox","id":"sh/g3i1k361","slide":8,"text":"逐步核对","textPreview":"逐步核对","textChars":4,"textLines":1,"bbox":[877,159,306,31]}
+{"kind":"textbox","id":"sh/h4r2t87m","slide":8,"text":"1. Student连接Enrollment后行数\n2. 增加Course后课程是否正确\n3. 增加AcademicTerm后学期是否正确\n4. 最后加入筛选和排序","textPreview":"1. Student连接Enrollment后行数 | 2. 增加Course后课程是否正确 | 3. 增加AcademicTerm后学期是否正确 | 4. 最后加入筛选和排序","textChars":82,"textLines":4,"bbox":[877,197,306,295]}
+{"kind":"notes","id":"nt/3ucv3b","slide":8,"text":""}
+{"kind":"slide","id":"sl/txdslm","slide":9,"title":"编程能力提升｜实践一｜第05次课","textShapes":20}
+{"kind":"shape","id":"sh/07m9g76x","slide":9,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/z6tsnmpc","slide":9,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/y5krehor","slide":9,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/9wvatw7e","slide":9,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/8bm9kr6t","slide":9,"text":"09 / 28","textPreview":"09 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/7adsrmp8","slide":9,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/m94rihon","slide":9,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/h0faxw7a","slide":9,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/wz6tor65","slide":9,"text":"正确结果可以直接支持重修判断","textPreview":"正确结果可以直接支持重修判断","textChars":14,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/ehkjqtcn","slide":9,"bbox":[70,135,610,155]}
+{"kind":"textbox","id":"sh/fit0zyd8","slide":9,"text":"运行命令","textPreview":"运行命令","textChars":4,"textLines":1,"bbox":[90,147,570,25]}
+{"kind":"textbox","id":"sh/0j21s3ut","slide":9,"text":"psql -X -h localhost -d lesson05_demo \\\n  -f database/04_join_query.sql","textPreview":"psql -X -h localhost -d lesson05_demo \\ |   -f database/04_join_query.sql","textChars":71,"textLines":2,"bbox":[90,179,570,99]}
+{"kind":"shape","id":"sh/1kb218vy","slide":9,"bbox":[70,330,227,75]}
+{"kind":"textbox","id":"sh/2lkjudcj","slide":9,"text":"student_id","textPreview":"student_id","textChars":10,"textLines":1,"bbox":[80,335,207,65]}
+{"kind":"shape","id":"sh/n6tk3yd4","slide":9,"bbox":[297,330,283.75,75]}
+{"kind":"textbox","id":"sh/o7m1w3up","slide":9,"text":"course_name","textPreview":"course_name","textChars":11,"textLines":1,"bbox":[307,335,263.75,65]}
+{"kind":"shape","id":"sh/p8v258va","slide":9,"bbox":[580.75,330,283.75,75]}
+{"kind":"textbox","id":"sh/ip0ji9wf","slide":9,"text":"term","textPreview":"term","textChars":4,"textLines":1,"bbox":[590.75,335,263.75,65]}
+{"kind":"shape","id":"sh/jq90red0","slide":9,"bbox":[864.5,330,170.25,75]}
+{"kind":"textbox","id":"sh/nilo36pg","slide":9,"text":"score","textPreview":"score","textChars":5,"textLines":1,"bbox":[874.5,335,150.25,65]}
+{"kind":"shape","id":"sh/mhc7al8v","slide":9,"bbox":[1034.75,330,170.25,75]}
+{"kind":"textbox","id":"sh/9kn65g7m","slide":9,"text":"passed","textPreview":"passed","textChars":6,"textLines":1,"bbox":[1044.75,335,150.25,65]}
+{"kind":"shape","id":"sh/8jepcbq1","slide":9,"bbox":[70,405,227,75]}
+{"kind":"textbox","id":"sh/zeloz6pk","slide":9,"text":"S002","textPreview":"S002","textChars":4,"textLines":1,"bbox":[80,410,207,65]}
+{"kind":"shape","id":"sh/ydc7618z","slide":9,"bbox":[297,405,283.75,75]}
+{"kind":"textbox","id":"sh/lg361g7a","slide":9,"text":"高等数学","textPreview":"高等数学","textChars":4,"textLines":1,"bbox":[307,410,263.75,65]}
+{"kind":"shape","id":"sh/0fup8bqp","slide":9,"bbox":[580.75,405,283.75,75]}
+{"kind":"textbox","id":"sh/jap8bapo","slide":9,"text":"2026-SPRING","textPreview":"2026-SPRING","textChars":11,"textLines":1,"bbox":[590.75,410,263.75,65]}
+{"kind":"shape","id":"sh/i9w7i5o3","slide":9,"bbox":[864.5,405,170.25,75]}
+{"kind":"textbox","id":"sh/gvqlcn6l","slide":9,"text":"45.00","textPreview":"45.00","textChars":5,"textLines":1,"bbox":[874.5,410,150.25,65]}
+{"kind":"shape","id":"sh/1gzm5sn6","slide":9,"bbox":[1034.75,405,170.25,75]}
+{"kind":"textbox","id":"sh/et83axof","slide":9,"text":"false","textPreview":"false","textChars":5,"textLines":1,"bbox":[1044.75,410,150.25,65]}
+{"kind":"shape","id":"sh/fuh43250","slide":9,"bbox":[720,135,485,155]}
+{"kind":"textbox","id":"sh/oja5g76h","slide":9,"text":"观察结论","textPreview":"观察结论","textChars":4,"textLines":1,"bbox":[742,149,441,31]}
+{"kind":"textbox","id":"sh/pkjm9cn2","slide":9,"text":"S002有历史修读记录且未通过。课程策略为FAILED_ONLY时，可以进入后续选课检查。","textPreview":"S002有历史修读记录且未通过。课程策略为FAILED_ONLY时，可以进入后续选课检查。","textChars":45,"textLines":1,"bbox":[742,187,441,90]}
+{"kind":"textbox","id":"sh/2h83exor","slide":9,"text":"预期行数：1","textPreview":"预期行数：1","textChars":6,"textLines":1,"bbox":[480,535,320,42]}
+{"kind":"notes","id":"nt/txdslm","slide":9,"text":""}
+{"kind":"slide","id":"sl/kswssh","slide":10,"title":"编程能力提升｜实践一｜第05次课","textShapes":23}
+{"kind":"shape","id":"sh/3mhsry90","slide":10,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/4natk3ql","slide":10,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/pojat8r6","slide":10,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/uh8betsj","slide":10,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/fihsny94","slide":10,"text":"10 / 28","textPreview":"10 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/gjqtgjqp","slide":10,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/hkzapora","slide":10,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/edsbqd8n","slide":10,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/ze1szi98","slide":10,"text":"错误结果先看症状，再定位连接或字段","textPreview":"错误结果先看症状，再定位连接或字段","textChars":17,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/fmxk7at4","slide":10,"bbox":[65,125,230,105]}
+{"kind":"textbox","id":"sh/elo3e5sj","slide":10,"text":"故障","textPreview":"故障","textChars":2,"textLines":1,"bbox":[75,130,210,95]}
+{"kind":"shape","id":"sh/1ofm90ba","slide":10,"bbox":[295,125,334.55,105]}
+{"kind":"textbox","id":"sh/0n6lgfap","slide":10,"text":"可观察症状","textPreview":"可观察症状","textChars":5,"textLines":1,"bbox":[305,130,314.55,95]}
+{"kind":"shape","id":"sh/nqh4batg","slide":10,"bbox":[629.55,125,282.27,105]}
+{"kind":"textbox","id":"sh/2p83i5sv","slide":10,"text":"定位依据","textPreview":"定位依据","textChars":4,"textLines":1,"bbox":[639.55,130,262.27,95]}
+{"kind":"shape","id":"sh/pczmdkb6","slide":10,"bbox":[911.82,125,303.18,105]}
+{"kind":"textbox","id":"sh/orqlkfal","slide":10,"text":"修复方向","textPreview":"修复方向","textChars":4,"textLines":1,"bbox":[921.82,130,283.18,95]}
+{"kind":"shape","id":"sh/beh4futc","slide":10,"bbox":[65,230,230,105]}
+{"kind":"textbox","id":"sh/ad83mpsr","slide":10,"text":"漏写连接条件","textPreview":"漏写连接条件","textChars":6,"textLines":1,"bbox":[75,235,210,95]}
+{"kind":"shape","id":"sh/m9cnetcz","slide":10,"bbox":[295,230,334.55,105]}
+{"kind":"textbox","id":"sh/7alonydk","slide":10,"text":"行数异常增大","textPreview":"行数异常增大","textChars":6,"textLines":1,"bbox":[305,235,314.55,95]}
+{"kind":"shape","id":"sh/8bupgju5","slide":10,"bbox":[629.55,230,282.27,105]}
+{"kind":"textbox","id":"sh/9c36povq","slide":10,"text":"出现笛卡尔积","textPreview":"出现笛卡尔积","textChars":6,"textLines":1,"bbox":[639.55,235,262.27,95]}
+{"kind":"shape","id":"sh/ylsna9c3","slide":10,"bbox":[911.82,230,303.18,105]}
+{"kind":"textbox","id":"sh/z61ojedo","slide":10,"text":"补齐ON条件","textPreview":"补齐ON条件","textChars":6,"textLines":1,"bbox":[921.82,235,283.18,95]}
+{"kind":"shape","id":"sh/k7a5cjut","slide":10,"bbox":[65,335,230,105]}
+{"kind":"textbox","id":"sh/l836love","slide":10,"text":"e.score不存在","textPreview":"e.score不存在","textChars":10,"textLines":1,"bbox":[75,340,210,95]}
+{"kind":"shape","id":"sh/ihw7mdc7","slide":10,"bbox":[295,335,334.55,105]}
+{"kind":"textbox","id":"sh/j25ovids","slide":10,"text":"SQLSTATE 42703","textPreview":"SQLSTATE 42703","textChars":14,"textLines":1,"bbox":[305,340,314.55,95]}
+{"kind":"shape","id":"sh/dw7qlcfu","slide":10,"bbox":[629.55,335,282.27,105]}
+{"kind":"textbox","id":"sh/sby9c7e9","slide":10,"text":"字段未定义","textPreview":"字段未定义","textChars":5,"textLines":1,"bbox":[639.55,340,262.27,95]}
+{"kind":"shape","id":"sh/rap8j2xo","slide":10,"bbox":[911.82,335,303.18,105]}
+{"kind":"textbox","id":"sh/q9graxwj","slide":10,"text":"查表结构，改为final_score","textPreview":"查表结构，改为final_score","textChars":18,"textLines":1,"bbox":[921.82,340,283.18,95]}
+{"kind":"shape","id":"sh/587qhsfy","slide":10,"bbox":[65,440,230,105]}
+{"kind":"textbox","id":"sh/47y98ned","slide":10,"text":"别名使用错误","textPreview":"别名使用错误","textChars":6,"textLines":1,"bbox":[75,445,210,95]}
+{"kind":"shape","id":"sh/3658fixs","slide":10,"bbox":[295,440,334.55,105]}
+{"kind":"textbox","id":"sh/i5wr6xw7","slide":10,"text":"缺少FROM子句项","textPreview":"缺少FROM子句项","textChars":9,"textLines":1,"bbox":[305,445,314.55,95]}
+{"kind":"shape","id":"sh/p4ratwf2","slide":10,"bbox":[629.55,440,282.27,105]}
+{"kind":"textbox","id":"sh/o3i9kreh","slide":10,"text":"定义了s却引用student","textPreview":"定义了s却引用student","textChars":14,"textLines":1,"bbox":[639.55,445,262.27,95]}
+{"kind":"shape","id":"sh/w76hkred","slide":10,"bbox":[911.82,440,303.18,105]}
+{"kind":"textbox","id":"sh/h8fidwfy","slide":10,"text":"统一使用别名","textPreview":"统一使用别名","textChars":6,"textLines":1,"bbox":[921.82,445,283.18,95]}
+{"kind":"shape","id":"sh/u5ozihw7","slide":10,"bbox":[300,575,680,70]}
+{"kind":"textbox","id":"sh/v6x0bmxs","slide":10,"text":"课堂文件","textPreview":"课堂文件","textChars":4,"textLines":1,"bbox":[320,587,640,25]}
+{"kind":"textbox","id":"sh/4bqhore9","slide":10,"text":"database/05_join_error_lab.sql\n按段执行，不加入自动准备脚本","textPreview":"database/05_join_error_lab.sql | 按段执行，不加入自动准备脚本","textChars":45,"textLines":2,"bbox":[320,619,640,14]}
+{"kind":"notes","id":"nt/kswssh","slide":10,"text":""}
+{"kind":"slide","id":"sl/tlzbz2","slide":11,"title":"编程能力提升｜实践一｜第05次课","textShapes":14}
+{"kind":"shape","id":"sh/2l072xwz","slide":11,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/p8rqdsvq","slide":11,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/47ip47e5","slide":11,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/ra98f2dw","slide":11,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/q9076xwb","slide":11,"text":"11 / 28","textPreview":"11 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/dcbqhcvm","slide":11,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/cbip87e1","slide":11,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/zet8jmds","slide":11,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/edk7ahw7","slide":11,"text":"JAR保存驱动类，classpath决定JVM去哪里找","textPreview":"JAR保存驱动类，classpath决定JVM去哪里找","textChars":27,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/cbmd0ba9","slide":11,"bbox":[72,220,262,92]}
+{"kind":"textbox","id":"sh/dcfetwru","slide":11,"text":"Java源码\n调用JDBC","textPreview":"Java源码 | 调用JDBC","textChars":13,"textLines":2,"bbox":[82,230,242,72]}
+{"kind":"textbox","id":"sh/q94vy1sj","slide":11,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[334,242,24,40]}
+{"kind":"shape","id":"sh/radwr69o","slide":11,"bbox":[358,220,262,92]}
+{"kind":"textbox","id":"sh/0f6d4bal","slide":11,"text":"pgJDBC JAR\n提供Driver","textPreview":"pgJDBC JAR | 提供Driver","textChars":19,"textLines":2,"bbox":[368,230,242,72]}
+{"kind":"textbox","id":"sh/1gfexgr6","slide":11,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[620,242,24,40]}
+{"kind":"shape","id":"sh/edov21sf","slide":11,"bbox":[644,220,262,92]}
+{"kind":"textbox","id":"sh/zexwv690","slide":11,"text":"classpath\n列出搜索位置","textPreview":"classpath | 列出搜索位置","textChars":16,"textLines":2,"bbox":[654,230,242,72]}
+{"kind":"textbox","id":"sh/o3qd8vah","slide":11,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[906,242,24,40]}
+{"kind":"shape","id":"sh/94ze1gr2","slide":11,"bbox":[930,220,262,92]}
+{"kind":"textbox","id":"sh/xobm5wfu","slide":11,"text":"PostgreSQL\n建立连接","textPreview":"PostgreSQL | 建立连接","textChars":15,"textLines":2,"bbox":[940,230,242,72]}
+{"kind":"shape","id":"sh/wn25wryp","slide":11,"bbox":[265,420,750,145]}
+{"kind":"textbox","id":"sh/bmt43mx4","slide":11,"text":"本项目的驱动","textPreview":"本项目的驱动","textChars":6,"textLines":1,"bbox":[287,434,706,31]}
+{"kind":"textbox","id":"sh/alknuhgj","slide":11,"text":"org.postgresql:postgresql:42.7.13\n\nMaven复制到 target/dependency/","textPreview":"org.postgresql:postgresql:42.7.13 |  | Maven复制到 target/dependency/","textChars":62,"textLines":3,"bbox":[287,472,706,80]}
+{"kind":"notes","id":"nt/tlzbz2","slide":11,"text":""}
+{"kind":"slide","id":"sl/crhpt8","slide":12,"title":"编程能力提升｜实践一｜第05次课","textShapes":10}
+{"kind":"shape","id":"sh/5obq9ov2","slide":12,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/il07ytcb","slide":12,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/3m987edw","slide":12,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/sr2943ud","slide":12,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/dsbqd8vy","slide":12,"text":"12 / 28","textPreview":"12 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/qpkr2tcn","slide":12,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/rqt8byds","slide":12,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/8vypsze9","slide":12,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/twrq14vu","slide":12,"text":"同一个类只改变classpath，结果就会改变","textPreview":"同一个类只改变classpath，结果就会改变","textChars":23,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/d8vy1k3e","slide":12,"bbox":[65,130,550,360]}
+{"kind":"textbox","id":"sh/c72hsf2t","slide":12,"text":"不含驱动JAR","textPreview":"不含驱动JAR","textChars":7,"textLines":1,"bbox":[85,142,510,25]}
+{"kind":"textbox","id":"sh/b6tgzul8","slide":12,"text":"java -cp target/classes \\\n  edu.ynu.p1.v04.Course0DriverCheck\n\nClassNotFoundException:\norg.postgresql.Driver","textPreview":"java -cp target/classes \\ |   edu.ynu.p1.v04.Course0DriverCheck |  | ClassNotFoundException: | org.postgresql.Driver","textChars":108,"textLines":5,"bbox":[85,174,510,304]}
+{"kind":"shape","id":"sh/qlkzqpk3","slide":12,"bbox":[650,130,565,360]}
+{"kind":"textbox","id":"sh/lcvy54jq","slide":12,"text":"加入驱动JAR","textPreview":"加入驱动JAR","textChars":7,"textLines":1,"bbox":[670,142,525,25]}
+{"kind":"textbox","id":"sh/0bmhwz25","slide":12,"text":"java -cp 'target/classes:target/dependency/*' \\\n  edu.ynu.p1.v04.Course0DriverCheck\n\nDRIVER_OK org.postgresql.Driver\nJAR=.../postgresql-42.7.13.jar","textPreview":"java -cp 'target/classes:target/dependency/*' \\ |   edu.ynu.p1.v04.Course0DriverCheck |  | DRIVER_OK org.postgresql.Driver | JAR=.../post...","textChars":147,"textLines":5,"bbox":[670,174,525,304]}
+{"kind":"textbox","id":"sh/zadg3u1k","slide":12,"text":"-cp后的冒号分隔两个搜索位置；引号保留通配符给Java处理。","textPreview":"-cp后的冒号分隔两个搜索位置；引号保留通配符给Java处理。","textChars":31,"textLines":1,"bbox":[95,555,1090,45]}
+{"kind":"notes","id":"nt/crhpt8","slide":12,"text":""}
+{"kind":"slide","id":"sl/b71nv9","slide":13,"title":"编程能力提升｜实践一｜第05次课","textShapes":11}
+{"kind":"shape","id":"sh/94veh03u","slide":13,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/m14v65k3","slide":13,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/72dwfalo","slide":13,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/kfmd4v2x","slide":13,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/lgved03i","slide":13,"text":"13 / 28","textPreview":"13 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/ydkv2lk7","slide":13,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/zetwbqlc","slide":13,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/4b6xgz2h","slide":13,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/5wfepk32","slide":13,"text":"Course0把驱动加载失败变成可观察证据","textPreview":"Course0把驱动加载失败变成可观察证据","textChars":21,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/twr2dknq","slide":13,"bbox":[70,135,700,400]}
+{"kind":"textbox","id":"sh/sbi1kf65","slide":13,"text":"Course0DriverCheck.java","textPreview":"Course0DriverCheck.java","textChars":23,"textLines":1,"bbox":[90,147,660,25]}
+{"kind":"textbox","id":"sh/7a9kba5k","slide":13,"text":"Class<?> driver = Class.forName(\n    \"org.postgresql.Driver\");\nString source = driver.getProtectionDomain()\n    .getCodeSource().getLocation().toString();\nSystem.out.println(\"DRIVER_OK \" + driver.getName());\nSystem.out.println(\"JAR=\" + source);","textPreview":"Class<?> driver = Class.forName( |     \"org.postgresql.Driver\"); | String source = driver.getProtectionDomain() |     .getCodeSource().ge...","textChars":244,"textLines":6,"bbox":[90,179,660,344]}
+{"kind":"shape","id":"sh/690jipoz","slide":13,"bbox":[815,155,390,185]}
+{"kind":"textbox","id":"sh/58r29k7e","slide":13,"text":"教师操作","textPreview":"教师操作","textChars":4,"textLines":1,"bbox":[837,169,346,31]}
+{"kind":"textbox","id":"sh/k7i1gf69","slide":13,"text":"先运行缺少JAR的命令，保留异常；再加入JAR，核对实际加载位置。","textPreview":"先运行缺少JAR的命令，保留异常；再加入JAR，核对实际加载位置。","textChars":33,"textLines":1,"bbox":[837,207,346,120]}
+{"kind":"shape","id":"sh/j69k7apo","slide":13,"bbox":[815,380,390,140]}
+{"kind":"textbox","id":"sh/i5gje5o3","slide":13,"text":"学生说明","textPreview":"学生说明","textChars":4,"textLines":1,"bbox":[837,394,346,31]}
+{"kind":"textbox","id":"sh/p4b2l4ny","slide":13,"text":"失败发生在类加载阶段，尚未尝试连接数据库。","textPreview":"失败发生在类加载阶段，尚未尝试连接数据库。","textChars":21,"textLines":1,"bbox":[837,432,346,75]}
+{"kind":"notes","id":"nt/b71nv9","slide":13,"text":""}
+{"kind":"slide","id":"sl/11hpqb","slide":14,"title":"编程能力提升｜实践一｜第05次课","textShapes":16}
+{"kind":"shape","id":"sh/hovalcbm","slide":14,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/u14rqhcb","slide":14,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/v2dsjmtg","slide":14,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/4rm9wrad","slide":14,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/5sfapwby","slide":14,"text":"14 / 28","textPreview":"14 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/ip4ruhc7","slide":14,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/jqdsnmts","slide":14,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/kv29knut","slide":14,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/lwbqdsbe","slide":14,"text":"Course1连接数据库并执行参数化JOIN","textPreview":"Course1连接数据库并执行参数化JOIN","textChars":22,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/187y90ju","slide":14,"bbox":[65,135,650,165]}
+{"kind":"textbox","id":"sh/0nex0v29","slide":14,"text":"一键演示","textPreview":"一键演示","textChars":4,"textLines":1,"bbox":[85,147,610,25]}
+{"kind":"textbox","id":"sh/fm5w7q1o","slide":14,"text":"./prepare_database.sh lesson05_demo\n./demo_course0_course1.sh lesson05_demo","textPreview":"./prepare_database.sh lesson05_demo | ./demo_course0_course1.sh lesson05_demo","textChars":75,"textLines":2,"bbox":[85,179,610,109]}
+{"kind":"shape","id":"sh/elwfylk3","slide":14,"bbox":[760,135,445,260]}
+{"kind":"textbox","id":"sh/pc7yd0jq","slide":14,"text":"输出顺序","textPreview":"输出顺序","textChars":4,"textLines":1,"bbox":[782,149,401,31]}
+{"kind":"textbox","id":"sh/obyx4v25","slide":14,"text":"1. Course0-A预期失败\n2. Course0-B输出DRIVER_OK\n3. Course1输出S002历史记录\n4. 末行ROWS=1","textPreview":"1. Course0-A预期失败 | 2. Course0-B输出DRIVER_OK | 3. Course1输出S002历史记录 | 4. 末行ROWS=1","textChars":73,"textLines":4,"bbox":[782,187,401,195]}
+{"kind":"shape","id":"sh/napgba10","slide":14,"bbox":[72,465,262,92]}
+{"kind":"textbox","id":"sh/29gf25kf","slide":14,"text":"加载配置","textPreview":"加载配置","textChars":4,"textLines":1,"bbox":[82,475,242,72]}
+{"kind":"textbox","id":"sh/xgryhkj2","slide":14,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[334,487,24,40]}
+{"kind":"shape","id":"sh/cfix8f2h","slide":14,"bbox":[358,465,262,92]}
+{"kind":"textbox","id":"sh/wvq90nep","slide":14,"text":"建立连接","textPreview":"建立连接","textChars":4,"textLines":1,"bbox":[368,475,242,72]}
+{"kind":"textbox","id":"sh/hwjqtsva","slide":14,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[620,487,24,40]}
+{"kind":"shape","id":"sh/ut8rydwz","slide":14,"bbox":[644,465,262,92]}
+{"kind":"textbox","id":"sh/vuh8rid4","slide":14,"text":"绑定参数","textPreview":"绑定参数","textChars":4,"textLines":1,"bbox":[654,475,242,72]}
+{"kind":"textbox","id":"sh/4za9one1","slide":14,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[906,487,24,40]}
+{"kind":"shape","id":"sh/50jqxsvm","slide":14,"bbox":[930,465,262,92]}
+{"kind":"textbox","id":"sh/ixsr2dwv","slide":14,"text":"读取结果","textPreview":"读取结果","textChars":4,"textLines":1,"bbox":[940,475,242,72]}
+{"kind":"notes","id":"nt/11hpqb","slide":14,"text":""}
+{"kind":"slide","id":"sl/7okppm","slide":15,"title":"编程能力提升｜实践一｜第05次课","textShapes":19}
+{"kind":"shape","id":"sh/cjuh4by5","slide":15,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/ril0b6hk","slide":15,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/qhcz21gz","slide":15,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/183ihgzm","slide":15,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/07u18by1","slide":15,"text":"15 / 28","textPreview":"15 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/zml0f6hg","slide":15,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/elcz61gv","slide":15,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/hcji5czi","slide":15,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/gbahwryx","slide":15,"text":"JDBC查询由六个可检查步骤组成","textPreview":"JDBC查询由六个可检查步骤组成","textChars":16,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/u90ji50n","slide":15,"bbox":[72,225,166.67,92]}
+{"kind":"textbox","id":"sh/va90bah8","slide":15,"text":"读取配置","textPreview":"读取配置","textChars":4,"textLines":1,"bbox":[82,235,146.67,72]}
+{"kind":"textbox","id":"sh/wbi1kfit","slide":15,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[238.67,247,24,40]}
+{"kind":"shape","id":"sh/hcridkze","slide":15,"bbox":[262.67,225,166.67,92]}
+{"kind":"textbox","id":"sh/id0jmp0z","slide":15,"text":"打开Connection","textPreview":"打开Connection","textChars":12,"textLines":1,"bbox":[272.67,235,146.67,72]}
+{"kind":"textbox","id":"sh/3e90fuhk","slide":15,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[429.33,247,24,40]}
+{"kind":"shape","id":"sh/4fi1ozip","slide":15,"bbox":[453.33,225,166.67,92]}
+{"kind":"textbox","id":"sh/5gbihkza","slide":15,"text":"准备SQL","textPreview":"准备SQL","textChars":5,"textLines":1,"bbox":[463.33,235,146.67,72]}
+{"kind":"textbox","id":"sh/qhkjqp0v","slide":15,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[620,247,24,40]}
+{"kind":"shape","id":"sh/rit0juhg","slide":15,"bbox":[644,225,166.67,92]}
+{"kind":"textbox","id":"sh/n6t07uxo","slide":15,"text":"绑定参数","textPreview":"绑定参数","textChars":4,"textLines":1,"bbox":[654,235,146.67,72]}
+{"kind":"textbox","id":"sh/25kze9w3","slide":15,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[810.67,247,24,40]}
+{"kind":"shape","id":"sh/p8vi94fe","slide":15,"bbox":[834.67,225,166.67,92]}
+{"kind":"textbox","id":"sh/o7mhgze9","slide":15,"text":"执行查询","textPreview":"执行查询","textChars":4,"textLines":1,"bbox":[844.67,235,146.67,72]}
+{"kind":"textbox","id":"sh/fit03uxc","slide":15,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[1001.33,247,24,40]}
+{"kind":"shape","id":"sh/ehkzapwr","slide":15,"bbox":[1025.33,225,166.67,92]}
+{"kind":"textbox","id":"sh/1kbi54fi","slide":15,"text":"关闭资源","textPreview":"关闭资源","textChars":4,"textLines":1,"bbox":[1035.33,235,146.67,72]}
+{"kind":"textbox","id":"sh/0j2hczex","slide":15,"text":"try-with-resources负责关闭Connection、PreparedStatement和ResultSet。","textPreview":"try-with-resources负责关闭Connection、PreparedStatement和ResultSet。","textChars":61,"textLines":1,"bbox":[100,405,1080,48]}
+{"kind":"shape","id":"sh/re90zaxg","slide":15,"bbox":[265,500,750,120]}
+{"kind":"textbox","id":"sh/qd0z65wv","slide":15,"text":"课堂检查点","textPreview":"课堂检查点","textChars":5,"textLines":1,"bbox":[287,514,706,31]}
+{"kind":"textbox","id":"sh/wjyx0but","slide":15,"text":"学生在源码中逐一指出六个步骤，并说明每一步失败时会看到什么。","textPreview":"学生在源码中逐一指出六个步骤，并说明每一步失败时会看到什么。","textChars":30,"textLines":1,"bbox":[287,552,706,55]}
+{"kind":"notes","id":"nt/7okppm","slide":15,"text":""}
+{"kind":"slide","id":"sl/12ykke","slide":16,"title":"编程能力提升｜实践一｜第05次课","textShapes":11}
+{"kind":"shape","id":"sh/be5cju94","slide":16,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/wfedczqp","slide":16,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/xgnul4ra","slide":16,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/mpcv6p8n","slide":16,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/nqlcfa98","slide":16,"text":"16 / 28","textPreview":"16 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/ored8fqt","slide":16,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/9snuhkre","slide":16,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/elcb258r","slide":16,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/zmlcba9w","slide":16,"text":"配置文件和环境变量提供连接参数","textPreview":"配置文件和环境变量提供连接参数","textChars":15,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/nu94zapo","slide":16,"bbox":[65,135,620,180]}
+{"kind":"textbox","id":"sh/2t03q5o3","slide":16,"text":"config.example.properties","textPreview":"config.example.properties","textChars":25,"textLines":1,"bbox":[85,147,580,25]}
+{"kind":"textbox","id":"sh/pwrm1k7e","slide":16,"text":"db.url=jdbc:postgresql://localhost:5432/lesson05_demo\ndb.user=your_user\ndb.password=your_password","textPreview":"db.url=jdbc:postgresql://localhost:5432/lesson05_demo | db.user=your_user | db.password=your_password","textChars":97,"textLines":3,"bbox":[85,179,580,124]}
+{"kind":"shape","id":"sh/ovilsf69","slide":16,"bbox":[65,355,620,210]}
+{"kind":"textbox","id":"sh/byt43upk","slide":16,"text":"环境变量覆盖配置文件","textPreview":"环境变量覆盖配置文件","textChars":10,"textLines":1,"bbox":[85,367,580,25]}
+{"kind":"textbox","id":"sh/axk3upoz","slide":16,"text":"DB_URL=jdbc:postgresql://localhost:5432/lesson05_demo \\\nDB_USER=\"$USER\" DB_PASSWORD='' \\\njava -Dfile.encoding=UTF-8 -cp \\\n'target/classes:target/dependency/*' ...","textPreview":"DB_URL=jdbc:postgresql://localhost:5432/lesson05_demo \\ | DB_USER=\"$USER\" DB_PASSWORD='' \\ | java -Dfile.encoding=UTF-8 -cp \\ | 'target/c...","textChars":162,"textLines":4,"bbox":[85,399,580,154]}
+{"kind":"shape","id":"sh/x0bm5k7q","slide":16,"bbox":[735,155,455,285]}
+{"kind":"textbox","id":"sh/cz2lwz65","slide":16,"text":"提交规则","textPreview":"提交规则","textChars":4,"textLines":1,"bbox":[757,169,411,31]}
+{"kind":"textbox","id":"sh/r2pkrqpg","slide":16,"text":"提交 config.example.properties 和读取代码。\n\n不要提交 config.properties、真实用户口令或本机绝对路径。","textPreview":"提交 config.example.properties 和读取代码。 |  | 不要提交 config.properties、真实用户口令或本机绝对路径。","textChars":74,"textLines":3,"bbox":[757,207,411,220]}
+{"kind":"notes","id":"nt/12ykke","slide":16,"text":""}
+{"kind":"slide","id":"sl/0gaf7d","slide":17,"title":"编程能力提升｜实践一｜第05次课","textShapes":11}
+{"kind":"shape","id":"sh/5obul03u","slide":17,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/il0bql4j","slide":17,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/3mtsjq5o","slide":17,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/sr2twvml","slide":17,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/dsbup036","slide":17,"text":"17 / 28","textPreview":"17 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/qpkbu54f","slide":17,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/rqtcnal0","slide":17,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/8vitkbm1","slide":17,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/twradgnm","slide":17,"text":"PreparedStatement把SQL结构和输入分开","textPreview":"PreparedStatement把SQL结构和输入分开","textChars":28,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/dojyhwrq","slide":17,"bbox":[65,135,700,405]}
+{"kind":"textbox","id":"sh/snah8ra5","slide":17,"text":"Course1JoinQuery.java","textPreview":"Course1JoinQuery.java","textChars":21,"textLines":1,"bbox":[85,147,660,25]}
+{"kind":"textbox","id":"sh/rm1gfm9k","slide":17,"text":"String sql = \"... WHERE s.student_id = ?\";\ntry (PreparedStatement ps =\n       connection.prepareStatement(sql)) {\n    ps.setString(1, studentId);\n    try (ResultSet rows = ps.executeQuery()) {\n        ...\n    }\n}","textPreview":"String sql = \"... WHERE s.student_id = ?\"; | try (PreparedStatement ps = |        connection.prepareStatement(sql)) { |     ps.setString(...","textChars":212,"textLines":8,"bbox":[85,179,660,349]}
+{"kind":"shape","id":"sh/qlsz6hsz","slide":17,"bbox":[810,160,390,170]}
+{"kind":"textbox","id":"sh/1c3ylwrm","slide":17,"text":"参数编号从1开始","textPreview":"参数编号从1开始","textChars":8,"textLines":1,"bbox":[832,174,346,31]}
+{"kind":"textbox","id":"sh/0bahcra1","slide":17,"text":"问号是参数位置。`setString(1, studentId)`只绑定值，不改变SQL结构。","textPreview":"问号是参数位置。`setString(1, studentId)`只绑定值，不改变SQL结构。","textChars":47,"textLines":1,"bbox":[832,212,346,105]}
+{"kind":"shape","id":"sh/fa1gj69w","slide":17,"bbox":[810,380,390,150]}
+{"kind":"textbox","id":"sh/epsza1sb","slide":17,"text":"课堂修改","textPreview":"课堂修改","textChars":4,"textLines":1,"bbox":[832,394,346,31]}
+{"kind":"textbox","id":"sh/pg3ipgry","slide":17,"text":"把S002改为S001，先预测行数和passed，再运行核对。","textPreview":"把S002改为S001，先预测行数和passed，再运行核对。","textChars":31,"textLines":1,"bbox":[832,432,346,85]}
+{"kind":"notes","id":"nt/0gaf7d","slide":17,"text":""}
+{"kind":"slide","id":"sl/8reajp","slide":18,"title":"编程能力提升｜实践一｜第05次课","textShapes":17}
+{"kind":"shape","id":"sh/gnuxsf69","slide":18,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/fmlgzapo","slide":18,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/elcfq5o3","slide":18,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/tkjyx07i","slide":18,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/sjaxof6d","slide":18,"text":"18 / 28","textPreview":"18 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/ri1gvaps","slide":18,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/6hsfm5o7","slide":18,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/5gjet07m","slide":18,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/4vaxkv61","slide":18,"text":"ResultSet按列名读取每一行","textPreview":"ResultSet按列名读取每一行","textChars":17,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/a9knylg3","slide":18,"bbox":[65,140,670,360]}
+{"kind":"textbox","id":"sh/batorqho","slide":18,"text":"读取循环","textPreview":"读取循环","textChars":4,"textLines":1,"bbox":[85,152,630,25]}
+{"kind":"textbox","id":"sh/cb250vy9","slide":18,"text":"while (rows.next()) {\n  System.out.printf(\"%s | %s | %s%n\",\n    rows.getString(\"student_id\"),\n    rows.getObject(\"final_score\"),\n    rows.getObject(\"passed\"));\n}\nSystem.out.println(\"ROWS=\" + count);","textPreview":"while (rows.next()) { |   System.out.printf(\"%s | %s | %s%n\", |     rows.getString(\"student_id\"), |     rows.getObject(\"final_score\"), | ...","textChars":198,"textLines":7,"bbox":[85,184,630,304]}
+{"kind":"shape","id":"sh/xcb6t0zu","slide":18,"bbox":[790,140,180.4,72]}
+{"kind":"textbox","id":"sh/250nu1g7","slide":18,"text":"读取动作","textPreview":"读取动作","textChars":4,"textLines":1,"bbox":[800,145,160.4,62]}
+{"kind":"shape","id":"sh/n69on6hs","slide":18,"bbox":[970.4,140,229.6,72]}
+{"kind":"textbox","id":"sh/o7i5wbyx","slide":18,"text":"含义","textPreview":"含义","textChars":2,"textLines":1,"bbox":[980.4,145,209.6,62]}
+{"kind":"shape","id":"sh/p8b6pgzi","slide":18,"bbox":[790,212,180.4,72]}
+{"kind":"textbox","id":"sh/eh0nq1gv","slide":18,"text":"rows.next()","textPreview":"rows.next()","textChars":11,"textLines":1,"bbox":[800,217,160.4,62]}
+{"kind":"shape","id":"sh/f294j6hg","slide":18,"bbox":[970.4,212,229.6,72]}
+{"kind":"textbox","id":"sh/3m5kr2x8","slide":18,"text":"移动到下一行","textPreview":"移动到下一行","textChars":6,"textLines":1,"bbox":[980.4,217,209.6,62]}
+{"kind":"shape","id":"sh/ilw3yxwn","slide":18,"bbox":[790,284,180.4,72]}
+{"kind":"textbox","id":"sh/5872tcfe","slide":18,"text":"getString(...) ","textPreview":"getString(...)","textChars":15,"textLines":1,"bbox":[800,289,160.4,62]}
+{"kind":"shape","id":"sh/4nel07et","slide":18,"bbox":[970.4,284,229.6,72]}
+{"kind":"textbox","id":"sh/rapkv2xk","slide":18,"text":"读取文本列","textPreview":"读取文本列","textChars":5,"textLines":1,"bbox":[980.4,289,209.6,62]}
+{"kind":"shape","id":"sh/q9g32hwz","slide":18,"bbox":[790,356,180.4,72]}
+{"kind":"textbox","id":"sh/dc72xcfa","slide":18,"text":"getObject(...) ","textPreview":"getObject(...)","textChars":15,"textLines":1,"bbox":[800,361,160.4,62]}
+{"kind":"shape","id":"sh/sbyl47ep","slide":18,"bbox":[970.4,356,229.6,72]}
+{"kind":"textbox","id":"sh/7elkjix0","slide":18,"text":"保留NULL或实际值","textPreview":"保留NULL或实际值","textChars":10,"textLines":1,"bbox":[980.4,361,209.6,62]}
+{"kind":"shape","id":"sh/mdcjqdwf","slide":18,"bbox":[790,428,180.4,72]}
+{"kind":"textbox","id":"sh/c7q94fq1","slide":18,"text":"ROWS=1","textPreview":"ROWS=1","textChars":6,"textLines":1,"bbox":[800,433,160.4,62]}
+{"kind":"shape","id":"sh/d8zqdkrm","slide":18,"bbox":[970.4,428,229.6,72]}
+{"kind":"textbox","id":"sh/ql8r2p8b","slide":18,"text":"核对结果粒度","textPreview":"核对结果粒度","textChars":6,"textLines":1,"bbox":[980.4,433,209.6,62]}
+{"kind":"notes","id":"nt/8reajp","slide":18,"text":""}
+{"kind":"slide","id":"sl/5bgchx","slide":19,"title":"编程能力提升｜实践一｜第05次课","textShapes":11}
+{"kind":"shape","id":"sh/54vuh4v6","slide":19,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/i1kb6pcv","slide":19,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/j2tcfudg","slide":19,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/wz2t4zup","slide":19,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/h0bud4va","slide":19,"text":"19 / 28","textPreview":"19 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/uxkb2pcj","slide":19,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/vytcbud4","slide":19,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/gvmdgjut","slide":19,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/1wfupove","slide":19,"text":"Course1的命令、输入和结果形成完整证据","textPreview":"Course1的命令、输入和结果形成完整证据","textChars":22,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/1gfel4jq","slide":19,"bbox":[65,125,720,220]}
+{"kind":"textbox","id":"sh/0f6xszi5","slide":19,"text":"命令","textPreview":"命令","textChars":2,"textLines":1,"bbox":[85,137,680,25]}
+{"kind":"textbox","id":"sh/zexwje1k","slide":19,"text":"DB_URL=jdbc:postgresql://localhost:5432/lesson05_demo \\\njava -Dfile.encoding=UTF-8 \\\n  -cp 'target/classes:target/dependency/*' \\\n  edu.ynu.p1.v04.Course1JoinQuery S002","textPreview":"DB_URL=jdbc:postgresql://localhost:5432/lesson05_demo \\ | java -Dfile.encoding=UTF-8 \\ |   -cp 'target/classes:target/dependency/*' \\ |  ...","textChars":168,"textLines":4,"bbox":[85,169,680,164]}
+{"kind":"shape","id":"sh/et4vq90z","slide":19,"bbox":[65,390,720,125]}
+{"kind":"textbox","id":"sh/dsveh4je","slide":19,"text":"预期关键输出","textPreview":"预期关键输出","textChars":6,"textLines":1,"bbox":[85,402,680,25]}
+{"kind":"textbox","id":"sh/crmdozi9","slide":19,"text":"S002 | ... | 高等数学 | ... | 45.00 | false\nROWS=1","textPreview":"S002 | ... | 高等数学 | ... | 45.00 | false | ROWS=1","textChars":46,"textLines":2,"bbox":[85,434,680,69]}
+{"kind":"shape","id":"sh/rqdwfu1o","slide":19,"bbox":[830,160,365,235]}
+{"kind":"textbox","id":"sh/qp4vmp03","slide":19,"text":"证据检查","textPreview":"证据检查","textChars":4,"textLines":1,"bbox":[852,174,321,31]}
+{"kind":"textbox","id":"sh/xozetojy","slide":19,"text":"类名、参数、classpath、数据库名、结果列和行数必须与仓库制品一致。","textPreview":"类名、参数、classpath、数据库名、结果列和行数必须与仓库制品一致。","textChars":37,"textLines":1,"bbox":[852,212,321,170]}
+{"kind":"notes","id":"nt/5bgchx","slide":19,"text":""}
+{"kind":"slide","id":"sl/fa2io7","slide":20,"title":"编程能力提升｜实践一｜第05次课","textShapes":24}
+{"kind":"shape","id":"sh/w3u9crad","slide":20,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/v2ls3mts","slide":20,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/u1crahsn","slide":20,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/5s3a9wba","slide":20,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/4rutgbap","slide":20,"text":"20 / 28","textPreview":"20 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/jqls76t4","slide":20,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/ipcre1sj","slide":20,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/twnadgb6","slide":20,"text":"v0.3→v0.4","textPreview":"v0.3→v0.4","textChars":9,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/svetkbal","slide":20,"text":"v0.4迁移补齐历史事实和重修策略","textPreview":"v0.4迁移补齐历史事实和重修策略","textChars":17,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/mx87u50n","slide":20,"bbox":[65,125,230,71.67]}
+{"kind":"textbox","id":"sh/7ihonah8","slide":20,"text":"对象","textPreview":"对象","textChars":2,"textLines":1,"bbox":[75,130,210,61.67]}
+{"kind":"shape","id":"sh/8japwfid","slide":20,"bbox":[295,125,439.09,71.67]}
+{"kind":"textbox","id":"sh/9kj6pkzy","slide":20,"text":"新增内容","textPreview":"新增内容","textChars":4,"textLines":1,"bbox":[305,130,419.09,61.67]}
+{"kind":"shape","id":"sh/uls7y50j","slide":20,"bbox":[734.09,125,480.91,71.67]}
+{"kind":"textbox","id":"sh/vm1orah4","slide":20,"text":"用途","textPreview":"用途","textChars":2,"textLines":1,"bbox":[744.09,130,460.91,61.67]}
+{"kind":"shape","id":"sh/wnap0fip","slide":20,"bbox":[65,196.67,230,71.67]}
+{"kind":"textbox","id":"sh/hojqtkza","slide":20,"text":"Course","textPreview":"Course","textChars":6,"textLines":1,"bbox":[75,201.67,210,61.67]}
+{"kind":"shape","id":"sh/apo7ml0f","slide":20,"bbox":[295,196.67,439.09,71.67]}
+{"kind":"textbox","id":"sh/bqxovqh0","slide":20,"text":"retake_policy","textPreview":"retake_policy","textChars":13,"textLines":1,"bbox":[305,201.67,419.09,61.67]}
+{"kind":"shape","id":"sh/fud4nmxs","slide":20,"bbox":[734.09,196.67,480.91,71.67]}
+{"kind":"textbox","id":"sh/et43uhg7","slide":20,"text":"FAILED_ONLY或ALLOW_IMPROVEMENT","textPreview":"FAILED_ONLY或ALLOW_IMPROVEMENT","textChars":29,"textLines":1,"bbox":[744.09,201.67,460.91,61.67]}
+{"kind":"shape","id":"sh/1wvmpwfi","slide":20,"bbox":[65,268.33,230,71.67]}
+{"kind":"textbox","id":"sh/0vmlwryd","slide":20,"text":"Enrollment","textPreview":"Enrollment","textChars":10,"textLines":1,"bbox":[75,273.33,210,61.67]}
+{"kind":"shape","id":"sh/r6t4j2xg","slide":20,"bbox":[295,268.33,439.09,71.67]}
+{"kind":"textbox","id":"sh/65k3qhgv","slide":20,"text":"final_score","textPreview":"final_score","textChars":11,"textLines":1,"bbox":[305,273.33,419.09,61.67]}
+{"kind":"shape","id":"sh/tsbmlcfm","slide":20,"bbox":[734.09,268.33,480.91,71.67]}
+{"kind":"textbox","id":"sh/s72ls7y1","slide":20,"text":"0—100或NULL","textPreview":"0—100或NULL","textChars":10,"textLines":1,"bbox":[744.09,273.33,460.91,61.67]}
+{"kind":"shape","id":"sh/b2x4v6x0","slide":20,"bbox":[65,340,230,71.67]}
+{"kind":"textbox","id":"sh/a1on21gf","slide":20,"text":"Enrollment","textPreview":"Enrollment","textChars":10,"textLines":1,"bbox":[75,345,210,61.67]}
+{"kind":"shape","id":"sh/87y1w3ex","slide":20,"bbox":[295,340,439.09,71.67]}
+{"kind":"textbox","id":"sh/987ip8vi","slide":20,"text":"passed","textPreview":"passed","textChars":6,"textLines":1,"bbox":[305,345,419.09,61.67]}
+{"kind":"shape","id":"sh/m5gjutwr","slide":20,"bbox":[734.09,340,480.91,71.67]}
+{"kind":"textbox","id":"sh/76p0nydc","slide":20,"text":"历史是否通过","textPreview":"历史是否通过","textChars":6,"textLines":1,"bbox":[744.09,345,460.91,61.67]}
+{"kind":"shape","id":"sh/wbi103et","slide":20,"bbox":[65,411.67,230,71.67]}
+{"kind":"textbox","id":"sh/hcr2t8ve","slide":20,"text":"测试数据","textPreview":"测试数据","textChars":4,"textLines":1,"bbox":[75,416.67,210,61.67]}
+{"kind":"shape","id":"sh/u90jydwn","slide":20,"bbox":[295,411.67,439.09,71.67]}
+{"kind":"textbox","id":"sh/va90ryd8","slide":20,"text":"2026-SPRING","textPreview":"2026-SPRING","textChars":11,"textLines":1,"bbox":[305,416.67,419.09,61.67]}
+{"kind":"shape","id":"sh/4zi14ne5","slide":20,"bbox":[734.09,411.67,480.91,71.67]}
+{"kind":"textbox","id":"sh/50r2xsva","slide":20,"text":"S001通过、S002未通过","textPreview":"S001通过、S002未通过","textChars":14,"textLines":1,"bbox":[744.09,416.67,460.91,61.67]}
+{"kind":"shape","id":"sh/5wzaxove","slide":20,"bbox":[65,483.33,230,71.67]}
+{"kind":"textbox","id":"sh/4vqtojet","slide":20,"text":"并发数据","textPreview":"并发数据","textChars":4,"textLines":1,"bbox":[75,488.33,210,61.67]}
+{"kind":"shape","id":"sh/3ahsved8","slide":20,"bbox":[295,483.33,439.09,71.67]}
+{"kind":"textbox","id":"sh/i98bm9w3","slide":20,"text":"CS102-01容量1","textPreview":"CS102-01容量1","textChars":11,"textLines":1,"bbox":[305,488.33,419.09,61.67]}
+{"kind":"shape","id":"sh/h8zat4vi","slide":20,"bbox":[734.09,483.33,480.91,71.67]}
+{"kind":"textbox","id":"sh/g7q9kzex","slide":20,"text":"两名学生竞争最后一席","textPreview":"两名学生竞争最后一席","textChars":10,"textLines":1,"bbox":[744.09,488.33,460.91,61.67]}
+{"kind":"textbox","id":"sh/v6hsrudc","slide":20,"text":"迁移脚本从v0.3继续执行，不重新创建平行数据库。","textPreview":"迁移脚本从v0.3继续执行，不重新创建平行数据库。","textChars":25,"textLines":1,"bbox":[120,590,1040,38]}
+{"kind":"notes","id":"nt/fa2io7","slide":20,"text":""}
+{"kind":"slide","id":"sl/kaahhr","slide":21,"title":"编程能力提升｜实践一｜第05次课","textShapes":19}
+{"kind":"shape","id":"sh/n6l8zid8","slide":21,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/o7up8nut","slide":21,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/983q1sve","slide":21,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/ehs72dcr","slide":21,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/fi1ovidc","slide":21,"text":"21 / 28","textPreview":"21 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/03ap4nuh","slide":21,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/1436x8v2","slide":21,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/ydw7excv","slide":21,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/je5872dg","slide":21,"text":"固定规则顺序保证拒绝原因稳定","textPreview":"固定规则顺序保证拒绝原因稳定","textChars":14,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/3y1gn6ho","slide":21,"bbox":[72,170,262,92]}
+{"kind":"textbox","id":"sh/2xszu103","slide":21,"text":"锁定教学班","textPreview":"锁定教学班","textChars":5,"textLines":1,"bbox":[82,180,242,72]}
+{"kind":"textbox","id":"sh/p0jypgzu","slide":21,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[334,192,24,40]}
+{"kind":"shape","id":"sh/4zahwbi9","slide":21,"bbox":[358,170,262,92]}
+{"kind":"textbox","id":"sh/r2lgrqhk","slide":21,"text":"检查学生","textPreview":"检查学生","textChars":4,"textLines":1,"bbox":[368,180,242,72]}
+{"kind":"textbox","id":"sh/q1czyl0f","slide":21,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[620,192,24,40]}
+{"kind":"shape","id":"sh/d43ytgzq","slide":21,"bbox":[644,170,262,92]}
+{"kind":"textbox","id":"sh/c3uh0vy5","slide":21,"text":"历史重修","textPreview":"历史重修","textChars":4,"textLines":1,"bbox":[654,180,242,72]}
+{"kind":"textbox","id":"sh/z6l0vqhw","slide":21,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[906,192,24,40]}
+{"kind":"shape","id":"sh/e5cz2lgb","slide":21,"bbox":[930,170,262,92]}
+{"kind":"textbox","id":"sh/ax0batov","slide":21,"text":"同期重复","textPreview":"同期重复","textChars":4,"textLines":1,"bbox":[940,180,242,72]}
+{"kind":"shape","id":"sh/vy9sjy5g","slide":21,"bbox":[72,360,357.33,92]}
+{"kind":"textbox","id":"sh/wzitc3m1","slide":21,"text":"跨校协议与配额","textPreview":"跨校协议与配额","textChars":7,"textLines":1,"bbox":[82,370,337.33,72]}
+{"kind":"textbox","id":"sh/x0ralon6","slide":21,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[429.33,382,24,40]}
+{"kind":"shape","id":"sh/m9gb69oj","slide":21,"bbox":[453.33,360,357.33,92]}
+{"kind":"textbox","id":"sh/napsfe54","slide":21,"text":"总容量","textPreview":"总容量","textChars":3,"textLines":1,"bbox":[463.33,370,337.33,72]}
+{"kind":"textbox","id":"sh/8byt8j6p","slide":21,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[810.67,382,24,40]}
+{"kind":"shape","id":"sh/9w7ahona","slide":21,"bbox":[834.67,360,357.33,92]}
+{"kind":"textbox","id":"sh/65kbid43","slide":21,"text":"写入并提交","textPreview":"写入并提交","textChars":5,"textLines":1,"bbox":[844.67,370,337.33,72]}
+{"kind":"shape","id":"sh/76tcri5o","slide":21,"bbox":[265,525,750,105]}
+{"kind":"textbox","id":"sh/10vehc7q","slide":21,"text":"本课统一约定","textPreview":"本课统一约定","textChars":6,"textLines":1,"bbox":[287,539,706,31]}
+{"kind":"textbox","id":"sh/gzmd8765","slide":21,"text":"历史资格先于同期重复。PPT、EnrollmentService和IntegrationCheck都采用这一顺序。","textPreview":"历史资格先于同期重复。PPT、EnrollmentService和IntegrationCheck都采用这一顺序。","textChars":57,"textLines":1,"bbox":[287,577,706,40]}
+{"kind":"notes","id":"nt/kaahhr","slide":21,"text":""}
+{"kind":"slide","id":"sl/ckszmg","slide":22,"title":"编程能力提升｜实践一｜第05次课","textShapes":11}
+{"kind":"shape","id":"sh/jypsn65g","slide":22,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/4jy9wbm1","slide":22,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/5krapgnm","slide":22,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/utgrq1oz","slide":22,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/vupsj65k","slide":22,"text":"22 / 28","textPreview":"22 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/wvy9sr65","slide":22,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/hw7alwnq","slide":22,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/mpwrmho3","slide":22,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/7q5sfm58","slide":22,"text":"一次选课使用一个事务边界","textPreview":"一次选课使用一个事务边界","textChars":12,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/fupwve1k","slide":22,"bbox":[65,135,650,390]}
+{"kind":"textbox","id":"sh/etgfm9kz","slide":22,"text":"EnrollmentService.enroll","textPreview":"EnrollmentService.enroll","textChars":24,"textLines":1,"bbox":[85,147,610,25]}
+{"kind":"textbox","id":"sh/1w7exojq","slide":22,"text":"connection.setAutoCommit(false);\ntry {\n  lockClass(...);\n  checkRules(...);\n  insertEnrollment(...);\n  connection.commit();\n} catch (RuleViolation problem) {\n  connection.rollback();\n}","textPreview":"connection.setAutoCommit(false); | try { |   lockClass(...); |   checkRules(...); |   insertEnrollment(...); |   connection.commit(); | }...","textChars":184,"textLines":9,"bbox":[85,179,610,334]}
+{"kind":"shape","id":"sh/0vyxoj25","slide":22,"bbox":[760,150,430,145]}
+{"kind":"textbox","id":"sh/ny9wzy1g","slide":22,"text":"提交路径","textPreview":"提交路径","textChars":4,"textLines":1,"bbox":[782,164,386,31]}
+{"kind":"textbox","id":"sh/2x0fqtkv","slide":22,"text":"全部检查通过，写入选课记录，然后COMMIT。","textPreview":"全部检查通过，写入选课记录，然后COMMIT。","textChars":23,"textLines":1,"bbox":[782,202,386,80]}
+{"kind":"shape","id":"sh/pkre1ojm","slide":22,"bbox":[760,350,430,145]}
+{"kind":"textbox","id":"sh/ozixsj21","slide":22,"text":"拒绝路径","textPreview":"拒绝路径","textChars":4,"textLines":1,"bbox":[782,364,386,31]}
+{"kind":"textbox","id":"sh/j25wnulc","slide":22,"text":"任何规则失败都ROLLBACK，不留下部分写入。","textPreview":"任何规则失败都ROLLBACK，不留下部分写入。","textChars":24,"textLines":1,"bbox":[782,402,386,80]}
+{"kind":"notes","id":"nt/ckszmg","slide":22,"text":""}
+{"kind":"slide","id":"sl/mc0g1c","slide":23,"title":"编程能力提升｜实践一｜第05次课","textShapes":22}
+{"kind":"shape","id":"sh/dkfmloby","slide":23,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/qxo3qtc7","slide":23,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/bix4jyds","slide":23,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/ovmlojuh","slide":23,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/pwv2hov2","slide":23,"text":"23 / 28","textPreview":"23 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/2t43m9cb","slide":23,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/3udkfedw","slide":23,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/8rql0nul","slide":23,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/9szmt8b6","slide":23,"text":"没有锁时，两个请求都可能看到最后一席","textPreview":"没有锁时，两个请求都可能看到最后一席","textChars":18,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/lsf2dsj6","slide":23,"bbox":[70,135,130.96,72]}
+{"kind":"textbox","id":"sh/0r614nil","slide":23,"text":"时刻","textPreview":"时刻","textChars":2,"textLines":1,"bbox":[80,140,110.96,62]}
+{"kind":"shape","id":"sh/zqxkbi10","slide":23,"bbox":[200.96,135,327.4,72]}
+{"kind":"textbox","id":"sh/ypoj2d0f","slide":23,"text":"请求A","textPreview":"请求A","textChars":3,"textLines":1,"bbox":[210.96,140,307.4,62]}
+{"kind":"shape","id":"sh/dof298ja","slide":23,"bbox":[528.37,135,327.4,72]}
+{"kind":"textbox","id":"sh/cn610nip","slide":23,"text":"请求B","textPreview":"请求B","textChars":3,"textLines":1,"bbox":[538.37,140,307.4,62]}
+{"kind":"shape","id":"sh/b2xk7i14","slide":23,"bbox":[855.77,135,349.23,72]}
+{"kind":"textbox","id":"sh/q1ojyd0j","slide":23,"text":"数据库事实","textPreview":"数据库事实","textChars":5,"textLines":1,"bbox":[865.77,140,329.23,62]}
+{"kind":"shape","id":"sh/xkj2lcje","slide":23,"bbox":[70,207,130.96,72]}
+{"kind":"textbox","id":"sh/wjqlc7it","slide":23,"text":"T1","textPreview":"T1","textChars":2,"textLines":1,"bbox":[80,212,110.96,62]}
+{"kind":"shape","id":"sh/gfid4fuh","slide":23,"bbox":[200.96,207,327.4,72]}
+{"kind":"textbox","id":"sh/hgruxkvm","slide":23,"text":"查询余量=1","textPreview":"查询余量=1","textChars":6,"textLines":1,"bbox":[210.96,212,307.4,62]}
+{"kind":"shape","id":"sh/ud0v25cb","slide":23,"bbox":[528.37,207,327.4,72]}
+{"kind":"shape","id":"sh/fe9cvadw","slide":23,"bbox":[538.37,212,307.4,62]}
+{"kind":"shape","id":"sh/sbid0vu5","slide":23,"bbox":[855.77,207,349.23,72]}
+{"kind":"textbox","id":"sh/tcrut0vq","slide":23,"text":"0人","textPreview":"0人","textChars":2,"textLines":1,"bbox":[865.77,212,329.23,62]}
+{"kind":"shape","id":"sh/69gvy5cz","slide":23,"bbox":[70,279,130.96,72]}
+{"kind":"textbox","id":"sh/7a9cradk","slide":23,"text":"T2","textPreview":"T2","textChars":2,"textLines":1,"bbox":[80,284,110.96,62]}
+{"kind":"shape","id":"sh/k7ydwvu9","slide":23,"bbox":[200.96,279,327.4,72]}
+{"kind":"shape","id":"sh/587up0ve","slide":23,"bbox":[210.96,284,307.4,62]}
+{"kind":"shape","id":"sh/ni5wfqxg","slide":23,"bbox":[528.37,279,327.4,72]}
+{"kind":"textbox","id":"sh/mhwv6lgv","slide":23,"text":"查询余量=1","textPreview":"查询余量=1","textChars":6,"textLines":1,"bbox":[538.37,284,307.4,62]}
+{"kind":"shape","id":"sh/947eh0fm","slide":23,"bbox":[855.77,279,349.23,72]}
+{"kind":"textbox","id":"sh/83yd8ve1","slide":23,"text":"0人","textPreview":"0人","textChars":2,"textLines":1,"bbox":[865.77,284,329.23,62]}
+{"kind":"shape","id":"sh/v6pwjqxc","slide":23,"bbox":[70,351,130.96,72]}
+{"kind":"textbox","id":"sh/a5gva5w7","slide":23,"text":"T3","textPreview":"T3","textChars":2,"textLines":1,"bbox":[80,356,110.96,62]}
+{"kind":"shape","id":"sh/x87el0fi","slide":23,"bbox":[200.96,351,327.4,72]}
+{"kind":"textbox","id":"sh/w7ydcvex","slide":23,"text":"INSERT成功","textPreview":"INSERT成功","textChars":8,"textLines":1,"bbox":[210.96,356,307.4,62]}
+{"kind":"shape","id":"sh/ja9wnaxo","slide":23,"bbox":[528.37,351,327.4,72]}
+{"kind":"shape","id":"sh/i9gfe5w3","slide":23,"bbox":[538.37,356,307.4,62]}
+{"kind":"shape","id":"sh/idofa94f","slide":23,"bbox":[855.77,351,349.23,72]}
+{"kind":"textbox","id":"sh/3ehgje50","slide":23,"text":"1人","textPreview":"1人","textChars":2,"textLines":1,"bbox":[865.77,356,329.23,62]}
+{"kind":"shape","id":"sh/4fqhcjm5","slide":23,"bbox":[70,423,130.96,72]}
+{"kind":"textbox","id":"sh/5gzylonq","slide":23,"text":"T4","textPreview":"T4","textChars":2,"textLines":1,"bbox":[80,428,110.96,62]}
+{"kind":"shape","id":"sh/qh8zet4b","slide":23,"bbox":[200.96,423,327.4,72]}
+{"kind":"shape","id":"sh/rihgny5w","slide":23,"bbox":[210.96,428,307.4,62]}
+{"kind":"shape","id":"sh/cjqhg3mh","slide":23,"bbox":[528.37,423,327.4,72]}
+{"kind":"textbox","id":"sh/dkzypon2","slide":23,"text":"INSERT成功","textPreview":"INSERT成功","textChars":8,"textLines":1,"bbox":[538.37,428,307.4,62]}
+{"kind":"shape","id":"sh/6l4f2p47","slide":23,"bbox":[855.77,423,349.23,72]}
+{"kind":"textbox","id":"sh/7mdgbu5s","slide":23,"text":"2人：超卖","textPreview":"2人：超卖","textChars":5,"textLines":1,"bbox":[865.77,428,329.23,62]}
+{"kind":"textbox","id":"sh/9cnaxwb6","slide":23,"text":"问题出在查询与写入之间的时间窗口。","textPreview":"问题出在查询与写入之间的时间窗口。","textChars":17,"textLines":1,"bbox":[150,545,980,45]}
+{"kind":"notes","id":"nt/mc0g1c","slide":23,"text":""}
+{"kind":"slide","id":"sl/zg9vtg","slide":24,"title":"编程能力提升｜实践一｜第05次课","textShapes":17}
+{"kind":"shape","id":"sh/1s3mh4ve","slide":24,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/epsnmpwn","slide":24,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/fq14fud8","slide":24,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/s3a5kzex","slide":24,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/dojmdkvi","slide":24,"text":"24 / 28","textPreview":"24 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/q1snipwr","slide":24,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/r214budc","slide":24,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/cze5wje1","slide":24,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/xkn6povm","slide":24,"text":"FOR UPDATE让最后一席检查串行执行","textPreview":"FOR UPDATE让最后一席检查串行执行","textChars":21,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/tkv214zm","slide":24,"bbox":[72,210,204.8,92]}
+{"kind":"textbox","id":"sh/8jm18zih","slide":24,"text":"A锁定班级行","textPreview":"A锁定班级行","textChars":6,"textLines":1,"bbox":[82,220,184.8,72]}
+{"kind":"textbox","id":"sh/7idkzehw","slide":24,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[276.8,232,24,40]}
+{"kind":"shape","id":"sh/6hkj690b","slide":24,"bbox":[300.8,210,204.8,92]}
+{"kind":"textbox","id":"sh/lgb2x4zq","slide":24,"text":"A检查并写入","textPreview":"A检查并写入","textChars":6,"textLines":1,"bbox":[310.8,220,184.8,72]}
+{"kind":"textbox","id":"sh/kf214zi5","slide":24,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[505.6,232,24,40]}
+{"kind":"shape","id":"sh/jutkvuhk","slide":24,"bbox":[529.6,210,204.8,92]}
+{"kind":"textbox","id":"sh/ytkj2p0z","slide":24,"text":"A提交释放锁","textPreview":"A提交释放锁","textChars":6,"textLines":1,"bbox":[539.6,220,184.8,72]}
+{"kind":"textbox","id":"sh/5cf29ozu","slide":24,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[734.4,232,24,40]}
+{"kind":"shape","id":"sh/4b6lgjy9","slide":24,"bbox":[758.4,210,204.8,92]}
+{"kind":"textbox","id":"sh/ove5c76l","slide":24,"text":"B取得锁","textPreview":"B取得锁","textChars":4,"textLines":1,"bbox":[768.4,220,184.8,72]}
+{"kind":"textbox","id":"sh/pwnm5c76","slide":24,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[963.2,232,24,40]}
+{"kind":"shape","id":"sh/2twnaxof","slide":24,"bbox":[987.2,210,204.8,92]}
+{"kind":"textbox","id":"sh/nu5432p0","slide":24,"text":"B看到已满并回滚","textPreview":"B看到已满并回滚","textChars":8,"textLines":1,"bbox":[997.2,220,184.8,72]}
+{"kind":"shape","id":"sh/gru58n6p","slide":24,"bbox":[335,390,610,145]}
+{"kind":"textbox","id":"sh/1s3m1s7a","slide":24,"text":"锁定SQL","textPreview":"锁定SQL","textChars":5,"textLines":1,"bbox":[355,402,570,25]}
+{"kind":"textbox","id":"sh/epc36doj","slide":24,"text":"SELECT ...\nFROM teaching_class tc JOIN course c ...\nWHERE tc.class_id=?\nFOR UPDATE OF tc","textPreview":"SELECT ... | FROM teaching_class tc JOIN course c ... | WHERE tc.class_id=? | FOR UPDATE OF tc","textChars":88,"textLines":4,"bbox":[355,434,570,89]}
+{"kind":"textbox","id":"sh/fql4zip4","slide":24,"text":"锁定对象是目标教学班行。","textPreview":"锁定对象是目标教学班行。","textChars":12,"textLines":1,"bbox":[425,565,430,35]}
+{"kind":"notes","id":"nt/zg9vtg","slide":24,"text":""}
+{"kind":"slide","id":"sl/n9u8os","slide":25,"title":"编程能力提升｜实践一｜第05次课","textShapes":25}
+{"kind":"shape","id":"sh/w32l87a1","slide":25,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/b2tkf29g","slide":25,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/a1036xsv","slide":25,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/l8bmlcri","slide":25,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/k72lcrqx","slide":25,"text":"25 / 28","textPreview":"25 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/j6t4jm9s","slide":25,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/y5k3ahs7","slide":25,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/tcvmpwru","slide":25,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/8bmlgrq9","slide":25,"text":"集成检查用数据库事实证明v0.4","textPreview":"集成检查用数据库事实证明v0.4","textChars":16,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/etcvep47","slide":25,"bbox":[65,120,198.64,73.33]}
+{"kind":"textbox","id":"sh/zulc7u5s","slide":25,"text":"验收","textPreview":"验收","textChars":2,"textLines":1,"bbox":[75,125,178.64,63.33]}
+{"kind":"shape","id":"sh/0vudgzmd","slide":25,"bbox":[263.64,120,439.09,73.33]}
+{"kind":"textbox","id":"sh/1w3u94ni","slide":25,"text":"场景","textPreview":"场景","textChars":2,"textLines":1,"bbox":[273.64,125,419.09,63.33]}
+{"kind":"shape","id":"sh/mxcvi943","slide":25,"bbox":[702.73,120,512.27,73.33]}
+{"kind":"textbox","id":"sh/ny5cbu5o","slide":25,"text":"预期","textPreview":"预期","textChars":2,"textLines":1,"bbox":[712.73,125,492.27,63.33]}
+{"kind":"shape","id":"sh/ozedkzm9","slide":25,"bbox":[65,193.33,198.64,73.33]}
+{"kind":"textbox","id":"sh/90nud4nu","slide":25,"text":"AC-404","textPreview":"AC-404","textChars":6,"textLines":1,"bbox":[75,198.33,178.64,63.33]}
+{"kind":"shape","id":"sh/21sb654z","slide":25,"bbox":[263.64,193.33,439.09,73.33]}
+{"kind":"textbox","id":"sh/321cza5k","slide":25,"text":"已通过者再次修读","textPreview":"已通过者再次修读","textChars":8,"textLines":1,"bbox":[273.64,198.33,419.09,63.33]}
+{"kind":"shape","id":"sh/76xs76lc","slide":25,"bbox":[702.73,193.33,512.27,73.33]}
+{"kind":"textbox","id":"sh/65ore1kr","slide":25,"text":"RETAKE_NOT_ALLOWED","textPreview":"RETAKE_NOT_ALLOWED","textChars":18,"textLines":1,"bbox":[712.73,198.33,492.27,63.33]}
+{"kind":"shape","id":"sh/t8za9g32","slide":25,"bbox":[65,266.67,198.64,73.33]}
+{"kind":"textbox","id":"sh/s7q9gb2x","slide":25,"text":"AC-405","textPreview":"AC-405","textChars":6,"textLines":1,"bbox":[75,271.67,178.64,63.33]}
+{"kind":"shape","id":"sh/j2xs3ml0","slide":25,"bbox":[263.64,266.67,439.09,73.33]}
+{"kind":"textbox","id":"sh/i1ora1kf","slide":25,"text":"未通过者重修","textPreview":"未通过者重修","textChars":6,"textLines":1,"bbox":[273.64,271.67,419.09,63.33]}
+{"kind":"shape","id":"sh/54fa5w36","slide":25,"bbox":[702.73,266.67,512.27,73.33]}
+{"kind":"textbox","id":"sh/k369cr2l","slide":25,"text":"ENROLLED","textPreview":"ENROLLED","textChars":8,"textLines":1,"bbox":[712.73,271.67,492.27,63.33]}
+{"kind":"shape","id":"sh/3yhsfqlk","slide":25,"bbox":[65,340,198.64,73.33]}
+{"kind":"textbox","id":"sh/2x8rmlkz","slide":25,"text":"AC-406","textPreview":"AC-406","textChars":6,"textLines":1,"bbox":[75,345,178.64,63.33]}
+{"kind":"shape","id":"sh/07ixkje5","slide":25,"bbox":[263.64,340,439.09,73.33]}
+{"kind":"textbox","id":"sh/18rytofq","slide":25,"text":"同学期重复","textPreview":"同学期重复","textChars":5,"textLines":1,"bbox":[273.64,345,419.09,63.33]}
+{"kind":"shape","id":"sh/e50fitwz","slide":25,"bbox":[702.73,340,512.27,73.33]}
+{"kind":"textbox","id":"sh/f69grexk","slide":25,"text":"DUPLICATE_TERM_COURSE","textPreview":"DUPLICATE_TERM_COURSE","textChars":21,"textLines":1,"bbox":[712.73,345,492.27,63.33]}
+{"kind":"shape","id":"sh/ov2xo3e1","slide":25,"bbox":[65,413.33,198.64,73.33]}
+{"kind":"textbox","id":"sh/pwbyx8fm","slide":25,"text":"AC-407—409","textPreview":"AC-407—409","textChars":10,"textLines":1,"bbox":[75,418.33,178.64,63.33]}
+{"kind":"shape","id":"sh/290fmtwb","slide":25,"bbox":[263.64,413.33,439.09,73.33]}
+{"kind":"textbox","id":"sh/nu9gvyxw","slide":25,"text":"跨校协议与配额","textPreview":"跨校协议与配额","textChars":7,"textLines":1,"bbox":[273.64,418.33,419.09,63.33]}
+{"kind":"shape","id":"sh/cz2hs3ed","slide":25,"bbox":[702.73,413.33,512.27,73.33]}
+{"kind":"textbox","id":"sh/x0by18fy","slide":25,"text":"拒绝、成功、配额满","textPreview":"拒绝、成功、配额满","textChars":9,"textLines":1,"bbox":[712.73,418.33,492.27,63.33]}
+{"kind":"shape","id":"sh/x83yh8jy","slide":25,"bbox":[65,486.67,198.64,73.33]}
+{"kind":"textbox","id":"sh/w7uh83id","slide":25,"text":"AC-410—411","textPreview":"AC-410—411","textChars":10,"textLines":1,"bbox":[75,491.67,178.64,63.33]}
+{"kind":"shape","id":"sh/v6lgfy1s","slide":25,"bbox":[263.64,486.67,439.09,73.33]}
+{"kind":"textbox","id":"sh/a5cf6t0n","slide":25,"text":"两请求竞争最后一席","textPreview":"两请求竞争最后一席","textChars":9,"textLines":1,"bbox":[273.64,491.67,419.09,63.33]}
+{"kind":"shape","id":"sh/94jydoj2","slide":25,"bbox":[702.73,486.67,512.27,73.33]}
+{"kind":"textbox","id":"sh/83ax4jih","slide":25,"text":"一个成功，库内恰好1人","textPreview":"一个成功，库内恰好1人","textChars":11,"textLines":1,"bbox":[712.73,491.67,492.27,63.33]}
+{"kind":"shape","id":"sh/n21gbe1w","slide":25,"bbox":[335,585,610,65]}
+{"kind":"textbox","id":"sh/mhsf2t0b","slide":25,"text":"自动验证","textPreview":"自动验证","textChars":4,"textLines":1,"bbox":[355,597,570,25]}
+{"kind":"textbox","id":"sh/t0nypsj6","slide":25,"text":"./run_checks.sh lesson05_demo\nALL LESSON-05 CHECKS PASSED","textPreview":"./run_checks.sh lesson05_demo | ALL LESSON-05 CHECKS PASSED","textChars":57,"textLines":2,"bbox":[355,629,570,9]}
+{"kind":"notes","id":"nt/n9u8os","slide":25,"text":""}
+{"kind":"slide","id":"sl/q15xn5","slide":26,"title":"编程能力提升｜实践一｜第05次课","textShapes":26}
+{"kind":"shape","id":"sh/8jmdojmh","slide":26,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/nidwfelw","slide":26,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/mh4vm94r","slide":26,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/xofelo3e","slide":26,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/wnmdsjmt","slide":26,"text":"26 / 28","textPreview":"26 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/vmdwjel8","slide":26,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/al4vq94n","slide":26,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/5cfepo3a","slide":26,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/4b6dw3mp","slide":26,"text":"故障诊断按发生阶段定位","textPreview":"故障诊断按发生阶段定位","textChars":11,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/650nmd07","slide":26,"bbox":[65,120,230,68.57]}
+{"kind":"textbox","id":"sh/769ofi1s","slide":26,"text":"阶段","textPreview":"阶段","textChars":2,"textLines":1,"bbox":[75,125,210,58.57]}
+{"kind":"shape","id":"sh/87i5onid","slide":26,"bbox":[295,120,418.18,68.57]}
+{"kind":"textbox","id":"sh/t8b6hsjy","slide":26,"text":"症状","textPreview":"症状","textChars":2,"textLines":1,"bbox":[305,125,398.18,58.57]}
+{"kind":"shape","id":"sh/u9knqd0j","slide":26,"bbox":[713.18,120,501.82,68.57]}
+{"kind":"textbox","id":"sh/vatoji14","slide":26,"text":"先检查","textPreview":"先检查","textChars":3,"textLines":1,"bbox":[723.18,125,481.82,58.57]}
+{"kind":"shape","id":"sh/gv25sni9","slide":26,"bbox":[65,188.57,230,68.57]}
+{"kind":"textbox","id":"sh/hwb6lsju","slide":26,"text":"编译 / 类加载","textPreview":"编译 / 类加载","textChars":8,"textLines":1,"bbox":[75,193.57,210,58.57]}
+{"kind":"shape","id":"sh/adgnet0z","slide":26,"bbox":[295,188.57,418.18,68.57]}
+{"kind":"textbox","id":"sh/bepo7y1k","slide":26,"text":"ClassNotFoundException","textPreview":"ClassNotFoundException","textChars":22,"textLines":1,"bbox":[305,193.57,398.18,58.57]}
+{"kind":"shape","id":"sh/f6lczqdg","slide":26,"bbox":[713.18,188.57,501.82,68.57]}
+{"kind":"textbox","id":"sh/e5cbqlcv","slide":26,"text":"classpath是否含pgJDBC JAR","textPreview":"classpath是否含pgJDBC JAR","textChars":22,"textLines":1,"bbox":[723.18,193.57,481.82,58.57]}
+{"kind":"shape","id":"sh/183u10v6","slide":26,"bbox":[65,257.14,230,68.57]}
+{"kind":"textbox","id":"sh/g7utsvul","slide":26,"text":"建立连接","textPreview":"建立连接","textChars":4,"textLines":1,"bbox":[75,262.14,210,58.57]}
+{"kind":"shape","id":"sh/r21cvqd4","slide":26,"bbox":[295,257.14,418.18,68.57]}
+{"kind":"textbox","id":"sh/61sbmlcj","slide":26,"text":"Connection refused","textPreview":"Connection refused","textChars":18,"textLines":1,"bbox":[305,262.14,398.18,58.57]}
+{"kind":"shape","id":"sh/t43ux0va","slide":26,"bbox":[713.18,257.14,501.82,68.57]}
+{"kind":"textbox","id":"sh/s3atovup","slide":26,"text":"服务、端口、数据库名","textPreview":"服务、端口、数据库名","textChars":10,"textLines":1,"bbox":[723.18,262.14,481.82,58.57]}
+{"kind":"shape","id":"sh/by5c7ad8","slide":26,"bbox":[65,325.71,230,68.57]}
+{"kind":"textbox","id":"sh/qxwvy5c3","slide":26,"text":"执行SQL","textPreview":"执行SQL","textChars":5,"textLines":1,"bbox":[75,330.71,210,58.57]}
+{"kind":"shape","id":"sh/8j69s7a5","slide":26,"bbox":[295,325.71,418.18,68.57]}
+{"kind":"textbox","id":"sh/94fqlcbq","slide":26,"text":"SQLSTATE 42703","textPreview":"SQLSTATE 42703","textChars":14,"textLines":1,"bbox":[305,330.71,398.18,58.57]}
+{"kind":"shape","id":"sh/mhorqxcf","slide":26,"bbox":[713.18,325.71,501.82,68.57]}
+{"kind":"textbox","id":"sh/7ix8j2t0","slide":26,"text":"真实字段名和迁移状态","textPreview":"真实字段名和迁移状态","textChars":10,"textLines":1,"bbox":[723.18,330.71,481.82,58.57]}
+{"kind":"shape","id":"sh/w7q9wrah","slide":26,"bbox":[65,394.29,230,68.57]}
+{"kind":"textbox","id":"sh/h8zqpwb2","slide":26,"text":"JOIN结果","textPreview":"JOIN结果","textChars":6,"textLines":1,"bbox":[75,399.29,210,58.57]}
+{"kind":"shape","id":"sh/u58ruhsb","slide":26,"bbox":[295,394.29,418.18,68.57]}
+{"kind":"textbox","id":"sh/v6h8nmtw","slide":26,"text":"行数异常","textPreview":"行数异常","textChars":4,"textLines":1,"bbox":[305,399.29,398.18,58.57]}
+{"kind":"shape","id":"sh/4bq90rad","slide":26,"bbox":[713.18,394.29,501.82,68.57]}
+{"kind":"textbox","id":"sh/5czatwby","slide":26,"text":"一行含义、ON条件、筛选","textPreview":"一行含义、ON条件、筛选","textChars":12,"textLines":1,"bbox":[723.18,399.29,481.82,58.57]}
+{"kind":"shape","id":"sh/pkra9wfe","slide":26,"bbox":[65,462.86,230,68.57]}
+{"kind":"textbox","id":"sh/4ji9gryt","slide":26,"text":"读取参数","textPreview":"读取参数","textChars":4,"textLines":1,"bbox":[75,467.86,210,58.57]}
+{"kind":"shape","id":"sh/3i9s7mx8","slide":26,"bbox":[295,462.86,418.18,68.57]}
+{"kind":"textbox","id":"sh/2h0rehgn","slide":26,"text":"参数索引或类型错误","textPreview":"参数索引或类型错误","textChars":9,"textLines":1,"bbox":[305,467.86,398.18,58.57]}
+{"kind":"shape","id":"sh/hgrq5cf2","slide":26,"bbox":[713.18,462.86,501.82,68.57]}
+{"kind":"textbox","id":"sh/gfi9c7yh","slide":26,"text":"问号数量、setXxx编号","textPreview":"问号数量、setXxx编号","textChars":13,"textLines":1,"bbox":[723.18,467.86,481.82,58.57]}
+{"kind":"shape","id":"sh/fep832xc","slide":26,"bbox":[65,531.43,230,68.57]}
+{"kind":"textbox","id":"sh/udgraxgr","slide":26,"text":"输出中文","textPreview":"输出中文","textChars":4,"textLines":1,"bbox":[75,536.43,210,58.57]}
+{"kind":"shape","id":"sh/1cbahgfm","slide":26,"bbox":[295,531.43,418.18,68.57]}
+{"kind":"textbox","id":"sh/0b29obe1","slide":26,"text":"终端显示乱码","textPreview":"终端显示乱码","textChars":6,"textLines":1,"bbox":[305,536.43,398.18,58.57]}
+{"kind":"shape","id":"sh/ylcfm9s7","slide":26,"bbox":[713.18,531.43,501.82,68.57]}
+{"kind":"textbox","id":"sh/zmlgve9s","slide":26,"text":"-Dfile.encoding=UTF-8","textPreview":"-Dfile.encoding=UTF-8","textChars":21,"textLines":1,"bbox":[723.18,536.43,481.82,58.57]}
+{"kind":"notes","id":"nt/q15xn5","slide":26,"text":""}
+{"kind":"slide","id":"sl/4zryel","slide":27,"title":"编程能力提升｜实践一｜第05次课","textShapes":22}
+{"kind":"shape","id":"sh/gjet4rap","slide":27,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/fi5sv694","slide":27,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/uxwb21sz","slide":27,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/twnatwre","slide":27,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/svet0rat","slide":27,"text":"27 / 28","textPreview":"27 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/7ulsrm98","slide":27,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/6tcbyhsn","slide":27,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/ds7u5gri","slide":27,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/crytcvqx","slide":27,"text":"课堂练习保留预测、运行和修复证据","textPreview":"课堂练习保留预测、运行和修复证据","textChars":16,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/yh0jmlw7","slide":27,"bbox":[70,125,227,82]}
+{"kind":"textbox","id":"sh/zi9kvqxs","slide":27,"text":"任务","textPreview":"任务","textChars":2,"textLines":1,"bbox":[80,130,207,72]}
+{"kind":"shape","id":"sh/kji1oved","slide":27,"bbox":[297,125,515.91,82]}
+{"kind":"textbox","id":"sh/lkr2x0vy","slide":27,"text":"操作","textPreview":"操作","textChars":2,"textLines":1,"bbox":[307,130,495.91,72]}
+{"kind":"shape","id":"sh/qtgjilwb","slide":27,"bbox":[812.91,125,392.09,82]}
+{"kind":"textbox","id":"sh/bupkr6xg","slide":27,"text":"当堂检查","textPreview":"当堂检查","textChars":4,"textLines":1,"bbox":[822.91,130,372.09,72]}
+{"kind":"shape","id":"sh/cvy1kbe1","slide":27,"bbox":[70,207,227,82]}
+{"kind":"textbox","id":"sh/xwr2tgfm","slide":27,"text":"修改参数","textPreview":"修改参数","textChars":4,"textLines":1,"bbox":[80,212,207,72]}
+{"kind":"shape","id":"sh/upkju5wf","slide":27,"bbox":[297,207,515.91,82]}
+{"kind":"textbox","id":"sh/vqtk3ad0","slide":27,"text":"S002改为S001，先预测结果","textPreview":"S002改为S001，先预测结果","textChars":16,"textLines":1,"bbox":[307,212,495.91,72]}
+{"kind":"shape","id":"sh/rulgv2dc","slide":27,"bbox":[812.91,207,392.09,82]}
+{"kind":"textbox","id":"sh/6tczmxcr","slide":27,"text":"行数、成绩、passed正确","textPreview":"行数、成绩、passed正确","textChars":14,"textLines":1,"bbox":[822.91,212,372.09,72]}
+{"kind":"shape","id":"sh/twnyxcvi","slide":27,"bbox":[70,289,227,82]}
+{"kind":"textbox","id":"sh/svuho7ux","slide":27,"text":"修复连接","textPreview":"修复连接","textChars":4,"textLines":1,"bbox":[80,294,207,72]}
+{"kind":"shape","id":"sh/fy5gzmd8","slide":27,"bbox":[297,289,515.91,82]}
+{"kind":"textbox","id":"sh/exwzqhc3","slide":27,"text":"修复遗漏的ON条件","textPreview":"修复遗漏的ON条件","textChars":9,"textLines":1,"bbox":[307,294,495.91,72]}
+{"kind":"shape","id":"sh/10ny1cve","slide":27,"bbox":[812.91,289,392.09,82]}
+{"kind":"textbox","id":"sh/gzehs7ut","slide":27,"text":"结果恢复到预期粒度","textPreview":"结果恢复到预期粒度","textChars":9,"textLines":1,"bbox":[822.91,294,372.09,72]}
+{"kind":"shape","id":"sh/325g3mtk","slide":27,"bbox":[70,371,227,82]}
+{"kind":"textbox","id":"sh/21wzuhcz","slide":27,"text":"修复字段","textPreview":"修复字段","textChars":4,"textLines":1,"bbox":[80,376,207,72]}
+{"kind":"shape","id":"sh/kryxkrax","slide":27,"bbox":[297,371,515.91,82]}
+{"kind":"textbox","id":"sh/ls7ydwri","slide":27,"text":"将不存在的score改为真实字段","textPreview":"将不存在的score改为真实字段","textChars":16,"textLines":1,"bbox":[307,376,495.91,72]}
+{"kind":"shape","id":"sh/ypgfihs7","slide":27,"bbox":[812.91,371,392.09,82]}
+{"kind":"textbox","id":"sh/zqpgbm9s","slide":27,"text":"记录SQLSTATE和修复后输出","textPreview":"记录SQLSTATE和修复后输出","textChars":16,"textLines":1,"bbox":[822.91,376,372.09,72]}
+{"kind":"shape","id":"sh/c3exgra1","slide":27,"bbox":[70,453,227,82]}
+{"kind":"textbox","id":"sh/d47y9crm","slide":27,"text":"解释类路径","textPreview":"解释类路径","textChars":5,"textLines":1,"bbox":[80,458,207,72]}
+{"kind":"shape","id":"sh/q1wfehsv","slide":27,"bbox":[297,453,515.91,82]}
+{"kind":"textbox","id":"sh/b25g7m9g","slide":27,"text":"比较Course0两条命令","textPreview":"比较Course0两条命令","textChars":13,"textLines":1,"bbox":[307,458,495.91,72]}
+{"kind":"shape","id":"sh/ozexc7a5","slide":27,"bbox":[812.91,453,392.09,82]}
+{"kind":"textbox","id":"sh/p0ny5cra","slide":27,"text":"指出JAR实际加载位置","textPreview":"指出JAR实际加载位置","textChars":11,"textLines":1,"bbox":[822.91,458,372.09,72]}
+{"kind":"shape","id":"sh/t43ud872","slide":27,"bbox":[295,570,690,80]}
+{"kind":"textbox","id":"sh/s3adk3qx","slide":27,"text":"退出检查","textPreview":"退出检查","textChars":4,"textLines":1,"bbox":[317,584,646,31]}
+{"kind":"textbox","id":"sh/r21cbypc","slide":27,"text":"提交一条实际命令、一段关键输出和一句结论。","textPreview":"提交一条实际命令、一段关键输出和一句结论。","textChars":21,"textLines":1,"bbox":[317,622,646,15]}
+{"kind":"notes","id":"nt/4zryel","slide":27,"text":""}
+{"kind":"slide","id":"sl/pwf1og","slide":28,"title":"编程能力提升｜实践一｜第05次课","textShapes":24}
+{"kind":"shape","id":"sh/cnepsby9","slide":28,"bbox":[0,0,18,720]}
+{"kind":"shape","id":"sh/rm58z6h4","slide":28,"bbox":[18,681,1262,39]}
+{"kind":"textbox","id":"sh/qlw7q1gj","slide":28,"text":"编程能力提升｜实践一｜第05次课","textPreview":"编程能力提升｜实践一｜第05次课","textChars":16,"textLines":1,"bbox":[58,686,390,25]}
+{"kind":"textbox","id":"sh/1c7q5gz6","slide":28,"text":"连接查询与JDBC｜选课系统 v0.4","textPreview":"连接查询与JDBC｜选课系统 v0.4","textChars":19,"textLines":1,"bbox":[445,686,390,25]}
+{"kind":"textbox","id":"sh/0bypwbyl","slide":28,"text":"28 / 28","textPreview":"28 / 28","textChars":7,"textLines":1,"bbox":[1110,686,110,25]}
+{"kind":"shape","id":"sh/za583qh0","slide":28,"bbox":[58,92,1165,2]}
+{"kind":"shape","id":"sh/epw7ulgf","slide":28,"bbox":[1120,28,100,34]}
+{"kind":"textbox","id":"sh/hg36twzm","slide":28,"text":"v0.4","textPreview":"v0.4","textChars":4,"textLines":1,"bbox":[1120,29,100,31]}
+{"kind":"textbox","id":"sh/gfupkryh","slide":28,"text":"课后提交与第06次课入口","textPreview":"课后提交与第06次课入口","textChars":12,"textLines":1,"bbox":[58,24,1025,54]}
+{"kind":"shape","id":"sh/250zu9w3","slide":28,"bbox":[55,115,312,73.33]}
+{"kind":"textbox","id":"sh/3690nedo","slide":28,"text":"必交制品","textPreview":"必交制品","textChars":4,"textLines":1,"bbox":[65,120,292,63.33]}
+{"kind":"shape","id":"sh/o7ihwzu9","slide":28,"bbox":[367,115,468,73.33]}
+{"kind":"textbox","id":"sh/p8rip4vu","slide":28,"text":"验收要求","textPreview":"验收要求","textChars":4,"textLines":1,"bbox":[377,120,448,63.33]}
+{"kind":"shape","id":"sh/q90jy9cz","slide":28,"bbox":[835,115,390,73.33]}
+{"kind":"textbox","id":"sh/ba90redk","slide":28,"text":"目录","textPreview":"目录","textChars":2,"textLines":1,"bbox":[845,120,370,63.33]}
+{"kind":"shape","id":"sh/cbi10ju5","slide":28,"bbox":[55,188.33,312,73.33]}
+{"kind":"textbox","id":"sh/dcbitovq","slide":28,"text":"JDBC增删改查","textPreview":"JDBC增删改查","textChars":8,"textLines":1,"bbox":[65,193.33,292,63.33]}
+{"kind":"shape","id":"sh/yxkj2tcb","slide":28,"bbox":[367,188.33,468,73.33]}
+{"kind":"textbox","id":"sh/zyt0vydw","slide":28,"text":"四类操作可从空库复现","textPreview":"四类操作可从空库复现","textChars":10,"textLines":1,"bbox":[377,193.33,448,63.33]}
+{"kind":"shape","id":"sh/v2t0jyt4","slide":28,"bbox":[835,188.33,390,73.33]}
+{"kind":"textbox","id":"sh/a1kzatsj","slide":28,"text":"deliverables/lesson-05/src/","textPreview":"deliverables/lesson-05/src/","textChars":27,"textLines":1,"bbox":[845,193.33,370,63.33]}
+{"kind":"shape","id":"sh/x4vil8bu","slide":28,"bbox":[55,261.67,312,73.33]}
+{"kind":"textbox","id":"sh/w3mhc3a9","slide":28,"text":"配置读取","textPreview":"配置读取","textChars":4,"textLines":1,"bbox":[65,266.67,292,63.33]}
+{"kind":"shape","id":"sh/netgfets","slide":28,"bbox":[367,261.67,468,73.33]}
+{"kind":"textbox","id":"sh/mdkz69s7","slide":28,"text":"示例配置可提交，真实口令不入库","textPreview":"示例配置可提交，真实口令不入库","textChars":15,"textLines":1,"bbox":[377,266.67,448,63.33]}
+{"kind":"shape","id":"sh/90byhoby","slide":28,"bbox":[835,261.67,390,73.33]}
+{"kind":"textbox","id":"sh/8z2h8jad","slide":28,"text":"config.example.properties","textPreview":"config.example.properties","textChars":25,"textLines":1,"bbox":[845,266.67,370,63.33]}
+{"kind":"shape","id":"sh/za9gbetw","slide":28,"bbox":[55,335,312,73.33]}
+{"kind":"textbox","id":"sh/y90z29sb","slide":28,"text":"PreparedStatement查询","textPreview":"PreparedStatement查询","textChars":19,"textLines":1,"bbox":[65,340,292,63.33]}
+{"kind":"shape","id":"sh/ofyxcfqt","slide":28,"bbox":[367,335,468,73.33]}
+{"kind":"textbox","id":"sh/pg7elkre","slide":28,"text":"至少一个参数化多表查询","textPreview":"至少一个参数化多表查询","textChars":11,"textLines":1,"bbox":[377,340,448,63.33]}
+{"kind":"shape","id":"sh/2dgva583","slide":28,"bbox":[835,335,390,73.33]}
+{"kind":"textbox","id":"sh/3epwja9o","slide":28,"text":"src/ + 运行输出","textPreview":"src/ + 运行输出","textChars":11,"textLines":1,"bbox":[845,340,370,63.33]}
+{"kind":"shape","id":"sh/cjyxgfq5","slide":28,"bbox":[55,408.33,312,73.33]}
+{"kind":"textbox","id":"sh/dkrepkrq","slide":28,"text":"错误分析","textPreview":"错误分析","textChars":4,"textLines":1,"bbox":[65,413.33,292,63.33]}
+{"kind":"shape","id":"sh/qhgfe58z","slide":28,"bbox":[367,408.33,468,73.33]}
+{"kind":"textbox","id":"sh/bipwna9k","slide":28,"text":"原始信息、原因、修复后结果","textPreview":"原始信息、原因、修复后结果","textChars":13,"textLines":1,"bbox":[377,413.33,448,63.33]}
+{"kind":"shape","id":"sh/sned4vq1","slide":28,"bbox":[835,408.33,390,73.33]}
+{"kind":"textbox","id":"sh/toned0r6","slide":28,"text":"error-analysis.md","textPreview":"error-analysis.md","textChars":17,"textLines":1,"bbox":[845,413.33,370,63.33]}
+{"kind":"shape","id":"sh/l4z6d0rq","slide":28,"bbox":[55,481.67,312,73.33]}
+{"kind":"textbox","id":"sh/k3q5kvq5","slide":28,"text":"测试与说明","textPreview":"测试与说明","textChars":5,"textLines":1,"bbox":[65,486.67,292,63.33]}
+{"kind":"shape","id":"sh/z2hobq9k","slide":28,"bbox":[367,481.67,468,73.33]}
+{"kind":"textbox","id":"sh/y18nil8z","slide":28,"text":"命令、实际结果、追踪关系","textPreview":"命令、实际结果、追踪关系","textChars":12,"textLines":1,"bbox":[377,486.67,448,63.33]}
+{"kind":"shape","id":"sh/xgf69gre","slide":28,"bbox":[835,481.67,390,73.33]}
+{"kind":"textbox","id":"sh/cf65gbq9","slide":28,"text":"tests/、test-report.md、README.md","textPreview":"tests/、test-report.md、README.md","textChars":31,"textLines":1,"bbox":[845,486.67,370,63.33]}
+{"kind":"textbox","id":"sh/bexo769o","slide":28,"text":"第06次课将从Git tag lesson-05-submission开始完整验收、定位缺陷并检查交付。","textPreview":"第06次课将从Git tag lesson-05-submission开始完整验收、定位缺陷并检查交付。","textChars":52,"textLines":1,"bbox":[90,590,1100,45]}
+{"kind":"notes","id":"nt/pwf1og","slide":28,"text":""}

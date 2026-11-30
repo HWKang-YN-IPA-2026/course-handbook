@@ -1,0 +1,1 @@
+import{describe,it,expect}from'vitest';import{routes}from'./routes.js';describe('routes',()=>it('has login courses enrollments and 404',()=>expect(routes.map(x=>x.path)).toEqual(['/','/login','/courses','/my-enrollments','/:pathMatch(.*)*'])));

@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: ${ORDER_DB_URL:jdbc:postgresql://localhost:5432/ordering}
+    username: ${ORDER_DB_USER:${USER:postgres}}
+    password: ${ORDER_DB_PASSWORD:}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+server.port: ${ORDER_PORT:8080}

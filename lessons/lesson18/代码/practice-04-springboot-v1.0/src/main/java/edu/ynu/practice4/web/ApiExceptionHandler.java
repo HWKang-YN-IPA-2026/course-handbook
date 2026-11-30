@@ -1,0 +1,7 @@
+package edu.ynu.practice4.web;
+import edu.ynu.practice4.service.BusinessException; import jakarta.servlet.http.HttpServletRequest; import java.time.Instant; import java.util.*; import org.springframework.http.*; import org.springframework.web.bind.MethodArgumentNotValidException; import org.springframework.web.bind.annotation.*;
+record ApiError(Instant timestamp,int status,String code,String message,String path,Map<String,String> fields){}
+@RestControllerAdvice public class ApiExceptionHandler{
+ @ExceptionHandler(BusinessException.class) ResponseEntity<ApiError> business(BusinessException e,HttpServletRequest r){HttpStatus s=switch(e.getCode()){case "STUDENT_NOT_FOUND","CLASS_NOT_FOUND","ENROLLMENT_NOT_FOUND"->HttpStatus.NOT_FOUND;case "CLASS_FULL","DUPLICATE_ENROLLMENT","STUDENT_INACTIVE"->HttpStatus.CONFLICT;default->HttpStatus.BAD_REQUEST;};return ResponseEntity.status(s).body(new ApiError(Instant.now(),s.value(),e.getCode(),e.getMessage(),r.getRequestURI(),Map.of()));}
+ @ExceptionHandler(MethodArgumentNotValidException.class) ResponseEntity<ApiError> validation(MethodArgumentNotValidException e,HttpServletRequest r){Map<String,String> f=new LinkedHashMap<>();e.getBindingResult().getFieldErrors().forEach(x->f.put(x.getField(),x.getDefaultMessage()));return ResponseEntity.badRequest().body(new ApiError(Instant.now(),400,"VALIDATION_FAILED","request validation failed",r.getRequestURI(),f));}
+}

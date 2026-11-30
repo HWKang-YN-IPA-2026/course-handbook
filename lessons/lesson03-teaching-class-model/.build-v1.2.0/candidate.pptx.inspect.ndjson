@@ -1,0 +1,1169 @@
+{"kind":"deck","id":"pr/b2dcuv","name":"Deck"}
+{"kind":"layout","layoutId":"8f2afab4-b32a-4c42-94ce-68431ffb275f","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"331038b2-f84a-4231-bff9-90324e4ffbb4","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/l8ndk0","slide":1,"title":"编程能力提升 · 实践一","textShapes":9}
+{"kind":"shape","id":"sh/d4rq1cbe","slide":1,"bbox":[0,0,1280,18]}
+{"kind":"textbox","id":"sh/q107qhsn","slide":1,"text":"编程能力提升 · 实践一","textPreview":"编程能力提升 · 实践一","textChars":12,"textLines":1,"bbox":[82,70,600,35]}
+{"kind":"textbox","id":"sh/r298zmt8","slide":1,"text":"需求模型到数据库结构","textPreview":"需求模型到数据库结构","textChars":10,"textLines":1,"bbox":[82,135,1000,72]}
+{"kind":"textbox","id":"sh/0r2pwrap","slide":1,"text":"课程、教学班与学期的数据建模","textPreview":"课程、教学班与学期的数据建模","textChars":14,"textLines":1,"bbox":[82,215,1000,55]}
+{"kind":"shape","id":"sh/1sbq5wba","slide":1,"bbox":[82,315,1116,3]}
+{"kind":"textbox","id":"sh/e507uhsj","slide":1,"text":"第03次课　学期第4周　2学时","textPreview":"第03次课　学期第4周　2学时","textChars":15,"textLines":1,"bbox":[82,345,650,38]}
+{"kind":"textbox","id":"sh/fqt83mt4","slide":1,"text":"系统版本 v0.2　课件版本 v1.2.0","textPreview":"系统版本 v0.2　课件版本 v1.2.0","textChars":21,"textLines":1,"bbox":[82,397,650,34]}
+{"kind":"shape","id":"sh/ov2p0ba1","slide":1,"bbox":[820,340,300,170]}
+{"kind":"textbox","id":"sh/pwbq9wb6","slide":1,"text":"本轮问题","textPreview":"本轮问题","textChars":4,"textLines":1,"bbox":[850,365,240,34]}
+{"kind":"textbox","id":"sh/pgj21o7u","slide":1,"text":"一门课程开两个班\n学生究竟选择什么？","textPreview":"一门课程开两个班 | 学生究竟选择什么？","textChars":18,"textLines":2,"bbox":[850,415,240,70]}
+{"kind":"textbox","id":"sh/4falsj69","slide":1,"text":"需求　模型　表　约束　验证","textPreview":"需求　模型　表　约束　验证","textChars":13,"textLines":1,"bbox":[82,575,1030,35]}
+{"kind":"textbox","id":"sh/3e1kzepo","slide":1,"text":"01 / 42","textPreview":"01 / 42","textChars":7,"textLines":1,"bbox":[1110,670,95,18]}
+{"kind":"notes","id":"nt/l8ndk0","slide":1,"text":"0—3分钟。说明本课承接第02次课的需求分析方法，本课进入数据建模。强调系统版本与课件版本不同。"}
+{"kind":"slide","id":"sl/fa12yg","slide":2,"title":"本次课的学习路线","textShapes":22}
+{"kind":"shape","id":"sh/on6lcv6x","slide":2,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/3mxkjqps","slide":2,"text":"本次课的学习路线","textPreview":"本次课的学习路线","textChars":8,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/2lo3alo7","slide":2,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/dczmp07u","slide":2,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/cbqlgv69","slide":2,"text":"00 导入","textPreview":"00 导入","textChars":5,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/bahknqpo","slide":2,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/q983elo3","slide":2,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/tgv2dw7a","slide":2,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/sfml4b65","slide":2,"text":"02 / 42","textPreview":"02 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/qhormd0z","slide":2,"bbox":[64,180,190,88]}
+{"kind":"textbox","id":"sh/rix8fihk","slide":2,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[79,198,40,40]}
+{"kind":"textbox","id":"sh/cj69oni5","slide":2,"text":"旧模型为何失败","textPreview":"旧模型为何失败","textChars":7,"textLines":1,"bbox":[122,191,117,50]}
+{"kind":"textbox","id":"sh/dkfah8zq","slide":2,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[258,202,40,35]}
+{"kind":"shape","id":"sh/el8rqd0b","slide":2,"bbox":[304,180,190,88]}
+{"kind":"textbox","id":"sh/zmhsjihw","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[319,198,40,40]}
+{"kind":"textbox","id":"sh/0nq9snih","slide":2,"text":"v0.1模型怎样演化","textPreview":"v0.1模型怎样演化","textChars":10,"textLines":1,"bbox":[362,191,117,50]}
+{"kind":"textbox","id":"sh/1ozalsz2","slide":2,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[498,202,40,35]}
+{"kind":"shape","id":"sh/mp8rux07","slide":2,"bbox":[544,180,190,88]}
+{"kind":"textbox","id":"sh/nqhsn2hs","slide":2,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[559,198,40,40]}
+{"kind":"textbox","id":"sh/je18b2x0","slide":2,"text":"UML怎样变成表","textPreview":"UML怎样变成表","textChars":8,"textLines":1,"bbox":[602,191,117,50]}
+{"kind":"textbox","id":"sh/ydsrixgf","slide":2,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[738,202,40,35]}
+{"kind":"shape","id":"sh/lgjqdcf6","slide":2,"bbox":[784,180,190,88]}
+{"kind":"textbox","id":"sh/kfa947yl","slide":2,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[799,198,40,40]}
+{"kind":"textbox","id":"sh/bqh87ix4","slide":2,"text":"约束怎样保护数据","textPreview":"约束怎样保护数据","textChars":8,"textLines":1,"bbox":[842,191,117,50]}
+{"kind":"textbox","id":"sh/ap87edgj","slide":2,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[978,202,40,35]}
+{"kind":"shape","id":"sh/xcjq9sfu","slide":2,"bbox":[1024,180,190,88]}
+{"kind":"textbox","id":"sh/wrqpgny9","slide":2,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1039,198,40,40]}
+{"kind":"textbox","id":"sh/nmh83ixs","slide":2,"text":"运行、检查与提交","textPreview":"运行、检查与提交","textChars":8,"textLines":1,"bbox":[1082,191,117,50]}
+{"kind":"shape","id":"sh/ml87adg7","slide":2,"bbox":[155,365,970,120]}
+{"kind":"textbox","id":"sh/crm54je5","slide":2,"text":"本课产出","textPreview":"本课产出","textChars":4,"textLines":1,"bbox":[175,377,930,30]}
+{"kind":"textbox","id":"sh/dsv6dovq","slide":2,"text":"简化用例、UML数据关系图、建表SQL和可复现的约束证据。","textPreview":"简化用例、UML数据关系图、建表SQL和可复现的约束证据。","textChars":29,"textLines":1,"bbox":[175,415,930,58]}
+{"kind":"textbox","id":"sh/qp4n29wz","slide":2,"text":"重点在推导和验证，不要求背诵最终表结构。","textPreview":"重点在推导和验证，不要求背诵最终表结构。","textChars":20,"textLines":1,"bbox":[160,535,960,40]}
+{"kind":"notes","id":"nt/fa12yg","slide":2,"text":"3—7分钟。先交代本课如何落实教学周历，再进入案例。"}
+{"kind":"slide","id":"sl/fyf3d3","slide":3,"title":"周历任务与课堂验收","textShapes":21}
+{"kind":"shape","id":"sh/n2t0buxk","slide":3,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/832h4ze5","slide":3,"text":"周历任务与课堂验收","textPreview":"周历任务与课堂验收","textChars":9,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/94bidkfq","slide":3,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/yd0zy5w3","slide":3,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/ze9g7ax8","slide":3,"text":"00 导入","textPreview":"00 导入","textChars":5,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/0fih0fet","slide":3,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/lgry9kfe","slide":3,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/i94za9w7","slide":3,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/jad0jeds","slide":3,"text":"03 / 42","textPreview":"03 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"textbox","id":"sh/jmpsbuh8","slide":3,"text":"周历要求","textPreview":"周历要求","textChars":4,"textLines":1,"bbox":[80,122,260,32]}
+{"kind":"textbox","id":"sh/ilgrip0n","slide":3,"text":"课堂落实","textPreview":"课堂落实","textChars":4,"textLines":1,"bbox":[370,122,430,32]}
+{"kind":"textbox","id":"sh/5o7ad4zy","slide":3,"text":"下课前证据","textPreview":"下课前证据","textChars":5,"textLines":1,"bbox":[850,122,310,32]}
+{"kind":"shape","id":"sh/kny9kzit","slide":3,"bbox":[70,167,1110,84]}
+{"kind":"textbox","id":"sh/7qpsfeh4","slide":3,"text":"实体、属性、关系","textPreview":"实体、属性、关系","textChars":8,"textLines":1,"bbox":[80,170,260,78]}
+{"kind":"textbox","id":"sh/6pgrm90j","slide":3,"text":"从用例识别五个业务实体","textPreview":"从用例识别五个业务实体","textChars":11,"textLines":1,"bbox":[370,170,430,78]}
+{"kind":"textbox","id":"sh/tsrahoza","slide":3,"text":"UML领域关系","textPreview":"UML领域关系","textChars":7,"textLines":1,"bbox":[850,170,310,78]}
+{"kind":"textbox","id":"sh/sri9ojip","slide":3,"text":"主键、外键和约束","textPreview":"主键、外键和约束","textChars":8,"textLines":1,"bbox":[80,258,260,78]}
+{"kind":"textbox","id":"sh/fu9sjehg","slide":3,"text":"运行正确与错误SQL","textPreview":"运行正确与错误SQL","textChars":10,"textLines":1,"bbox":[370,258,430,78]}
+{"kind":"textbox","id":"sh/ut0rq90v","slide":3,"text":"失败结果可解释","textPreview":"失败结果可解释","textChars":7,"textLines":1,"bbox":[850,258,310,78]}
+{"kind":"shape","id":"sh/q9kvidk3","slide":3,"bbox":[70,343,1110,84]}
+{"kind":"textbox","id":"sh/batcbi1o","slide":3,"text":"从用例推导数据表","textPreview":"从用例推导数据表","textChars":8,"textLines":1,"bbox":[80,346,260,78]}
+{"kind":"textbox","id":"sh/cbmdkn2t","slide":3,"text":"连续展示四次转换","textPreview":"连续展示四次转换","textChars":8,"textLines":1,"bbox":[370,346,430,78]}
+{"kind":"textbox","id":"sh/dcvudsje","slide":3,"text":"关系模式与DDL","textPreview":"关系模式与DDL","textChars":8,"textLines":1,"bbox":[850,346,310,78]}
+{"kind":"textbox","id":"sh/2lkbedkr","slide":3,"text":"学生设计与同伴检查","textPreview":"学生设计与同伴检查","textChars":9,"textLines":1,"bbox":[80,434,260,78]}
+{"kind":"textbox","id":"sh/3mtc7i1c","slide":3,"text":"三人分工、组间交换复核","textPreview":"三人分工、组间交换复核","textChars":11,"textLines":1,"bbox":[370,434,430,78]}
+{"kind":"textbox","id":"sh/on2tgn2x","slide":3,"text":"检查记录与修改","textPreview":"检查记录与修改","textChars":7,"textLines":1,"bbox":[850,434,310,78]}
+{"kind":"textbox","id":"sh/pobu98ji","slide":3,"text":"核心制品：requirements-v0.2.md　data-model-v0.2.md　01_schema.sql","textPreview":"核心制品：requirements-v0.2.md　data-model-v0.2.md　01_schema.sql","textChars":58,"textLines":1,"bbox":[90,565,1090,34]}
+{"kind":"notes","id":"nt/fyf3d3","slide":3,"text":"7—10分钟。明确本课的讲授、实践、同伴检查和提交要求。"}
+{"kind":"slide","id":"sl/ymhtus","slide":4,"title":"v0.1共同基线","textShapes":16}
+{"kind":"shape","id":"sh/kjq18ze5","slide":4,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/jyh0fuxk","slide":4,"text":"v0.1共同基线","textPreview":"v0.1共同基线","textChars":8,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/yx8j6pwf","slide":4,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/toj2l4v2","slide":4,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/8na1czeh","slide":4,"text":"01 业务事实","textPreview":"01 业务事实","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/7m10jedw","slide":4,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/6l8ja9wb","slide":4,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/hsj2povy","slide":4,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/gra1gjed","slide":4,"text":"04 / 42","textPreview":"04 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/y1k3q1cz","slide":4,"bbox":[120,180,250,150]}
+{"kind":"shape","id":"sh/j2t4j6d4","slide":4,"bbox":[120,180,250,40]}
+{"kind":"textbox","id":"sh/k32lsbup","slide":4,"text":"Student","textPreview":"Student","textChars":7,"textLines":1,"bbox":[128,184,234,32]}
+{"kind":"textbox","id":"sh/l4bmlgva","slide":4,"text":"studentId\nstatus","textPreview":"studentId | status","textChars":16,"textLines":2,"bbox":[136,230,218,90]}
+{"kind":"shape","id":"sh/65k3ulcv","slide":4,"bbox":[515,180,250,150]}
+{"kind":"shape","id":"sh/76t4nqdg","slide":4,"bbox":[515,180,250,40]}
+{"kind":"textbox","id":"sh/87mlwbu1","slide":4,"text":"Enrollment","textPreview":"Enrollment","textChars":10,"textLines":1,"bbox":[523,184,234,32]}
+{"kind":"textbox","id":"sh/t8vmpgvm","slide":4,"text":"enrollmentId\ncreatedAt / status","textPreview":"enrollmentId | createdAt / status","textChars":31,"textLines":2,"bbox":[531,230,218,90]}
+{"kind":"shape","id":"sh/2903ihwr","slide":4,"bbox":[910,180,250,150]}
+{"kind":"shape","id":"sh/na9kbmdc","slide":4,"bbox":[910,180,250,40]}
+{"kind":"textbox","id":"sh/r2ls3yps","slide":4,"text":"Course","textPreview":"Course","textChars":6,"textLines":1,"bbox":[918,184,234,32]}
+{"kind":"textbox","id":"sh/61crut87","slide":4,"text":"courseId\nname / open / capacity","textPreview":"courseId | name / open / capacity","textChars":31,"textLines":2,"bbox":[926,230,218,90]}
+{"kind":"shape","id":"sh/t4na5o7i","slide":4,"bbox":[370,255,145,1]}
+{"kind":"shape","id":"sh/s3e9wj6d","slide":4,"bbox":[765,255,145,1]}
+{"kind":"textbox","id":"sh/jelszepg","slide":4,"text":"选择","textPreview":"选择","textChars":2,"textLines":1,"bbox":[405,220,80,28]}
+{"kind":"textbox","id":"sh/idcrq98v","slide":4,"text":"指向","textPreview":"指向","textChars":2,"textLines":1,"bbox":[805,220,70,28]}
+{"kind":"shape","id":"sh/503a1o7m","slide":4,"bbox":[180,415,920,110]}
+{"kind":"textbox","id":"sh/4fu9sjq1","slide":4,"text":"v0.1假设","textPreview":"v0.1假设","textChars":6,"textLines":1,"bbox":[200,427,880,30]}
+{"kind":"textbox","id":"sh/3a5sbip0","slide":4,"text":"学生直接选择Course。Course既表示课程定义，也被当作可选的开课对象。","textPreview":"学生直接选择Course。Course既表示课程定义，也被当作可选的开课对象。","textChars":39,"textLines":1,"bbox":[200,465,880,48]}
+{"kind":"textbox","id":"sh/29wr2dof","slide":4,"text":"以第02次课的需求、UML与验收制品为基线；教师用统一SQL反例推动模型继续演化。","textPreview":"以第02次课的需求、UML与验收制品为基线；教师用统一SQL反例推动模型继续演化。","textChars":41,"textLines":1,"bbox":[125,570,1030,34]}
+{"kind":"notes","id":"nt/ymhtus","slide":4,"text":"10—13分钟。直接承接第02次课已经形成的选课系统v0.1制品，核对对象、规则和验收证据。"}
+{"kind":"slide","id":"sl/dmm3wn","slide":5,"title":"新增业务事实","textShapes":16}
+{"kind":"shape","id":"sh/szqdob2x","slide":5,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/ryhcv61c","slide":5,"text":"新增业务事实","textPreview":"新增业务事实","textChars":6,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/6x8vm1kr","slide":5,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/1oju1gje","slide":5,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/g3adsb29","slide":5,"text":"01 业务事实","textPreview":"01 业务事实","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/f2hcz61o","slide":5,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/e18vq1k3","slide":5,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/xsfupw3a","slide":5,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/w76tgr2p","slide":5,"text":"05 / 42","textPreview":"05 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"textbox","id":"sh/yh0jytkf","slide":5,"text":"MATH101　高等数学　2026秋季","textPreview":"MATH101　高等数学　2026秋季","textChars":19,"textLines":1,"bbox":[95,125,1090,42]}
+{"kind":"shape","id":"sh/zi9kry10","slide":5,"bbox":[130,205,1020,92]}
+{"kind":"textbox","id":"sh/kji10325","slide":5,"text":"MATH101-01","textPreview":"MATH101-01","textChars":10,"textLines":1,"bbox":[155,227,215,45]}
+{"kind":"textbox","id":"sh/lkr2t8jq","slide":5,"text":"张老师","textPreview":"张老师","textChars":3,"textLines":1,"bbox":[400,227,215,45]}
+{"kind":"textbox","id":"sh/ml0j2dkb","slide":5,"text":"周一1—2节","textPreview":"周一1—2节","textChars":6,"textLines":1,"bbox":[645,227,215,45]}
+{"kind":"textbox","id":"sh/7m9kvy1w","slide":5,"text":"容量40","textPreview":"容量40","textChars":4,"textLines":1,"bbox":[890,227,215,45]}
+{"kind":"shape","id":"sh/87il43ih","slide":5,"bbox":[130,330,1020,92]}
+{"kind":"textbox","id":"sh/98b2x8j2","slide":5,"text":"MATH101-02","textPreview":"MATH101-02","textChars":10,"textLines":1,"bbox":[155,352,215,45]}
+{"kind":"textbox","id":"sh/u9k36d0n","slide":5,"text":"李老师","textPreview":"李老师","textChars":3,"textLines":1,"bbox":[400,352,215,45]}
+{"kind":"textbox","id":"sh/vatkzi1s","slide":5,"text":"周三3—4节","textPreview":"周三3—4节","textChars":6,"textLines":1,"bbox":[645,352,215,45]}
+{"kind":"textbox","id":"sh/ret0nih0","slide":5,"text":"容量35","textPreview":"容量35","textChars":4,"textLines":1,"bbox":[890,352,215,45]}
+{"kind":"shape","id":"sh/qdkjedgf","slide":5,"bbox":[185,495,910,95]}
+{"kind":"textbox","id":"sh/dgv2psz6","slide":5,"text":"学生操作","textPreview":"学生操作","textChars":4,"textLines":1,"bbox":[205,507,870,30]}
+{"kind":"textbox","id":"sh/sf21gnyl","slide":5,"text":"S001先选择01班，随后尝试选择02班。系统需要判断第二次操作是否重复。","textPreview":"S001先选择01班，随后尝试选择02班。系统需要判断第二次操作是否重复。","textChars":37,"textLines":1,"bbox":[205,545,870,33]}
+{"kind":"notes","id":"nt/dmm3wn","slide":5,"text":"13—17分钟。逐条公布，不提前展示外校共享、重修和并发。"}
+{"kind":"slide","id":"sl/loey4l","slide":6,"title":"v0.1查询只能回答课程","textShapes":11}
+{"kind":"shape","id":"sh/vq9gfip8","slide":6,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/wrixonqt","slide":6,"text":"v0.1查询只能回答课程","textPreview":"v0.1查询只能回答课程","textChars":12,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/hsryhs7e","slide":6,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/itkfqx8j","slide":6,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/jutgjip4","slide":6,"text":"01 业务事实","textPreview":"01 业务事实","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/4v2xsnqp","slide":6,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/5gbyls7a","slide":6,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/6hkfux8v","slide":6,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/ritgn2pg","slide":6,"text":"06 / 42","textPreview":"06 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/bmxkna50","slide":6,"bbox":[75,130,555,360]}
+{"kind":"textbox","id":"sh/qloje5of","slide":6,"text":"SELECT student_id, course_id\nFROM v01_enrollment\nWHERE student_id = 'S001';","textPreview":"SELECT student_id, course_id | FROM v01_enrollment | WHERE student_id = 'S001';","textChars":75,"textLines":3,"bbox":[110,175,485,125]}
+{"kind":"textbox","id":"sh/doz2p0n6","slide":6,"text":"结果：S001　MATH101","textPreview":"结果：S001　MATH101","textChars":15,"textLines":1,"bbox":[110,345,485,50]}
+{"kind":"textbox","id":"sh/cnq1gf6l","slide":6,"text":"缺少：class_id、教师、时间、容量","textPreview":"缺少：class_id、教师、时间、容量","textChars":20,"textLines":1,"bbox":[110,430,485,40]}
+{"kind":"shape","id":"sh/3ixkjq54","slide":6,"bbox":[700,145,440,230]}
+{"kind":"textbox","id":"sh/2hojaloj","slide":6,"text":"无法回答的问题","textPreview":"无法回答的问题","textChars":7,"textLines":1,"bbox":[720,157,400,30]}
+{"kind":"textbox","id":"sh/pkf2l0nu","slide":6,"text":"S001选择01班还是02班？由哪位教师授课？何时上课？这个班还有多少名额？","textPreview":"S001选择01班还是02班？由哪位教师授课？何时上课？这个班还有多少名额？","textChars":38,"textLines":1,"bbox":[720,195,400,168]}
+{"kind":"textbox","id":"sh/oj61cv69","slide":6,"text":"结论来自可复现失败，不来自教师直接宣布。","textPreview":"结论来自可复现失败，不来自教师直接宣布。","textChars":20,"textLines":1,"bbox":[700,455,440,55]}
+{"kind":"notes","id":"nt/loey4l","slide":6,"text":"17—21分钟。运行00_v01_counterexample.sql。先让学生预测，再展示结果。"}
+{"kind":"slide","id":"sl/r31anp","slide":7,"title":"失败现象与模型根因","textShapes":19}
+{"kind":"shape","id":"sh/nihs7apw","slide":7,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/ojq90f6h","slide":7,"text":"失败现象与模型根因","textPreview":"失败现象与模型根因","textChars":9,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/pkza9k72","slide":7,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/al8b2pon","slide":7,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/bmhsbu5s","slide":7,"text":"01 业务事实","textPreview":"01 业务事实","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/cnqt4z6d","slide":7,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/xozad4ny","slide":7,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/yp8b6poj","slide":7,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/za1sfu54","slide":7,"text":"07 / 42","textPreview":"07 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"textbox","id":"sh/b2dobm1k","slide":7,"text":"可观察失败","textPreview":"可观察失败","textChars":5,"textLines":1,"bbox":[80,122,300,32]}
+{"kind":"textbox","id":"sh/q14nihkz","slide":7,"text":"旧模型缺口","textPreview":"旧模型缺口","textChars":5,"textLines":1,"bbox":[430,122,330,32]}
+{"kind":"textbox","id":"sh/d4v6dwjq","slide":7,"text":"失效假设","textPreview":"失效假设","textChars":4,"textLines":1,"bbox":[820,122,330,32]}
+{"kind":"shape","id":"sh/c3m5kr25","slide":7,"bbox":[70,177,1110,96]}
+{"kind":"textbox","id":"sh/3yt47m1o","slide":7,"text":"无法显示具体教师与时间","textPreview":"无法显示具体教师与时间","textChars":11,"textLines":1,"bbox":[80,180,300,90]}
+{"kind":"textbox","id":"sh/2dknehk3","slide":7,"text":"Course没有多个开课实例","textPreview":"Course没有多个开课实例","textChars":14,"textLines":1,"bbox":[430,180,330,90]}
+{"kind":"textbox","id":"sh/p0vm9cje","slide":7,"text":"课程就是可选对象","textPreview":"课程就是可选对象","textChars":8,"textLines":1,"bbox":[820,180,330,90]}
+{"kind":"textbox","id":"sh/ozm5gr29","slide":7,"text":"两个班无法各自设容量","textPreview":"两个班无法各自设容量","textChars":10,"textLines":1,"bbox":[80,280,300,90]}
+{"kind":"textbox","id":"sh/nuxoj61s","slide":7,"text":"课程定义与班级状态混合","textPreview":"课程定义与班级状态混合","textChars":11,"textLines":1,"bbox":[430,280,330,90]}
+{"kind":"textbox","id":"sh/m9onq1k7","slide":7,"text":"一门课程只有一个班","textPreview":"一门课程只有一个班","textChars":9,"textLines":1,"bbox":[820,280,330,90]}
+{"kind":"shape","id":"sh/ipsri54f","slide":7,"bbox":[70,377,1110,96]}
+{"kind":"textbox","id":"sh/jq18ral0","slide":7,"text":"跨班重复无法精确判断","textPreview":"跨班重复无法精确判断","textChars":10,"textLines":1,"bbox":[80,380,300,90]}
+{"kind":"textbox","id":"sh/kra9kfml","slide":7,"text":"Enrollment缺少学期范围","textPreview":"Enrollment缺少学期范围","textChars":16,"textLines":1,"bbox":[430,380,330,90]}
+{"kind":"textbox","id":"sh/5sjqtk36","slide":7,"text":"重复只按courseId判断","textPreview":"重复只按courseId判断","textChars":14,"textLines":1,"bbox":[820,380,330,90]}
+{"kind":"shape","id":"sh/6tsrmp4r","slide":7,"bbox":[170,520,940,80]}
+{"kind":"textbox","id":"sh/7u18vulw","slide":7,"text":"根因","textPreview":"根因","textChars":2,"textLines":1,"bbox":[190,532,900,30]}
+{"kind":"textbox","id":"sh/sva9ozmh","slide":7,"text":"业务世界出现了有独立身份和生命周期的TeachingClass，v0.1却没有这个对象。","textPreview":"业务世界出现了有独立身份和生命周期的TeachingClass，v0.1却没有这个对象。","textChars":44,"textLines":1,"bbox":[190,570,900,18]}
+{"kind":"notes","id":"nt/r31anp","slide":7,"text":"21—25分钟。引导学生把界面问题追溯到领域模型假设。"}
+{"kind":"slide","id":"sl/9ld282","slide":8,"title":"三个候选建模方案","textShapes":18}
+{"kind":"shape","id":"sh/50f6pw7e","slide":8,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/ix4ne183","slide":8,"text":"三个候选建模方案","textPreview":"三个候选建模方案","textChars":8,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/jyxon6po","slide":8,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/wbm5crqx","slide":8,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/xwv6lw7i","slide":8,"text":"01 业务事实","textPreview":"01 业务事实","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/a94nah8r","slide":8,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/vadojmpc","slide":8,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/87m587q1","slide":8,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/98v6hc76","slide":8,"text":"08 / 42","textPreview":"08 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"textbox","id":"sh/ls3qdcj2","slide":8,"text":"方案","textPreview":"方案","textChars":2,"textLines":1,"bbox":[80,122,220,32]}
+{"kind":"textbox","id":"sh/0ru9472h","slide":8,"text":"怎样表示两个班","textPreview":"怎样表示两个班","textChars":7,"textLines":1,"bbox":[330,122,360,32]}
+{"kind":"textbox","id":"sh/z6l8b21w","slide":8,"text":"主要问题","textPreview":"主要问题","textChars":4,"textLines":1,"bbox":[735,122,430,32]}
+{"kind":"shape","id":"sh/y5cr2xkb","slide":8,"bbox":[70,172,1110,96]}
+{"kind":"textbox","id":"sh/d43q9sjq","slide":8,"text":"A 给Course增加班号","textPreview":"A 给Course增加班号","textChars":13,"textLines":1,"bbox":[80,175,220,90]}
+{"kind":"textbox","id":"sh/c3u90n25","slide":8,"text":"一个Course仍只有一个班号","textPreview":"一个Course仍只有一个班号","textChars":15,"textLines":1,"bbox":[330,175,360,90]}
+{"kind":"textbox","id":"sh/b2l87i10","slide":8,"text":"不能同时表示01与02班","textPreview":"不能同时表示01与02班","textChars":12,"textLines":1,"bbox":[735,175,430,90]}
+{"kind":"textbox","id":"sh/q1crydkf","slide":8,"text":"B 每个班复制Course","textPreview":"B 每个班复制Course","textChars":13,"textLines":1,"bbox":[80,275,220,90]}
+{"kind":"textbox","id":"sh/p0jq5sju","slide":8,"text":"两条Course分别代表两个班","textPreview":"两条Course分别代表两个班","textChars":15,"textLines":1,"bbox":[330,275,360,90]}
+{"kind":"textbox","id":"sh/ozapwn29","slide":8,"text":"课程名称和学分重复","textPreview":"课程名称和学分重复","textChars":9,"textLines":1,"bbox":[735,275,430,90]}
+{"kind":"shape","id":"sh/gje9sna5","slide":8,"bbox":[70,372,1110,96]}
+{"kind":"textbox","id":"sh/hknqlsrq","slide":8,"text":"C 新增TeachingClass","textPreview":"C 新增TeachingClass","textChars":17,"textLines":1,"bbox":[80,375,220,90]}
+{"kind":"textbox","id":"sh/uhwrqdsz","slide":8,"text":"Course下创建多个实例","textPreview":"Course下创建多个实例","textChars":13,"textLines":1,"bbox":[330,375,360,90]}
+{"kind":"textbox","id":"sh/fi58jitk","slide":8,"text":"需要增加表和连接","textPreview":"需要增加表和连接","textChars":8,"textLines":1,"bbox":[735,375,430,90]}
+{"kind":"textbox","id":"sh/sfe9o3at","slide":8,"text":"评价标准：事实是否完整　重复是否减少　规则是否可表达　后续是否可扩展","textPreview":"评价标准：事实是否完整　重复是否减少　规则是否可表达　后续是否可扩展","textChars":34,"textLines":1,"bbox":[90,555,1090,40]}
+{"kind":"notes","id":"nt/9ld282","slide":8,"text":"25—33分钟。学生先投票，再从身份、重复、扩展三个维度比较。"}
+{"kind":"slide","id":"sl/nalh97","slide":9,"title":"方案决策依据","textShapes":19}
+{"kind":"shape","id":"sh/9s7ud83y","slide":9,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/mpwbitkn","slide":9,"text":"方案决策依据","textPreview":"方案决策依据","textChars":6,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/nq5cbyls","slide":9,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/03etgj2h","slide":9,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/l4nu9o32","slide":9,"text":"01 业务事实","textPreview":"01 业务事实","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/y1wbetkb","slide":9,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/z25s7ylw","slide":9,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/czutcj25","slide":9,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/d0na5o3q","slide":9,"text":"09 / 42","textPreview":"09 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"textbox","id":"sh/x03eh4ru","slide":9,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[85,135,55,50]}
+{"kind":"shape","id":"sh/wzux8zq9","slide":9,"bbox":[80,135,65,55]}
+{"kind":"textbox","id":"sh/bylwfu9o","slide":9,"text":"独立身份","textPreview":"独立身份","textChars":4,"textLines":1,"bbox":[180,135,210,50]}
+{"kind":"textbox","id":"sh/axcf6p83","slide":9,"text":"01班与02班即使课程名相同，也不是同一个班","textPreview":"01班与02班即使课程名相同，也不是同一个班","textChars":22,"textLines":1,"bbox":[410,135,720,50]}
+{"kind":"textbox","id":"sh/9w3edkri","slide":9,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[85,235,55,50]}
+{"kind":"shape","id":"sh/ovux4fqx","slide":9,"bbox":[80,235,65,55]}
+{"kind":"textbox","id":"sh/nu1wba9s","slide":9,"text":"多个实例","textPreview":"多个实例","textChars":4,"textLines":1,"bbox":[180,235,210,50]}
+{"kind":"textbox","id":"sh/mtsf2587","slide":9,"text":"一门课程在一个学期可以开多个班","textPreview":"一门课程在一个学期可以开多个班","textChars":15,"textLines":1,"bbox":[410,235,720,50]}
+{"kind":"textbox","id":"sh/1sje9krm","slide":9,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[85,335,55,50]}
+{"kind":"shape","id":"sh/0rad0fq1","slide":9,"bbox":[80,335,65,55]}
+{"kind":"textbox","id":"sh/sbexgfyx","slide":9,"text":"独立属性","textPreview":"独立属性","textChars":4,"textLines":1,"bbox":[180,335,210,50]}
+{"kind":"textbox","id":"sh/dcnepkzi","slide":9,"text":"教师、时间、容量和状态分别变化","textPreview":"教师、时间、容量和状态分别变化","textChars":15,"textLines":1,"bbox":[410,335,720,50]}
+{"kind":"textbox","id":"sh/q9wfe5gr","slide":9,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[85,435,55,50]}
+{"kind":"shape","id":"sh/ra5wnahc","slide":9,"bbox":[80,435,65,55]}
+{"kind":"textbox","id":"sh/47uxcvil","slide":9,"text":"独立生命周期","textPreview":"独立生命周期","textChars":6,"textLines":1,"bbox":[180,435,210,50]}
+{"kind":"textbox","id":"sh/583el0z6","slide":9,"text":"教学班可以筹备、开放、关闭或取消","textPreview":"教学班可以筹备、开放、关闭或取消","textChars":16,"textLines":1,"bbox":[410,435,720,50]}
+{"kind":"shape","id":"sh/i5cfa50v","slide":9,"bbox":[180,535,920,80]}
+{"kind":"textbox","id":"sh/36lwjqhg","slide":9,"text":"判断","textPreview":"判断","textChars":2,"textLines":1,"bbox":[200,547,880,30]}
+{"kind":"textbox","id":"sh/o3yxozy5","slide":9,"text":"TeachingClass满足实体条件。采用独立实体比给Course不断增加字段更稳定。","textPreview":"TeachingClass满足实体条件。采用独立实体比给Course不断增加字段更稳定。","textChars":44,"textLines":1,"bbox":[200,585,880,18]}
+{"kind":"notes","id":"nt/nalh97","slide":9,"text":"33—38分钟。解释实体判断标准，并为ADR做准备。"}
+{"kind":"slide","id":"sl/wtiblr","slide":10,"title":"业务决策与架构决策","textShapes":15}
+{"kind":"shape","id":"sh/wnydovmp","slide":10,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/vmpcva54","slide":10,"text":"业务决策与架构决策","textPreview":"业务决策与架构决策","textChars":9,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/algvm54j","slide":10,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/5sre1k36","slide":10,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/4ridsfml","slide":10,"text":"01 业务事实","textPreview":"01 业务事实","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/jq9wzalg","slide":10,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/ip0vq54v","slide":10,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/lwnupgn2","slide":10,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/0vedgbmh","slide":10,"text":"10 / 42","textPreview":"10 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"textbox","id":"sh/uxgjulkv","slide":10,"text":"DEC-001","textPreview":"DEC-001","textChars":7,"textLines":1,"bbox":[85,130,170,34]}
+{"kind":"textbox","id":"sh/vypknqlg","slide":10,"text":"满班是否拒绝：这是产品经理确认的业务政策。","textPreview":"满班是否拒绝：这是产品经理确认的业务政策。","textChars":21,"textLines":1,"bbox":[270,125,870,45]}
+{"kind":"textbox","id":"sh/gjy1wv21","slide":10,"text":"ADR-001","textPreview":"ADR-001","textChars":7,"textLines":1,"bbox":[85,215,170,34]}
+{"kind":"textbox","id":"sh/hk72p036","slide":10,"text":"Course与TeachingClass分离：这是架构与数据结构决策。","textPreview":"Course与TeachingClass分离：这是架构与数据结构决策。","textChars":35,"textLines":1,"bbox":[270,210,870,45]}
+{"kind":"textbox","id":"sh/ilgjy5kr","slide":10,"text":"结构结果","textPreview":"结构结果","textChars":4,"textLines":1,"bbox":[85,300,170,34]}
+{"kind":"textbox","id":"sh/3m9kralc","slide":10,"text":"Enrollment连接Student与TeachingClass；增加表和连接。","textPreview":"Enrollment连接Student与TeachingClass；增加表和连接。","textChars":41,"textLines":1,"bbox":[270,295,870,45]}
+{"kind":"textbox","id":"sh/4ni10f2x","slide":10,"text":"验证","textPreview":"验证","textChars":2,"textLines":1,"bbox":[85,385,170,34]}
+{"kind":"textbox","id":"sh/por2t03i","slide":10,"text":"同班重复、跨班重复和错误课程/学期组合都必须失败。","textPreview":"同班重复、跨班重复和错误课程/学期组合都必须失败。","textChars":25,"textLines":1,"bbox":[270,380,870,45]}
+{"kind":"shape","id":"sh/qp0j25k3","slide":10,"bbox":[180,515,920,76]}
+{"kind":"textbox","id":"sh/rq9kvalo","slide":10,"text":"对应制品","textPreview":"对应制品","textChars":4,"textLines":1,"bbox":[200,527,880,30]}
+{"kind":"textbox","id":"sh/nut0jahg","slide":10,"text":"decisions/DEC-001.md　与　decisions/ADR-001-course-vs-class.md","textPreview":"decisions/DEC-001.md　与　decisions/ADR-001-course-vs-class.md","textChars":59,"textLines":1,"bbox":[200,565,880,14]}
+{"kind":"notes","id":"nt/wtiblr","slide":10,"text":"38—43分钟。区分业务规则决策DEC与结构设计决策ADR，二者都要有依据和验证。"}
+{"kind":"slide","id":"sl/c74b0q","slide":11,"title":"v0.1用例：选择课程","textShapes":11}
+{"kind":"shape","id":"sh/7axwnaxo","slide":11,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/8b6xgfyt","slide":11,"text":"v0.1用例：选择课程","textPreview":"v0.1用例：选择课程","textChars":11,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/tczepkfe","slide":11,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/y5ofa5gr","slide":11,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/j6xwjaxc","slide":11,"text":"02 UML演化","textPreview":"02 UML演化","textChars":8,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/k76xcvyx","slide":11,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/l8fel0fi","slide":11,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/i18fmpgb","slide":11,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/32hgvuxg","slide":11,"text":"11 / 42","textPreview":"11 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"textbox","id":"sh/r2x8fu1s","slide":11,"text":"学生","textPreview":"学生","textChars":2,"textLines":1,"bbox":[120,265,120,40]}
+{"kind":"shape","id":"sh/61o7mp07","slide":11,"bbox":[115,210,130,130]}
+{"kind":"shape","id":"sh/t4fqh4jy","slide":11,"bbox":[390,145,700,340]}
+{"kind":"textbox","id":"sh/s36pozid","slide":11,"text":"选课系统 v0.1","textPreview":"选课系统 v0.1","textChars":9,"textLines":1,"bbox":[420,160,640,35]}
+{"kind":"shape","id":"sh/f6x8je14","slide":11,"bbox":[600,260,280,110]}
+{"kind":"textbox","id":"sh/e5o7q90j","slide":11,"text":"选择课程","textPreview":"选择课程","textChars":4,"textLines":1,"bbox":[635,292,210,42]}
+{"kind":"shape","id":"sh/1szql4ju","slide":11,"bbox":[245,275,355,1]}
+{"kind":"shape","id":"sh/g76pszi9","slide":11,"bbox":[440,525,400,62]}
+{"kind":"textbox","id":"sh/3uh8ne10","slide":11,"text":"请求数据","textPreview":"请求数据","textChars":4,"textLines":1,"bbox":[460,537,360,30]}
+{"kind":"textbox","id":"sh/2t87u90f","slide":11,"text":"studentId + courseId","textPreview":"studentId + courseId","textChars":20,"textLines":1,"bbox":[460,575,360,0]}
+{"kind":"textbox","id":"sh/ypsbmdkn","slide":11,"text":"限制：用例无法指明具体教学班。","textPreview":"限制：用例无法指明具体教学班。","textChars":15,"textLines":1,"bbox":[865,527,300,55]}
+{"kind":"notes","id":"nt/c74b0q","slide":11,"text":"43—46分钟。回顾需求层，不讨论Controller、Service或DAO。"}
+{"kind":"slide","id":"sl/k7atj0","slide":12,"title":"v0.2用例：选择教学班","textShapes":14}
+{"kind":"shape","id":"sh/9g365sz2","slide":12,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/mdsnadgr","slide":12,"text":"v0.2用例：选择教学班","textPreview":"v0.2用例：选择教学班","textChars":12,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/ne1o3ihw","slide":12,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/wju5g7yt","slide":12,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/xk369cze","slide":12,"text":"02 UML演化","textPreview":"02 UML演化","textChars":8,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/ahcnexgn","slide":12,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/vilo72h8","slide":12,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/k7u5k7yp","slide":12,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/58n6dcza","slide":12,"text":"12 / 42","textPreview":"12 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"textbox","id":"sh/hsz6107a","slide":12,"text":"学生","textPreview":"学生","textChars":2,"textLines":1,"bbox":[85,270,120,40]}
+{"kind":"shape","id":"sh/grq5sv65","slide":12,"bbox":[80,215,130,130]}
+{"kind":"shape","id":"sh/vqhozqpk","slide":12,"bbox":[300,125,870,430]}
+{"kind":"textbox","id":"sh/up8nqloz","slide":12,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[330,140,810,35]}
+{"kind":"shape","id":"sh/5wj6507m","slide":12,"bbox":[400,245,250,105]}
+{"kind":"textbox","id":"sh/4va5wf61","slide":12,"text":"选择教学班","textPreview":"选择教学班","textChars":5,"textLines":1,"bbox":[438,277,175,40]}
+{"kind":"shape","id":"sh/3u1o3apg","slide":12,"bbox":[780,195,270,90]}
+{"kind":"textbox","id":"sh/itsnu5ov","slide":12,"text":"识别课程与学期","textPreview":"识别课程与学期","textChars":7,"textLines":1,"bbox":[815,222,200,35]}
+{"kind":"shape","id":"sh/l0fmtg7i","slide":12,"bbox":[780,350,270,95]}
+{"kind":"textbox","id":"sh/kz65kb6x","slide":12,"text":"检查同课程同学期重复","textPreview":"检查同课程同学期重复","textChars":10,"textLines":1,"bbox":[805,377,220,38]}
+{"kind":"shape","id":"sh/cfuxwfip","slide":12,"bbox":[210,280,190,1]}
+{"kind":"shape","id":"sh/xg3epkja","slide":12,"bbox":[650,280,130,1]}
+{"kind":"shape","id":"sh/adcfu50z","slide":12,"bbox":[650,305,130,95]}
+{"kind":"textbox","id":"sh/belwna14","slide":12,"text":"include","textPreview":"include","textChars":7,"textLines":1,"bbox":[675,242,90,25]}
+{"kind":"textbox","id":"sh/kjux0fi1","slide":12,"text":"include","textPreview":"include","textChars":7,"textLines":1,"bbox":[680,375,90,25]}
+{"kind":"textbox","id":"sh/lknetkjm","slide":12,"text":"请求数据变为 studentId + classId。课程与学期由教学班确定。","textPreview":"请求数据变为 studentId + classId。课程与学期由教学班确定。","textChars":39,"textLines":1,"bbox":[185,595,930,34]}
+{"kind":"textbox","id":"sh/yhcfyp0v","slide":12,"text":"术语：第02次课的CourseOffering与本课TeachingClass指同一概念；数据库和代码统一使用TeachingClass。","textPreview":"术语：第02次课的CourseOffering与本课TeachingClass指同一概念；数据库和代码统一使用TeachingClass。","textChars":69,"textLines":1,"bbox":[120,635,1040,28]}
+{"kind":"notes","id":"nt/k7atj0","slide":12,"text":"46—49分钟。强调用例变化来自新增业务事实。"}
+{"kind":"slide","id":"sl/x3ui2q","slide":13,"title":"UC-002用例规约","textShapes":18}
+{"kind":"shape","id":"sh/k3mlg361","slide":13,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/j2dk7ypg","slide":13,"text":"UC-002用例规约","textPreview":"UC-002用例规约","textChars":10,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/i143etov","slide":13,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/x0b25o7a","slide":13,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/wz2lcj6p","slide":13,"text":"02 UML演化","textPreview":"02 UML演化","textChars":8,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/vytk3ep4","slide":13,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/axk3atoj","slide":13,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/hwfmhsne","slide":13,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/gv6lon6t","slide":13,"text":"13 / 42","textPreview":"13 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"textbox","id":"sh/itwjed4j","slide":13,"text":"项目","textPreview":"项目","textChars":2,"textLines":1,"bbox":[85,122,210,32]}
+{"kind":"textbox","id":"sh/3upk7ilo","slide":13,"text":"内容","textPreview":"内容","textChars":2,"textLines":1,"bbox":[330,122,815,32]}
+{"kind":"shape","id":"sh/4vy1gnm9","slide":13,"bbox":[70,162,1110,72]}
+{"kind":"textbox","id":"sh/5w72983u","slide":13,"text":"参与者","textPreview":"参与者","textChars":3,"textLines":1,"bbox":[85,165,210,66]}
+{"kind":"textbox","id":"sh/upwjat47","slide":13,"text":"学生","textPreview":"学生","textChars":2,"textLines":1,"bbox":[330,165,815,66]}
+{"kind":"textbox","id":"sh/vq5k3yls","slide":13,"text":"前置条件","textPreview":"前置条件","textChars":4,"textLines":1,"bbox":[85,241,210,66]}
+{"kind":"textbox","id":"sh/gre1c3md","slide":13,"text":"学生、课程、学期和教学班存在","textPreview":"学生、课程、学期和教学班存在","textChars":14,"textLines":1,"bbox":[330,241,815,66]}
+{"kind":"shape","id":"sh/hsn2583y","slide":13,"bbox":[70,314,1110,72]}
+{"kind":"textbox","id":"sh/elg3mxkb","slide":13,"text":"主流程","textPreview":"主流程","textChars":3,"textLines":1,"bbox":[85,317,210,66]}
+{"kind":"textbox","id":"sh/fm9kf2lw","slide":13,"text":"提交classId；识别courseId与termId；检查重复；登记","textPreview":"提交classId；识别courseId与termId；检查重复；登记","textChars":35,"textLines":1,"bbox":[330,317,815,66]}
+{"kind":"textbox","id":"sh/b61g7u1o","slide":13,"text":"异常流程","textPreview":"异常流程","textChars":4,"textLines":1,"bbox":[85,393,210,66]}
+{"kind":"textbox","id":"sh/a5szepk3","slide":13,"text":"同课程同学期已有记录时拒绝","textPreview":"同课程同学期已有记录时拒绝","textChars":13,"textLines":1,"bbox":[330,393,815,66]}
+{"kind":"shape","id":"sh/x8jy9kje","slide":13,"bbox":[70,466,1110,72]}
+{"kind":"textbox","id":"sh/c7ahgz2t","slide":13,"text":"后置条件","textPreview":"后置条件","textChars":4,"textLines":1,"bbox":[85,469,210,66]}
+{"kind":"textbox","id":"sh/zu1gbu1k","slide":13,"text":"成功新增Enrollment；失败时记录数不变","textPreview":"成功新增Enrollment；失败时记录数不变","textChars":23,"textLines":1,"bbox":[330,469,815,66]}
+{"kind":"textbox","id":"sh/y9sz2pkz","slide":13,"text":"规约中的名词成为候选实体；步骤中的稳定事实决定关系和约束。","textPreview":"规约中的名词成为候选实体；步骤中的稳定事实决定关系和约束。","textChars":29,"textLines":1,"bbox":[110,575,1060,34]}
+{"kind":"notes","id":"nt/x3ui2q","slide":13,"text":"49—53分钟。解释用例图只给概貌，规约补充步骤和失败保证。"}
+{"kind":"slide","id":"sl/ng22pp","slide":14,"title":"重复选课检查活动图","textShapes":11}
+{"kind":"shape","id":"sh/vq1s7edg","slide":14,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/wrutgje1","slide":14,"text":"重复选课检查活动图","textPreview":"重复选课检查活动图","textChars":9,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/xs3a9ovm","slide":14,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/itcbitw7","slide":14,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/julcbyds","slide":14,"text":"02 UML演化","textPreview":"02 UML演化","textChars":8,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/kvutk3ed","slide":14,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/5w3ud8vi","slide":14,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/6xcbmtw3","slide":14,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/7ylcfydo","slide":14,"text":"14 / 42","textPreview":"14 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/zm1c3u94","slide":14,"bbox":[90,290,110,60]}
+{"kind":"textbox","id":"sh/ylsbapsj","slide":14,"text":"开始","textPreview":"开始","textChars":2,"textLines":1,"bbox":[112,302,65,34]}
+{"kind":"shape","id":"sh/lo3u54ru","slide":14,"bbox":[200,320,120,1]}
+{"kind":"shape","id":"sh/knatcza9","slide":14,"bbox":[320,270,230,100]}
+{"kind":"textbox","id":"sh/bi1czu9s","slide":14,"text":"读取TeachingClass的\ncourseId与termId","textPreview":"读取TeachingClass的 | courseId与termId","textChars":32,"textLines":2,"bbox":[345,285,180,66]}
+{"kind":"shape","id":"sh/ahsb6ps7","slide":14,"bbox":[550,320,80,1]}
+{"kind":"shape","id":"sh/xkju1kry","slide":14,"bbox":[630,260,170,120]}
+{"kind":"textbox","id":"sh/cjat8fad","slide":14,"text":"已有相同学生、课程、学期？","textPreview":"已有相同学生、课程、学期？","textChars":13,"textLines":1,"bbox":[654,283,122,72]}
+{"kind":"shape","id":"sh/velcbe9w","slide":14,"bbox":[800,320,95,1]}
+{"kind":"shape","id":"sh/udcvi9sr","slide":14,"bbox":[895,270,235,100]}
+{"kind":"textbox","id":"sh/69gfadcz","slide":14,"text":"否：登记Enrollment","textPreview":"否：登记Enrollment","textChars":14,"textLines":1,"bbox":[915,296,195,45]}
+{"kind":"shape","id":"sh/rapw3it4","slide":14,"bbox":[715,380,1,90]}
+{"kind":"shape","id":"sh/sbyxcnup","slide":14,"bbox":[590,470,250,90]}
+{"kind":"textbox","id":"sh/tc7y5sba","slide":14,"text":"是：拒绝\nDUPLICATE_COURSE_IN_TERM","textPreview":"是：拒绝 | DUPLICATE_COURSE_IN_TERM","textChars":29,"textLines":2,"bbox":[610,486,210,56]}
+{"kind":"textbox","id":"sh/edgfexcv","slide":14,"text":"BR-004","textPreview":"BR-004","textChars":6,"textLines":1,"bbox":[660,570,110,30]}
+{"kind":"notes","id":"nt/ng22pp","slide":14,"text":"53—57分钟。用活动图把BR-004转成可执行判断顺序。"}
+{"kind":"slide","id":"sl/19tl5l","slide":15,"title":"v0.2系统时序图：一次选课请求","textShapes":16}
+{"kind":"shape","id":"sh/3i14b6pw","slide":15,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/4jul4rq1","slide":15,"text":"v0.2系统时序图：一次选课请求","textPreview":"v0.2系统时序图：一次选课请求","textChars":16,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/543mdw7m","slide":15,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/q5c36187","slide":15,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/r6l4f6ps","slide":15,"text":"02 UML演化","textPreview":"02 UML演化","textChars":8,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/s7ul8bqd","slide":15,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/d83mhg7y","slide":15,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/e9c3al8j","slide":15,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/fal4jqpo","slide":15,"text":"15 / 42","textPreview":"15 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/nmhs3qlg","slide":15,"bbox":[120,130,220,54]}
+{"kind":"textbox","id":"sh/ml8balkv","slide":15,"text":"学生","textPreview":"学生","textChars":2,"textLines":1,"bbox":[130,140,200,32]}
+{"kind":"shape","id":"sh/9oza5036","slide":15,"bbox":[230,184,1,355]}
+{"kind":"shape","id":"sh/8nqtcv21","slide":15,"bbox":[470,130,220,54]}
+{"kind":"textbox","id":"sh/zixszql4","slide":15,"text":"选课系统","textPreview":"选课系统","textChars":4,"textLines":1,"bbox":[480,140,200,32]}
+{"kind":"shape","id":"sh/yhob6lkj","slide":15,"bbox":[580,184,1,355]}
+{"kind":"shape","id":"sh/lkfa1g3a","slide":15,"bbox":[860,130,220,54]}
+{"kind":"textbox","id":"sh/0j6t8v2p","slide":15,"text":"数据库","textPreview":"数据库","textChars":3,"textLines":1,"bbox":[870,140,200,32]}
+{"kind":"shape","id":"sh/je1cbalo","slide":15,"bbox":[970,184,1,355]}
+{"kind":"shape","id":"sh/idsbi5k3","slide":15,"bbox":[230,235,350,1]}
+{"kind":"textbox","id":"sh/e9cva94b","slide":15,"text":"1  enroll(studentId, classId)","textPreview":"1  enroll(studentId, classId)","textChars":29,"textLines":1,"bbox":[270,198,280,30]}
+{"kind":"shape","id":"sh/falw3e5w","slide":15,"bbox":[580,305,390,1]}
+{"kind":"textbox","id":"sh/gbudcjm1","slide":15,"text":"2  读取courseId、termId","textPreview":"2  读取courseId、termId","textChars":20,"textLines":1,"bbox":[650,268,300,30]}
+{"kind":"shape","id":"sh/1cne5onm","slide":15,"bbox":[580,355,390,1]}
+{"kind":"textbox","id":"sh/2dwvet47","slide":15,"text":"3  返回教学班事实","textPreview":"3  返回教学班事实","textChars":10,"textLines":1,"bbox":[650,320,290,28]}
+{"kind":"shape","id":"sh/3e5w7y5s","slide":15,"bbox":[580,415,390,1]}
+{"kind":"textbox","id":"sh/ofexgjmd","slide":15,"text":"4  查询同学生+课程+学期","textPreview":"4  查询同学生+课程+学期","textChars":14,"textLines":1,"bbox":[640,378,325,30]}
+{"kind":"shape","id":"sh/p0ne9ony","slide":15,"bbox":[580,465,390,1]}
+{"kind":"textbox","id":"sh/ihsv2p43","slide":15,"text":"5  已存在 / 不存在","textPreview":"5  已存在 / 不存在","textChars":12,"textLines":1,"bbox":[675,430,260,28]}
+{"kind":"shape","id":"sh/ji1wvu5o","slide":15,"bbox":[230,525,350,1]}
+{"kind":"textbox","id":"sh/lwryhs76","slide":15,"text":"6  成功，或DUPLICATE_COURSE_IN_TERM","textPreview":"6  成功，或DUPLICATE_COURSE_IN_TERM","textChars":31,"textLines":1,"bbox":[255,488,310,34]}
+{"kind":"shape","id":"sh/0vih8n6l","slide":15,"bbox":[345,570,590,64]}
+{"kind":"textbox","id":"sh/zupgf2p0","slide":15,"text":"两张图各回答什么","textPreview":"两张图各回答什么","textChars":8,"textLines":1,"bbox":[365,582,550,30]}
+{"kind":"textbox","id":"sh/y9gz6xof","slide":15,"text":"活动图解释判断分支；时序图解释参与者之间按时间发生的消息。","textPreview":"活动图解释判断分支；时序图解释参与者之间按时间发生的消息。","textChars":29,"textLines":1,"bbox":[365,620,550,2]}
+{"kind":"notes","id":"nt/19tl5l","slide":15,"text":"57—61分钟。系统仍作为黑盒；本课不提前引入Controller、Service或DAO。沿时间顺序核对请求、读取、判断与结果。"}
+{"kind":"slide","id":"sl/bxn3wh","slide":16,"title":"v0.1领域类图","textShapes":17}
+{"kind":"shape","id":"sh/ojelg321","slide":16,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/ni5knylg","slide":16,"text":"v0.1领域类图","textPreview":"v0.1领域类图","textChars":8,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/2hw3etkv","slide":16,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/1gn2l83a","slide":16,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/0felc32p","slide":16,"text":"02 UML演化","textPreview":"02 UML演化","textChars":8,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/fe5kjyl4","slide":16,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/edc3atkj","slide":16,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/dc32ho3e","slide":16,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/sbul8j2t","slide":16,"text":"16 / 42","textPreview":"16 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/u5sf250n","slide":16,"bbox":[105,190,250,150]}
+{"kind":"shape","id":"sh/f61wbah8","slide":16,"bbox":[105,190,250,40]}
+{"kind":"textbox","id":"sh/g7ax4vit","slide":16,"text":"Student","textPreview":"Student","textChars":7,"textLines":1,"bbox":[113,194,234,32]}
+{"kind":"textbox","id":"sh/18jed0ze","slide":16,"text":"studentId\nstatus","textPreview":"studentId | status","textChars":16,"textLines":2,"bbox":[121,240,218,90]}
+{"kind":"shape","id":"sh/618fyl0r","slide":16,"bbox":[510,190,260,150]}
+{"kind":"shape","id":"sh/72hw7qhc","slide":16,"bbox":[510,190,260,40]}
+{"kind":"textbox","id":"sh/s3qx0vix","slide":16,"text":"Enrollment","textPreview":"Enrollment","textChars":10,"textLines":1,"bbox":[518,194,244,32]}
+{"kind":"textbox","id":"sh/t4ze90z2","slide":16,"text":"enrollmentId\ncreatedAt / status","textPreview":"enrollmentId | createdAt / status","textChars":31,"textLines":2,"bbox":[526,240,228,90]}
+{"kind":"shape","id":"sh/idoful0f","slide":16,"bbox":[920,190,250,150]}
+{"kind":"shape","id":"sh/jyhw3q10","slide":16,"bbox":[920,190,250,40]}
+{"kind":"textbox","id":"sh/nidcvmhs","slide":16,"text":"Course","textPreview":"Course","textChars":6,"textLines":1,"bbox":[928,194,234,32]}
+{"kind":"textbox","id":"sh/mh4b2hg7","slide":16,"text":"courseId\nname / open / capacity","textPreview":"courseId | name / open / capacity","textChars":31,"textLines":2,"bbox":[936,240,218,90]}
+{"kind":"shape","id":"sh/94vuxcfy","slide":16,"bbox":[355,265,155,1]}
+{"kind":"shape","id":"sh/8jmt4ryd","slide":16,"bbox":[770,265,150,1]}
+{"kind":"textbox","id":"sh/v6xczmx4","slide":16,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[370,230,30,25]}
+{"kind":"textbox","id":"sh/a54b6hgj","slide":16,"text":"0..*","textPreview":"0..*","textChars":4,"textLines":1,"bbox":[465,230,45,25]}
+{"kind":"textbox","id":"sh/x8fu1wfu","slide":16,"text":"0..*","textPreview":"0..*","textChars":4,"textLines":1,"bbox":[775,230,45,25]}
+{"kind":"textbox","id":"sh/w76t8ryp","slide":16,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[890,230,30,25]}
+{"kind":"shape","id":"sh/batcn2hk","slide":16,"bbox":[175,455,930,100]}
+{"kind":"textbox","id":"sh/q9kbuxgz","slide":16,"text":"结构缺口","textPreview":"结构缺口","textChars":4,"textLines":1,"bbox":[195,467,890,30]}
+{"kind":"textbox","id":"sh/gfi943ex","slide":16,"text":"没有TeachingClass，也没有AcademicTerm。Enrollment无法表示学生选择的具体开课实例。","textPreview":"没有TeachingClass，也没有AcademicTerm。Enrollment无法表示学生选择的具体开课实例。","textChars":58,"textLines":1,"bbox":[195,505,890,38]}
+{"kind":"notes","id":"nt/bxn3wh","slide":16,"text":"57—59分钟。确认旧模型只有三个实体，Course承担了过多责任。"}
+{"kind":"slide","id":"sl/riopgp","slide":17,"title":"模型差异：v0.1与v0.2","textShapes":23}
+{"kind":"shape","id":"sh/ho36xor6","slide":17,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/u1c7298v","slide":17,"text":"模型差异：v0.1与v0.2","textPreview":"模型差异：v0.1与v0.2","textChars":14,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/f2love90","slide":17,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/4rup8jqx","slide":17,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/psnq1o7i","slide":17,"text":"02 UML演化","textPreview":"02 UML演化","textChars":8,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/2pc7698r","slide":17,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/3qlozepc","slide":17,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/kvapwzqd","slide":17,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/5wj6p4ry","slide":17,"text":"17 / 42","textPreview":"17 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"textbox","id":"sh/xwzep4vu","slide":17,"text":"变化类型","textPreview":"变化类型","textChars":4,"textLines":1,"bbox":[85,122,200,32]}
+{"kind":"textbox","id":"sh/cvqdwze9","slide":17,"text":"元素","textPreview":"元素","textChars":2,"textLines":1,"bbox":[330,122,320,32]}
+{"kind":"textbox","id":"sh/bahwnudo","slide":17,"text":"原因","textPreview":"原因","textChars":2,"textLines":1,"bbox":[690,122,470,32]}
+{"kind":"shape","id":"sh/a98vupwj","slide":17,"bbox":[70,162,1110,72]}
+{"kind":"textbox","id":"sh/l0jet4v6","slide":17,"text":"保留","textPreview":"保留","textChars":2,"textLines":1,"bbox":[85,165,200,66]}
+{"kind":"textbox","id":"sh/kzqd0jel","slide":17,"text":"Student、Course","textPreview":"Student、Course","textChars":14,"textLines":1,"bbox":[330,165,320,66]}
+{"kind":"textbox","id":"sh/zyhwred0","slide":17,"text":"Course保留courseId与name","textPreview":"Course保留courseId与name","textChars":21,"textLines":1,"bbox":[690,165,470,66]}
+{"kind":"textbox","id":"sh/yx8vy9wf","slide":17,"text":"新增","textPreview":"新增","textChars":2,"textLines":1,"bbox":[85,241,200,66]}
+{"kind":"textbox","id":"sh/94jexov2","slide":17,"text":"TeachingClass、AcademicTerm","textPreview":"TeachingClass、AcademicTerm","textChars":26,"textLines":1,"bbox":[330,241,320,66]}
+{"kind":"textbox","id":"sh/83ad4jeh","slide":17,"text":"表达开课实例与时间边界","textPreview":"表达开课实例与时间边界","textChars":11,"textLines":1,"bbox":[690,241,470,66]}
+{"kind":"shape","id":"sh/s7ix0n2t","slide":17,"bbox":[70,314,1110,72]}
+{"kind":"textbox","id":"sh/t8ryts3e","slide":17,"text":"修改","textPreview":"修改","textChars":2,"textLines":1,"bbox":[85,317,200,66]}
+{"kind":"textbox","id":"sh/650fyxkn","slide":17,"text":"Enrollment关联对象","textPreview":"Enrollment关联对象","textChars":14,"textLines":1,"bbox":[330,317,320,66]}
+{"kind":"textbox","id":"sh/769gril8","slide":17,"text":"从Course改为TeachingClass","textPreview":"从Course改为TeachingClass","textChars":22,"textLines":1,"bbox":[690,317,470,66]}
+{"kind":"textbox","id":"sh/gb2x472p","slide":17,"text":"迁移","textPreview":"迁移","textChars":2,"textLines":1,"bbox":[85,393,200,66]}
+{"kind":"textbox","id":"sh/hcbyxc3a","slide":17,"text":"open、capacity","textPreview":"open、capacity","textChars":13,"textLines":1,"bbox":[330,393,320,66]}
+{"kind":"textbox","id":"sh/u90f2xkz","slide":17,"text":"从Course移到TeachingClass","textPreview":"从Course移到TeachingClass","textChars":22,"textLines":1,"bbox":[690,393,470,66]}
+{"kind":"shape","id":"sh/fa9gv2l4","slide":17,"bbox":[70,466,1110,72]}
+{"kind":"textbox","id":"sh/wfyxs32l","slide":17,"text":"新增属性","textPreview":"新增属性","textChars":4,"textLines":1,"bbox":[85,469,200,66]}
+{"kind":"textbox","id":"sh/xg7yl836","slide":17,"text":"teacherName、scheduleText","textPreview":"teacherName、scheduleText","textChars":24,"textLines":1,"bbox":[330,469,320,66]}
+{"kind":"textbox","id":"sh/zux0r65o","slide":17,"text":"由本轮新事实引入","textPreview":"由本轮新事实引入","textChars":8,"textLines":1,"bbox":[690,469,470,66]}
+{"kind":"notes","id":"nt/riopgp","slide":17,"text":"59—62分钟。要求学生用保留、删除、新增和修改描述模型演化。"}
+{"kind":"slide","id":"sl/oq9u1o","slide":18,"title":"规则继承与细化：不是推倒重来","textShapes":23}
+{"kind":"shape","id":"sh/k7q9grqh","slide":18,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/z6h87m9c","slide":18,"text":"规则继承与细化：不是推倒重来","textPreview":"规则继承与细化：不是推倒重来","textChars":14,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/y58reh8r","slide":18,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/9wjqdwre","slide":18,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/8va9krqt","slide":18,"text":"02 UML演化","textPreview":"02 UML演化","textChars":8,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/7u18b698","slide":18,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/mtsri18n","slide":18,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/p0fqhcru","slide":18,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/oz6p87qp","slide":18,"text":"18 / 42","textPreview":"18 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"textbox","id":"sh/yhg3yhor","slide":18,"text":"规则","textPreview":"规则","textChars":2,"textLines":1,"bbox":[80,122,190,32]}
+{"kind":"textbox","id":"sh/zi94r2pc","slide":18,"text":"v0.2处理","textPreview":"v0.2处理","textChars":6,"textLines":1,"bbox":[300,122,450,32]}
+{"kind":"textbox","id":"sh/kji5076x","slide":18,"text":"结构或验收落点","textPreview":"结构或验收落点","textChars":7,"textLines":1,"bbox":[790,122,380,32]}
+{"kind":"shape","id":"sh/lkrmtc7i","slide":18,"bbox":[70,142,1110,78]}
+{"kind":"textbox","id":"sh/ml0n2ho3","slide":18,"text":"BR-001","textPreview":"BR-001","textChars":6,"textLines":1,"bbox":[80,145,190,72]}
+{"kind":"textbox","id":"sh/7m94vmpo","slide":18,"text":"学生必须处于可选课状态","textPreview":"学生必须处于可选课状态","textChars":11,"textLines":1,"bbox":[300,145,450,72]}
+{"kind":"textbox","id":"sh/8ni54r6t","slide":18,"text":"Student.status；服务层检查","textPreview":"Student.status；服务层检查","textChars":20,"textLines":1,"bbox":[790,145,380,72]}
+{"kind":"textbox","id":"sh/9ormxw7e","slide":18,"text":"BR-002","textPreview":"BR-002","textChars":6,"textLines":1,"bbox":[80,227,190,72]}
+{"kind":"textbox","id":"sh/upkn61oz","slide":18,"text":"开放规则迁移到TeachingClass","textPreview":"开放规则迁移到TeachingClass","textChars":20,"textLines":1,"bbox":[300,227,450,72]}
+{"kind":"textbox","id":"sh/vqt4z65k","slide":18,"text":"TeachingClass.status","textPreview":"TeachingClass.status","textChars":20,"textLines":1,"bbox":[790,227,380,72]}
+{"kind":"shape","id":"sh/ret4n6ls","slide":18,"bbox":[70,306,1110,78]}
+{"kind":"textbox","id":"sh/qdk3u147","slide":18,"text":"BR-003","textPreview":"BR-003","textChars":6,"textLines":1,"bbox":[80,309,190,72]}
+{"kind":"textbox","id":"sh/dgvmpw3y","slide":18,"text":"容量迁移到TeachingClass","textPreview":"容量迁移到TeachingClass","textChars":18,"textLines":1,"bbox":[300,309,450,72]}
+{"kind":"textbox","id":"sh/sf2lwbmd","slide":18,"text":"capacity与人数检查","textPreview":"capacity与人数检查","textChars":13,"textLines":1,"bbox":[790,309,380,72]}
+{"kind":"textbox","id":"sh/jqtkjmlg","slide":18,"text":"BR-004","textPreview":"BR-004","textChars":6,"textLines":1,"bbox":[80,391,190,72]}
+{"kind":"textbox","id":"sh/ipk3qh4b","slide":18,"text":"细化为同学生+课程+学期不可重复","textPreview":"细化为同学生+课程+学期不可重复","textChars":16,"textLines":1,"bbox":[300,391,450,72]}
+{"kind":"textbox","id":"sh/5sbmlw3m","slide":18,"text":"组合UNIQUE；AC-005","textPreview":"组合UNIQUE；AC-005","textChars":15,"textLines":1,"bbox":[790,391,380,72]}
+{"kind":"shape","id":"sh/4r2lsrm1","slide":18,"bbox":[70,470,1110,78]}
+{"kind":"textbox","id":"sh/vm9kfmlk","slide":18,"text":"BR-005/006","textPreview":"BR-005/006","textChars":10,"textLines":1,"bbox":[80,473,190,72]}
+{"kind":"textbox","id":"sh/ul03mh4z","slide":18,"text":"班级属于课程与学期；冗余值须一致","textPreview":"班级属于课程与学期；冗余值须一致","textChars":16,"textLines":1,"bbox":[300,473,450,72]}
+{"kind":"textbox","id":"sh/kry1gn2x","slide":18,"text":"NOT NULL FK；复合FK","textPreview":"NOT NULL FK；复合FK","textChars":16,"textLines":1,"bbox":[790,473,380,72]}
+{"kind":"notes","id":"nt/oq9u1o","slide":18,"text":"65—69分钟。逐条说明旧规则怎样保留、迁移或细化；规则编号在需求、模型、SQL和验收中保持稳定。"}
+{"kind":"slide","id":"sl/v6htgu","slide":19,"title":"v0.2领域类图","textShapes":20}
+{"kind":"shape","id":"sh/q1cn2hsv","slide":19,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/d4n6dwb6","slide":19,"text":"v0.2领域类图","textPreview":"v0.2领域类图","textChars":8,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/s3e54ral","slide":19,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/f65of6tc","slide":19,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/e5wn61sr","slide":19,"text":"02 UML演化","textPreview":"02 UML演化","textChars":8,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/1sn6hgbi","slide":19,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/07e58bax","slide":19,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/va1432t8","slide":19,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/u9snuxsn","slide":19,"text":"19 / 42","textPreview":"19 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/wbelcnah","slide":19,"bbox":[75,150,230,135]}
+{"kind":"shape","id":"sh/xcnm5sr2","slide":19,"bbox":[75,150,230,40]}
+{"kind":"textbox","id":"sh/a9w3axsb","slide":19,"text":"Course","textPreview":"Course","textChars":6,"textLines":1,"bbox":[83,154,214,32]}
+{"kind":"textbox","id":"sh/ba543i9w","slide":19,"text":"courseId\ncourseName","textPreview":"courseId | courseName","textChars":19,"textLines":2,"bbox":[91,200,198,75]}
+{"kind":"shape","id":"sh/kzelg7qd","slide":19,"bbox":[75,390,230,145]}
+{"kind":"shape","id":"sh/l07m9cry","slide":19,"bbox":[75,390,230,40]}
+{"kind":"textbox","id":"sh/ydw3ex87","slide":19,"text":"AcademicTerm","textPreview":"AcademicTerm","textChars":12,"textLines":1,"bbox":[83,394,214,32]}
+{"kind":"textbox","id":"sh/je54729s","slide":19,"text":"termId\nstartDate / endDate","textPreview":"termId | startDate / endDate","textChars":26,"textLines":2,"bbox":[91,440,198,85]}
+{"kind":"shape","id":"sh/03ul43a9","slide":19,"bbox":[440,235,260,210]}
+{"kind":"shape","id":"sh/1432x8ru","slide":19,"bbox":[440,235,260,40]}
+{"kind":"textbox","id":"sh/10vi14ji","slide":19,"text":"TeachingClass","textPreview":"TeachingClass","textChars":13,"textLines":1,"bbox":[448,239,244,32]}
+{"kind":"textbox","id":"sh/gzm18z2x","slide":19,"text":"classId\nteacherName\nscheduleText\ncapacity / status","textPreview":"classId | teacherName | scheduleText | capacity / status","textChars":50,"textLines":4,"bbox":[456,285,228,150]}
+{"kind":"shape","id":"sh/fyd0zu1c","slide":19,"bbox":[935,150,230,135]}
+{"kind":"shape","id":"sh/ex4j6pkr","slide":19,"bbox":[935,150,230,40]}
+{"kind":"textbox","id":"sh/p4v254je","slide":19,"text":"Student","textPreview":"Student","textChars":7,"textLines":1,"bbox":[943,154,214,32]}
+{"kind":"textbox","id":"sh/o3m1cj29","slide":19,"text":"studentId\nstatus","textPreview":"studentId | status","textChars":16,"textLines":2,"bbox":[951,200,198,75]}
+{"kind":"shape","id":"sh/32dk3e1o","slide":19,"bbox":[935,390,230,145]}
+{"kind":"shape","id":"sh/214ja9k3","slide":19,"bbox":[935,390,230,40]}
+{"kind":"textbox","id":"sh/dsf29ojq","slide":19,"text":"Enrollment","textPreview":"Enrollment","textChars":10,"textLines":1,"bbox":[943,394,214,32]}
+{"kind":"textbox","id":"sh/c761gj25","slide":19,"text":"enrollmentId\nenrolledAt","textPreview":"enrollmentId | enrolledAt","textChars":23,"textLines":2,"bbox":[951,440,198,85]}
+{"kind":"shape","id":"sh/a1g7ehwb","slide":19,"bbox":[305,220,135,90]}
+{"kind":"shape","id":"sh/b2p8nmdw","slide":19,"bbox":[305,370,135,90]}
+{"kind":"shape","id":"sh/w3ypgreh","slide":19,"bbox":[700,355,235,105]}
+{"kind":"shape","id":"sh/x47qpwv2","slide":19,"bbox":[1050,285,1,105]}
+{"kind":"textbox","id":"sh/y5g7i1wn","slide":19,"text":"1　　　　0..*","textPreview":"1　　　　0..*","textChars":9,"textLines":1,"bbox":[305,250,135,24]}
+{"kind":"textbox","id":"sh/j6p8r6d8","slide":19,"text":"1　　　　0..*","textPreview":"1　　　　0..*","textChars":9,"textLines":1,"bbox":[305,410,135,24]}
+{"kind":"textbox","id":"sh/krypkbed","slide":19,"text":"1　　　　0..*","textPreview":"1　　　　0..*","textChars":9,"textLines":1,"bbox":[740,410,180,24]}
+{"kind":"textbox","id":"sh/lsrqtgvy","slide":19,"text":"1 / 0..*","textPreview":"1 / 0..*","textChars":8,"textLines":1,"bbox":[1060,320,90,24]}
+{"kind":"textbox","id":"sh/6t07m1wj","slide":19,"text":"模型源文件：模型/domain-v0.2.puml","textPreview":"模型源文件：模型/domain-v0.2.puml","textChars":25,"textLines":1,"bbox":[370,595,540,28]}
+{"kind":"notes","id":"nt/v6htgu","slide":19,"text":"62—68分钟。逐条核对关系和多重性，不把最终图当作装饰。"}
+{"kind":"slide","id":"sl/q74vob","slide":20,"title":"从用例文本发现候选对象","textShapes":22}
+{"kind":"shape","id":"sh/7y1gzu10","slide":20,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/8zahszil","slide":20,"text":"从用例文本发现候选对象","textPreview":"从用例文本发现候选对象","textChars":11,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/90jy14j6","slide":20,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/u1szu90r","slide":20,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/v21g3e1c","slide":20,"text":"03 数据建模","textPreview":"03 数据建模","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/wnahwjix","slide":20,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/ho3y5oj2","slide":20,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/a58fi50n","slide":20,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/b6hgra1s","slide":20,"text":"20 / 42","textPreview":"20 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/fadcjq1w","slide":20,"bbox":[75,125,1130,70]}
+{"kind":"textbox","id":"sh/e94balkb","slide":20,"text":"“S001在2026秋季选择MATH101-01；该班由张老师授课，容量40。”","textPreview":"“S001在2026秋季选择MATH101-01；该班由张老师授课，容量40。”","textChars":40,"textLines":1,"bbox":[100,138,1080,42]}
+{"kind":"shape","id":"sh/1cvul0j2","slide":20,"bbox":[75,265,200,150]}
+{"kind":"textbox","id":"sh/0bmtcvih","slide":20,"text":"S001","textPreview":"S001","textChars":4,"textLines":1,"bbox":[90,285,170,34]}
+{"kind":"textbox","id":"sh/rmtcf61k","slide":20,"text":"Student","textPreview":"Student","textChars":7,"textLines":1,"bbox":[90,335,170,34]}
+{"kind":"textbox","id":"sh/qlkb6lkf","slide":20,"text":"独立身份","textPreview":"独立身份","textChars":4,"textLines":1,"bbox":[90,377,170,28]}
+{"kind":"shape","id":"sh/d8vuhgjq","slide":20,"bbox":[305,265,200,150]}
+{"kind":"textbox","id":"sh/s72t8b25","slide":20,"text":"2026秋季","textPreview":"2026秋季","textChars":6,"textLines":1,"bbox":[320,285,170,34]}
+{"kind":"textbox","id":"sh/3itcb61o","slide":20,"text":"AcademicTerm","textPreview":"AcademicTerm","textChars":12,"textLines":1,"bbox":[320,335,170,34]}
+{"kind":"textbox","id":"sh/ihkb21k3","slide":20,"text":"明确时间边界","textPreview":"明确时间边界","textChars":6,"textLines":1,"bbox":[320,377,170,28]}
+{"kind":"shape","id":"sh/6d0vu14v","slide":20,"bbox":[535,265,200,150]}
+{"kind":"textbox","id":"sh/7e9cn6lg","slide":20,"text":"MATH101","textPreview":"MATH101","textChars":7,"textLines":1,"bbox":[550,285,170,34]}
+{"kind":"textbox","id":"sh/8fidwbm1","slide":20,"text":"Course","textPreview":"Course","textChars":6,"textLines":1,"bbox":[550,335,170,34]}
+{"kind":"textbox","id":"sh/tgrupg3m","slide":20,"text":"稳定课程定义","textPreview":"稳定课程定义","textChars":6,"textLines":1,"bbox":[550,377,170,28]}
+{"kind":"shape","id":"sh/uhkvy147","slide":20,"bbox":[765,265,200,150]}
+{"kind":"textbox","id":"sh/vitcr6ls","slide":20,"text":"MATH101-01","textPreview":"MATH101-01","textChars":10,"textLines":1,"bbox":[780,285,170,34]}
+{"kind":"textbox","id":"sh/gj2d0bmd","slide":20,"text":"TeachingClass","textPreview":"TeachingClass","textChars":13,"textLines":1,"bbox":[780,335,170,34]}
+{"kind":"textbox","id":"sh/hkbutg3i","slide":20,"text":"开课实例","textPreview":"开课实例","textChars":4,"textLines":1,"bbox":[780,377,170,28]}
+{"kind":"shape","id":"sh/i5kv2l43","slide":20,"bbox":[995,265,200,150]}
+{"kind":"textbox","id":"sh/36twvqlo","slide":20,"text":"选择结果","textPreview":"选择结果","textChars":4,"textLines":1,"bbox":[1010,285,170,34]}
+{"kind":"textbox","id":"sh/dcf6hor2","slide":20,"text":"Enrollment","textPreview":"Enrollment","textChars":10,"textLines":1,"bbox":[1010,335,170,34]}
+{"kind":"textbox","id":"sh/cb6p8jah","slide":20,"text":"发生过的业务事实","textPreview":"发生过的业务事实","textChars":8,"textLines":1,"bbox":[1010,377,170,28]}
+{"kind":"textbox","id":"sh/raxofe9w","slide":20,"text":"“选择”“查看”是行为；“周一1—2节”先作为TeachingClass属性。","textPreview":"“选择”“查看”是行为；“周一1—2节”先作为TeachingClass属性。","textChars":39,"textLines":1,"bbox":[130,520,1020,38]}
+{"kind":"notes","id":"nt/q74vob","slide":20,"text":"68—71分钟。先找需要长期保存且可独立识别的名词，再验证其身份和生命周期。"}
+{"kind":"slide","id":"sl/eeq6j9","slide":21,"title":"实体、属性、行为和值对象","textShapes":23}
+{"kind":"shape","id":"sh/qxwvqp8b","slide":21,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/d0nul4r2","slide":21,"text":"实体、属性、行为和值对象","textPreview":"实体、属性、行为和值对象","textChars":12,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/czedszqh","slide":21,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/z25cne9s","slide":21,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/e1wvu987","slide":21,"text":"03 数据建模","textPreview":"03 数据建模","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/1o7up4ry","slide":21,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/03edwjqd","slide":21,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/v6lcba9o","slide":21,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/u5cbi583","slide":21,"text":"21 / 42","textPreview":"21 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"textbox","id":"sh/8fep87ut","slide":21,"text":"候选内容","textPreview":"候选内容","textChars":4,"textLines":1,"bbox":[80,122,280,32]}
+{"kind":"textbox","id":"sh/tgn61cve","slide":21,"text":"本轮分类","textPreview":"本轮分类","textChars":4,"textLines":1,"bbox":[400,122,260,32]}
+{"kind":"textbox","id":"sh/6dw76xc3","slide":21,"text":"判断依据","textPreview":"判断依据","textChars":4,"textLines":1,"bbox":[700,122,455,32]}
+{"kind":"shape","id":"sh/7e5oz2do","slide":21,"bbox":[70,162,1110,72]}
+{"kind":"textbox","id":"sh/gjypc7u5","slide":21,"text":"TeachingClass","textPreview":"TeachingClass","textChars":13,"textLines":1,"bbox":[80,165,280,66]}
+{"kind":"textbox","id":"sh/hk765cvq","slide":21,"text":"实体","textPreview":"实体","textChars":2,"textLines":1,"bbox":[400,165,260,66]}
+{"kind":"textbox","id":"sh/uhw7ahcz","slide":21,"text":"有classId、多个实例和独立状态","textPreview":"有classId、多个实例和独立状态","textChars":18,"textLines":1,"bbox":[700,165,455,66]}
+{"kind":"textbox","id":"sh/vi5o3mdk","slide":21,"text":"teacherName","textPreview":"teacherName","textChars":11,"textLines":1,"bbox":[80,241,280,66]}
+{"kind":"textbox","id":"sh/wnu50nul","slide":21,"text":"属性","textPreview":"属性","textChars":2,"textLines":1,"bbox":[400,241,260,66]}
+{"kind":"textbox","id":"sh/xo36tsv6","slide":21,"text":"依附教学班，本轮不管理教师生命周期","textPreview":"依附教学班，本轮不管理教师生命周期","textChars":17,"textLines":1,"bbox":[700,241,455,66]}
+{"kind":"shape","id":"sh/dsbuhkjy","slide":21,"bbox":[70,314,1110,72]}
+{"kind":"textbox","id":"sh/s72d8fid","slide":21,"text":"选择教学班","textPreview":"选择教学班","textChars":5,"textLines":1,"bbox":[80,317,280,66]}
+{"kind":"textbox","id":"sh/r6tcfa1s","slide":21,"text":"行为","textPreview":"行为","textChars":2,"textLines":1,"bbox":[400,317,260,66]}
+{"kind":"textbox","id":"sh/q5kv65k7","slide":21,"text":"改变系统状态，不单独建表","textPreview":"改变系统状态，不单独建表","textChars":12,"textLines":1,"bbox":[700,317,455,66]}
+{"kind":"textbox","id":"sh/1wvelkju","slide":21,"text":"学期日期范围","textPreview":"学期日期范围","textChars":6,"textLines":1,"bbox":[80,393,280,66]}
+{"kind":"textbox","id":"sh/0vmdczi9","slide":21,"text":"AcademicTerm的属性","textPreview":"AcademicTerm的属性","textChars":15,"textLines":1,"bbox":[400,393,260,66]}
+{"kind":"textbox","id":"sh/fudwju14","slide":21,"text":"起止日期共同描述学期","textPreview":"起止日期共同描述学期","textChars":10,"textLines":1,"bbox":[700,393,455,66]}
+{"kind":"shape","id":"sh/etkvap0j","slide":21,"bbox":[70,466,1110,72]}
+{"kind":"textbox","id":"sh/p0vep4j6","slide":21,"text":"选课按钮","textPreview":"选课按钮","textChars":4,"textLines":1,"bbox":[80,469,280,66]}
+{"kind":"textbox","id":"sh/ozmdgzil","slide":21,"text":"排除","textPreview":"排除","textChars":2,"textLines":1,"bbox":[400,469,260,66]}
+{"kind":"textbox","id":"sh/65gra103","slide":21,"text":"界面元素，不是业务对象","textPreview":"界面元素，不是业务对象","textChars":11,"textLines":1,"bbox":[700,469,455,66]}
+{"kind":"notes","id":"nt/eeq6j9","slide":21,"text":"71—74分钟。通过反例避免机械地把每个名词建成表。"}
+{"kind":"slide","id":"sl/88smph","slide":22,"title":"Course与TeachingClass的职责","textShapes":12}
+{"kind":"shape","id":"sh/qxorudgb","slide":22,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/d0za5szm","slide":22,"text":"Course与TeachingClass的职责","textPreview":"Course与TeachingClass的职责","textChars":23,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/czq9wny1","slide":22,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/3uxszihk","slide":22,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/2torqdgz","slide":22,"text":"03 数据建模","textPreview":"03 数据建模","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/pwfa18zq","slide":22,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/4v69s3y5","slide":22,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/f6d8vyho","slide":22,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/u54r2t03","slide":22,"text":"22 / 42","textPreview":"22 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/cvapk3m5","slide":22,"bbox":[100,145,470,350]}
+{"kind":"textbox","id":"sh/dwjqt8nq","slide":22,"text":"Course","textPreview":"Course","textChars":6,"textLines":1,"bbox":[125,170,420,40]}
+{"kind":"textbox","id":"sh/qts7it4f","slide":22,"text":"courseId\ncourseName\n学分（后续可加）","textPreview":"courseId | courseName | 学分（后续可加）","textChars":28,"textLines":3,"bbox":[150,245,370,145]}
+{"kind":"textbox","id":"sh/ru18ry5k","slide":22,"text":"不同学期保持相对稳定","textPreview":"不同学期保持相对稳定","textChars":10,"textLines":1,"bbox":[145,425,380,35]}
+{"kind":"shape","id":"sh/4rapg3m9","slide":22,"bbox":[710,145,470,350]}
+{"kind":"textbox","id":"sh/psjqp8nu","slide":22,"text":"TeachingClass","textPreview":"TeachingClass","textChars":13,"textLines":1,"bbox":[735,170,420,40]}
+{"kind":"textbox","id":"sh/2587et43","slide":22,"text":"classId\nteacherName\nscheduleText\ncapacity / status","textPreview":"classId | teacherName | scheduleText | capacity / status","textChars":50,"textLines":4,"bbox":[760,235,370,175]}
+{"kind":"textbox","id":"sh/3q18ny5o","slide":22,"text":"每次开课分别变化","textPreview":"每次开课分别变化","textChars":8,"textLines":1,"bbox":[755,425,380,35]}
+{"kind":"textbox","id":"sh/8nu9snmd","slide":22,"text":"属性放错对象会导致复制、更新不一致和无法表达多个实例。","textPreview":"属性放错对象会导致复制、更新不一致和无法表达多个实例。","textChars":27,"textLines":1,"bbox":[125,555,1030,38]}
+{"kind":"notes","id":"nt/88smph","slide":22,"text":"74—76分钟。用稳定性判断属性归属。"}
+{"kind":"slide","id":"sl/sd59ek","slide":23,"title":"AcademicTerm是业务实体","textShapes":16}
+{"kind":"shape","id":"sh/hkfatk72","slide":23,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/uhori58b","slide":23,"text":"AcademicTerm是业务实体","textPreview":"AcademicTerm是业务实体","textChars":17,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/vix8rapw","slide":23,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/8f69gfq5","slide":23,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/tgfqpk7q","slide":23,"text":"03 数据建模","textPreview":"03 数据建模","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/6d4re58f","slide":23,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/7ex8nap0","slide":23,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/sbq9sz6p","slide":23,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/dcza147a","slide":23,"text":"23 / 42","textPreview":"23 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"textbox","id":"sh/hs36h47a","slide":23,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[90,135,48,38]}
+{"kind":"textbox","id":"sh/gra5oz6p","slide":23,"text":"重复规则需要统一的学期范围","textPreview":"重复规则需要统一的学期范围","textChars":13,"textLines":1,"bbox":[152,135,638,42]}
+{"kind":"shape","id":"sh/vq14fup4","slide":23,"bbox":[152,209,638,1]}
+{"kind":"textbox","id":"sh/upsnm98z","slide":23,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[90,217,48,38]}
+{"kind":"textbox","id":"sh/tojmd47e","slide":23,"text":"多个教学班共享同一学期定义","textPreview":"多个教学班共享同一学期定义","textChars":13,"textLines":1,"bbox":[152,217,638,42]}
+{"kind":"shape","id":"sh/8na5kzqt","slide":23,"bbox":[152,291,638,1]}
+{"kind":"textbox","id":"sh/7m14bup8","slide":23,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[90,299,48,38]}
+{"kind":"textbox","id":"sh/61snip8n","slide":23,"text":"起止日期和状态需要集中校验","textPreview":"起止日期和状态需要集中校验","textChars":13,"textLines":1,"bbox":[152,299,638,42]}
+{"kind":"shape","id":"sh/dkn6po7i","slide":23,"bbox":[152,373,638,1]}
+{"kind":"textbox","id":"sh/sju5wj6x","slide":23,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[90,381,48,38]}
+{"kind":"textbox","id":"sh/wfmh8ril","slide":23,"text":"后续共享协议与重修仍会引用学期","textPreview":"后续共享协议与重修仍会引用学期","textChars":15,"textLines":1,"bbox":[152,381,638,42]}
+{"kind":"shape","id":"sh/x0vyhwjq","slide":23,"bbox":[840,175,330,245]}
+{"kind":"textbox","id":"sh/ad4z6h0f","slide":23,"text":"字符串风险","textPreview":"字符串风险","textChars":5,"textLines":1,"bbox":[860,187,290,30]}
+{"kind":"textbox","id":"sh/bedgfm10","slide":23,"text":"若各表分别写“2026秋”“2026-FALL”“2026秋季”，连接和校验会产生歧义。","textPreview":"若各表分别写“2026秋”“2026-FALL”“2026秋季”，连接和校验会产生歧义。","textChars":44,"textLines":1,"bbox":[860,225,290,183]}
+{"kind":"textbox","id":"sh/obmh4ri9","slide":23,"text":"term_id统一引用；term_name用于显示；start_date和end_date用于时间校验。","textPreview":"term_id统一引用；term_name用于显示；start_date和end_date用于时间校验。","textChars":52,"textLines":1,"bbox":[135,555,1010,38]}
+{"kind":"notes","id":"nt/sd59ek","slide":23,"text":"76—78分钟。解释时间边界为什么需要统一身份。"}
+{"kind":"slide","id":"sl/1evvme","slide":24,"title":"Enrollment是关联实体","textShapes":15}
+{"kind":"shape","id":"sh/2tk3290v","slide":24,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/pwb2d4jm","slide":24,"text":"Enrollment是关联实体","textPreview":"Enrollment是关联实体","textChars":15,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/ov2l4zi1","slide":24,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/fq9k7u14","slide":24,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/ep03yp0z","slide":24,"text":"03 数据建模","textPreview":"03 数据建模","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/1sb294ja","slide":24,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/gr2l0zip","slide":24,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/rm9k3a18","slide":24,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/6103u50n","slide":24,"text":"24 / 42","textPreview":"24 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/4f2xkna5","slide":24,"bbox":[110,230,220,100]}
+{"kind":"shape","id":"sh/pgbyt8bq","slide":24,"bbox":[110,230,220,40]}
+{"kind":"textbox","id":"sh/2d0fidsz","slide":24,"text":"Student","textPreview":"Student","textChars":7,"textLines":1,"bbox":[118,234,204,32]}
+{"kind":"textbox","id":"sh/3e9gritk","slide":24,"text":"studentId","textPreview":"studentId","textChars":9,"textLines":1,"bbox":[126,280,188,40]}
+{"kind":"shape","id":"sh/gbixg3at","slide":24,"bbox":[520,210,250,140]}
+{"kind":"shape","id":"sh/hcryp8be","slide":24,"bbox":[520,210,250,40]}
+{"kind":"textbox","id":"sh/up0fets3","slide":24,"text":"Enrollment","textPreview":"Enrollment","textChars":10,"textLines":1,"bbox":[528,214,234,32]}
+{"kind":"textbox","id":"sh/fq9gnyto","slide":24,"text":"enrollmentId\nenrolledAt","textPreview":"enrollmentId | enrolledAt","textChars":23,"textLines":2,"bbox":[536,260,218,80]}
+{"kind":"shape","id":"sh/07mxs7ad","slide":24,"bbox":[950,230,220,100]}
+{"kind":"shape","id":"sh/18vy1sby","slide":24,"bbox":[950,230,220,40]}
+{"kind":"textbox","id":"sh/94rylsj2","slide":24,"text":"TeachingClass","textPreview":"TeachingClass","textChars":13,"textLines":1,"bbox":[958,234,204,32]}
+{"kind":"textbox","id":"sh/83ixcn2h","slide":24,"text":"classId","textPreview":"classId","textChars":7,"textLines":1,"bbox":[966,280,188,40]}
+{"kind":"shape","id":"sh/n29gji1w","slide":24,"bbox":[330,280,190,1]}
+{"kind":"shape","id":"sh/m10faxkb","slide":24,"bbox":[770,280,180,1]}
+{"kind":"textbox","id":"sh/l07yhs3q","slide":24,"text":"一名学生可有多条","textPreview":"一名学生可有多条","textChars":8,"textLines":1,"bbox":[325,235,190,28]}
+{"kind":"textbox","id":"sh/0zyx8n25","slide":24,"text":"一个班可有多条","textPreview":"一个班可有多条","textChars":7,"textLines":1,"bbox":[775,235,170,28]}
+{"kind":"shape","id":"sh/zypwfil0","slide":24,"bbox":[225,440,830,92]}
+{"kind":"textbox","id":"sh/yxgf6dkf","slide":24,"text":"独立生命周期","textPreview":"独立生命周期","textChars":6,"textLines":1,"bbox":[245,452,790,30]}
+{"kind":"textbox","id":"sh/dw7ed83u","slide":24,"text":"选课可以创建、取消、完成，并在后续保存成绩和审计信息。","textPreview":"选课可以创建、取消、完成，并在后续保存成绩和审计信息。","textChars":27,"textLines":1,"bbox":[245,490,790,30]}
+{"kind":"notes","id":"nt/1evvme","slide":24,"text":"78—80分钟。关联实体既连接双方，也保存关系本身的事实。"}
+{"kind":"slide","id":"sl/vuztvq","slide":25,"title":"关系基数来自业务规则","textShapes":21}
+{"kind":"shape","id":"sh/w3y50red","slide":25,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/v254rmxs","slide":25,"text":"关系基数来自业务规则","textPreview":"关系基数来自业务规则","textChars":10,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/a1wnyhw7","slide":25,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/90nmpcfm","slide":25,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/8ze5w7e1","slide":25,"text":"03 数据建模","textPreview":"03 数据建模","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/ne54n2xw","slide":25,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/mdwnuhwb","slide":25,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/lcnmlcfq","slide":25,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/0buls7e5","slide":25,"text":"25 / 42","textPreview":"25 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"textbox","id":"sh/e9gzihk3","slide":25,"text":"关系","textPreview":"关系","textChars":2,"textLines":1,"bbox":[80,122,310,32]}
+{"kind":"textbox","id":"sh/fa90rmlo","slide":25,"text":"从左到右","textPreview":"从左到右","textChars":4,"textLines":1,"bbox":[420,122,350,32]}
+{"kind":"textbox","id":"sh/0bihkr2t","slide":25,"text":"从右到左","textPreview":"从右到左","textChars":4,"textLines":1,"bbox":[810,122,350,32]}
+{"kind":"shape","id":"sh/1writw3e","slide":25,"bbox":[70,167,1110,84]}
+{"kind":"textbox","id":"sh/q5gzexkr","slide":25,"text":"Course与TeachingClass","textPreview":"Course与TeachingClass","textChars":20,"textLines":1,"bbox":[80,170,310,78]}
+{"kind":"textbox","id":"sh/r6p0n2lc","slide":25,"text":"一门课程可开0到多个班","textPreview":"一门课程可开0到多个班","textChars":11,"textLines":1,"bbox":[420,170,350,78]}
+{"kind":"textbox","id":"sh/s7yhg72x","slide":25,"text":"一个班必须属于1门课程","textPreview":"一个班必须属于1门课程","textChars":11,"textLines":1,"bbox":[810,170,350,78]}
+{"kind":"textbox","id":"sh/d87ipc3i","slide":25,"text":"AcademicTerm与TeachingClass","textPreview":"AcademicTerm与TeachingClass","textChars":26,"textLines":1,"bbox":[80,258,310,78]}
+{"kind":"textbox","id":"sh/i1wzaxkv","slide":25,"text":"一个学期可有0到多个班","textPreview":"一个学期可有0到多个班","textChars":11,"textLines":1,"bbox":[420,258,350,78]}
+{"kind":"textbox","id":"sh/32pgj2lg","slide":25,"text":"一个班必须属于1个学期","textPreview":"一个班必须属于1个学期","textChars":11,"textLines":1,"bbox":[810,258,350,78]}
+{"kind":"shape","id":"sh/76lwry18","slide":25,"bbox":[70,343,1110,84]}
+{"kind":"textbox","id":"sh/mlcfit0n","slide":25,"text":"Student与Enrollment","textPreview":"Student与Enrollment","textChars":18,"textLines":1,"bbox":[80,346,310,78]}
+{"kind":"textbox","id":"sh/983et8jy","slide":25,"text":"一名学生可有0到多条记录","textPreview":"一名学生可有0到多条记录","textChars":12,"textLines":1,"bbox":[420,346,350,78]}
+{"kind":"textbox","id":"sh/87uxk3it","slide":25,"text":"一条记录必须属于1名学生","textPreview":"一条记录必须属于1名学生","textChars":12,"textLines":1,"bbox":[810,346,350,78]}
+{"kind":"textbox","id":"sh/va5wvy14","slide":25,"text":"TeachingClass与Enrollment","textPreview":"TeachingClass与Enrollment","textChars":24,"textLines":1,"bbox":[80,434,310,78]}
+{"kind":"textbox","id":"sh/u9cfmt0j","slide":25,"text":"一个班可有0到多条记录","textPreview":"一个班可有0到多条记录","textChars":11,"textLines":1,"bbox":[420,434,350,78]}
+{"kind":"textbox","id":"sh/hcnex8ja","slide":25,"text":"一条记录必须属于1个班","textPreview":"一条记录必须属于1个班","textChars":11,"textLines":1,"bbox":[810,434,350,78]}
+{"kind":"textbox","id":"sh/gbexo3ip","slide":25,"text":"“0”表示关系可以暂时不存在；“1”通常落实为NOT NULL外键。","textPreview":"“0”表示关系可以暂时不存在；“1”通常落实为NOT NULL外键。","textChars":34,"textLines":1,"bbox":[130,560,1020,38]}
+{"kind":"notes","id":"nt/vuztvq","slide":25,"text":"80—83分钟。读图时同时从两个方向说完整句子。"}
+{"kind":"slide","id":"sl/ghxbb5","slide":26,"title":"可选性如何进入数据库","textShapes":13}
+{"kind":"shape","id":"sh/yx0zu54v","slide":26,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/l0bi5036","slide":26,"text":"可选性如何进入数据库","textPreview":"可选性如何进入数据库","textChars":10,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/0z2hwfml","slide":26,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/n2t07alc","slide":26,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/m1kzy54r","slide":26,"text":"03 数据建模","textPreview":"03 数据建模","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/94bi9k3i","slide":26,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/832h0fmx","slide":26,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/v6d0bul8","slide":26,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/a5kz2p4n","slide":26,"text":"26 / 42","textPreview":"26 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/o3yhovqh","slide":26,"bbox":[85,140,1090,72]}
+{"kind":"textbox","id":"sh/p47yh072","slide":26,"text":"TeachingClass必须属于Course","textPreview":"TeachingClass必须属于Course","textChars":23,"textLines":1,"bbox":[110,150,470,50]}
+{"kind":"textbox","id":"sh/21wzm58r","slide":26,"text":"course_id NOT NULL + FOREIGN KEY","textPreview":"course_id NOT NULL + FOREIGN KEY","textChars":32,"textLines":1,"bbox":[620,150,520,50]}
+{"kind":"shape","id":"sh/325gfapw","slide":26,"bbox":[85,240,1090,72]}
+{"kind":"textbox","id":"sh/cryhsf6t","slide":26,"text":"TeachingClass必须属于AcademicTerm","textPreview":"TeachingClass必须属于AcademicTerm","textChars":29,"textLines":1,"bbox":[110,250,470,50]}
+{"kind":"textbox","id":"sh/xs7ilk7e","slide":26,"text":"term_id NOT NULL + FOREIGN KEY","textPreview":"term_id NOT NULL + FOREIGN KEY","textChars":30,"textLines":1,"bbox":[620,250,520,50]}
+{"kind":"shape","id":"sh/qpgzq58n","slide":26,"bbox":[85,340,1090,72]}
+{"kind":"textbox","id":"sh/bqpgjap8","slide":26,"text":"尚未评分的Enrollment可以没有成绩","textPreview":"尚未评分的Enrollment可以没有成绩","textChars":21,"textLines":1,"bbox":[110,350,470,50]}
+{"kind":"textbox","id":"sh/kvihwf6p","slide":26,"text":"final_score可为NULL，留到后续版本","textPreview":"final_score可为NULL，留到后续版本","textChars":24,"textLines":1,"bbox":[620,350,520,50]}
+{"kind":"shape","id":"sh/lwripk7a","slide":26,"bbox":[85,440,1090,72]}
+{"kind":"textbox","id":"sh/tcny9kze","slide":26,"text":"不存在的Course不能被TeachingClass引用","textPreview":"不存在的Course不能被TeachingClass引用","textChars":28,"textLines":1,"bbox":[110,450,470,50]}
+{"kind":"textbox","id":"sh/8behgfyt","slide":26,"text":"FOREIGN KEY拒绝孤儿记录","textPreview":"FOREIGN KEY拒绝孤儿记录","textChars":17,"textLines":1,"bbox":[620,450,520,50]}
+{"kind":"notes","id":"nt/ghxbb5","slide":26,"text":"83—85分钟。让学生把UML的1和0..1转换为NULL规则。"}
+{"kind":"slide","id":"sl/fi9z78","slide":27,"title":"概念、逻辑与物理模型","textShapes":14}
+{"kind":"shape","id":"sh/hkva1cbu","slide":27,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/uhkr6xs3","slide":27,"text":"概念、逻辑与物理模型","textPreview":"概念、逻辑与物理模型","textChars":10,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/fitsz2to","slide":27,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/sf2947ad","slide":27,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/tgbaxsby","slide":27,"text":"03 数据建模","textPreview":"03 数据建模","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/6tkr2xs7","slide":27,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/7et8v2ts","slide":27,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/cb69grah","slide":27,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/dcfa9wr2","slide":27,"text":"27 / 42","textPreview":"27 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/p47axw3e","slide":27,"bbox":[95,155,1090,105]}
+{"kind":"textbox","id":"sh/o3yt4r2t","slide":27,"text":"概念模型","textPreview":"概念模型","textChars":4,"textLines":1,"bbox":[120,180,200,45]}
+{"kind":"textbox","id":"sh/3ipsvml8","slide":27,"text":"业务实体与关系","textPreview":"业务实体与关系","textChars":7,"textLines":1,"bbox":[355,175,330,55]}
+{"kind":"textbox","id":"sh/2hwb2hkn","slide":27,"text":"业务教师确认Course与TeachingClass区别","textPreview":"业务教师确认Course与TeachingClass区别","textChars":28,"textLines":1,"bbox":[720,170,430,65]}
+{"kind":"shape","id":"sh/1gnatc32","slide":27,"bbox":[95,290,1090,105]}
+{"kind":"textbox","id":"sh/gfet072x","slide":27,"text":"逻辑模型","textPreview":"逻辑模型","textChars":4,"textLines":1,"bbox":[120,315,200,45]}
+{"kind":"textbox","id":"sh/fe5sr2lc","slide":27,"text":"属性、主键、外键、规范化","textPreview":"属性、主键、外键、规范化","textChars":12,"textLines":1,"bbox":[355,310,330,55]}
+{"kind":"textbox","id":"sh/edwbyxkr","slide":27,"text":"开发者确认关系模式","textPreview":"开发者确认关系模式","textChars":9,"textLines":1,"bbox":[720,305,430,65]}
+{"kind":"shape","id":"sh/lcru5g3m","slide":27,"bbox":[95,425,1090,105]}
+{"kind":"textbox","id":"sh/kbitcb21","slide":27,"text":"物理模型","textPreview":"物理模型","textChars":4,"textLines":1,"bbox":[120,450,200,45]}
+{"kind":"textbox","id":"sh/kfqd8fad","slide":27,"text":"PostgreSQL类型、约束和索引","textPreview":"PostgreSQL类型、约束和索引","textChars":18,"textLines":1,"bbox":[355,445,330,55]}
+{"kind":"textbox","id":"sh/5gze1kbi","slide":27,"text":"数据库执行DDL","textPreview":"数据库执行DDL","textChars":8,"textLines":1,"bbox":[720,440,430,65]}
+{"kind":"notes","id":"nt/fi9z78","slide":27,"text":"85—88分钟。区分评审对象，避免过早争论VARCHAR长度。"}
+{"kind":"slide","id":"sl/i09p0v","slide":28,"title":"领域模型到ER模型","textShapes":13}
+{"kind":"shape","id":"sh/snqpoz25","slide":28,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/rmhovulk","slide":28,"text":"领域模型到ER模型","textPreview":"领域模型到ER模型","textChars":9,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/ql87mpkz","slide":28,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/5kz6t43e","slide":28,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/4jqpkz29","slide":28,"text":"04 关系表","textPreview":"04 关系表","textChars":6,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/3ihorulo","slide":28,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/ix87ipk3","slide":28,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/hwz6pk3i","slide":28,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/gv6pgf2x","slide":28,"text":"28 / 42","textPreview":"28 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/29kzqlc3","slide":28,"bbox":[100,190,300,190]}
+{"kind":"shape","id":"sh/3at0j6do","slide":28,"bbox":[100,190,300,40]}
+{"kind":"textbox","id":"sh/ob21sbu9","slide":28,"text":"领域类","textPreview":"领域类","textChars":3,"textLines":1,"bbox":[108,194,284,32]}
+{"kind":"textbox","id":"sh/pcbilgve","slide":28,"text":"TeachingClass\nclassId\nteacherName\ncapacity","textPreview":"TeachingClass | classId | teacherName | capacity","textChars":42,"textLines":4,"bbox":[116,240,268,130]}
+{"kind":"textbox","id":"sh/e50zm1cr","slide":28,"text":"转换规则","textPreview":"转换规则","textChars":4,"textLines":1,"bbox":[485,230,240,35]}
+{"kind":"textbox","id":"sh/f690f6dc","slide":28,"text":"保留身份\n选择持久化属性\n明确关系基数","textPreview":"保留身份 | 选择持久化属性 | 明确关系基数","textChars":19,"textLines":3,"bbox":[490,285,230,105]}
+{"kind":"shape","id":"sh/g72hobux","slide":28,"bbox":[830,190,320,190]}
+{"kind":"shape","id":"sh/18bihgvi","slide":28,"bbox":[830,190,320,40]}
+{"kind":"textbox","id":"sh/6h0zi1cv","slide":28,"text":"ER实体","textPreview":"ER实体","textChars":4,"textLines":1,"bbox":[838,194,304,32]}
+{"kind":"textbox","id":"sh/r290bmdg","slide":28,"text":"teaching_class\nclass_id (PK)\nteacher_name\ncapacity","textPreview":"teaching_class | class_id (PK) | teacher_name | capacity","textChars":50,"textLines":4,"bbox":[846,240,288,130]}
+{"kind":"shape","id":"sh/va5o3ypw","slide":28,"bbox":[400,285,85,1]}
+{"kind":"shape","id":"sh/a9cnutob","slide":28,"bbox":[725,285,105,1]}
+{"kind":"shape","id":"sh/xcn65872","slide":28,"bbox":[190,485,900,88]}
+{"kind":"textbox","id":"sh/wbe5w36h","slide":28,"text":"暂不转换","textPreview":"暂不转换","textChars":4,"textLines":1,"bbox":[210,497,860,30]}
+{"kind":"textbox","id":"sh/jy5o7ip8","slide":28,"text":"用例中的“提交”“检查”是行为，不会因为出现在需求中就自动变成表。","textPreview":"用例中的“提交”“检查”是行为，不会因为出现在需求中就自动变成表。","textChars":33,"textLines":1,"bbox":[210,535,860,26]}
+{"kind":"notes","id":"nt/i09p0v","slide":28,"text":"88—90分钟。说明领域对象关注业务语言，ER模型准备进入持久化结构。"}
+{"kind":"slide","id":"sl/a5c70f","slide":29,"title":"一对多关系的表映射","textShapes":13}
+{"kind":"shape","id":"sh/k7udwred","slide":29,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/j61cnmxs","slide":29,"text":"一对多关系的表映射","textPreview":"一对多关系的表映射","textChars":9,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/i5svuhwn","slide":29,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/tc3utwfa","slide":29,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/sbud0rep","slide":29,"text":"04 关系表","textPreview":"04 关系表","textChars":6,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/7alcrmx4","slide":29,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/69cvyhwj","slide":29,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/h0nuxgf6","slide":29,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/gzed4bel","slide":29,"text":"29 / 42","textPreview":"29 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/adwnel4z","slide":29,"bbox":[120,190,280,140]}
+{"kind":"shape","id":"sh/ve547654","slide":29,"bbox":[120,190,280,40]}
+{"kind":"textbox","id":"sh/wfe5gbmp","slide":29,"text":"Course","textPreview":"Course","textChars":6,"textLines":1,"bbox":[128,194,264,32]}
+{"kind":"textbox","id":"sh/xgnm9gna","slide":29,"text":"course_id PK\ncourse_name","textPreview":"course_id PK | course_name","textChars":24,"textLines":2,"bbox":[136,240,248,80]}
+{"kind":"shape","id":"sh/ihwnil4v","slide":29,"bbox":[850,180,300,165]}
+{"kind":"shape","id":"sh/ji54bq5g","slide":29,"bbox":[850,180,300,40]}
+{"kind":"textbox","id":"sh/kje5kvm1","slide":29,"text":"TeachingClass","textPreview":"TeachingClass","textChars":13,"textLines":1,"bbox":[858,184,284,32]}
+{"kind":"textbox","id":"sh/547md03m","slide":29,"text":"class_id PK\ncourse_id FK\nterm_id FK","textPreview":"class_id PK | course_id FK | term_id FK","textChars":35,"textLines":3,"bbox":[866,230,268,105]}
+{"kind":"shape","id":"sh/ylc3614r","slide":29,"bbox":[400,260,450,1]}
+{"kind":"textbox","id":"sh/zml4zm5c","slide":29,"text":"1　　　　　　　　　　　　　　　　　0..*","textPreview":"1　　　　　　　　　　　　　　　　　0..*","textChars":22,"textLines":1,"bbox":[435,220,380,28]}
+{"kind":"shape","id":"sh/3qhk72l4","slide":29,"bbox":[175,430,930,105]}
+{"kind":"textbox","id":"sh/2p8jyxkj","slide":29,"text":"映射规则","textPreview":"映射规则","textChars":4,"textLines":1,"bbox":[205,447,170,32]}
+{"kind":"textbox","id":"sh/psz29s3u","slide":29,"text":"一方Course的主键进入多方TeachingClass，成为NOT NULL外键course_id。","textPreview":"一方Course的主键进入多方TeachingClass，成为NOT NULL外键course_id。","textChars":51,"textLines":1,"bbox":[390,440,680,58]}
+{"kind":"textbox","id":"sh/orq10n29","slide":29,"text":"删除课程前，数据库必须处理仍引用它的教学班。","textPreview":"删除课程前，数据库必须处理仍引用它的教学班。","textChars":22,"textLines":1,"bbox":[180,575,920,30]}
+{"kind":"notes","id":"nt/a5c70f","slide":29,"text":"90—92分钟。用Course与TeachingClass完成第一次实际映射。"}
+{"kind":"slide","id":"sl/axl7rt","slide":30,"title":"多对多关系的表映射","textShapes":15}
+{"kind":"shape","id":"sh/0bupc3uh","slide":30,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/zal83ytw","slide":30,"text":"多对多关系的表映射","textPreview":"多对多关系的表映射","textChars":9,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/y9c7atcr","slide":30,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/90nq98be","slide":30,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/8zupgnut","slide":30,"text":"04 关系表","textPreview":"04 关系表","textChars":6,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/nyl87it8","slide":30,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/mdc7edcn","slide":30,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/h4nqdsba","slide":30,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/w3epknup","slide":30,"text":"30 / 42","textPreview":"30 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/a9o7i9kv","slide":30,"bbox":[90,180,250,105]}
+{"kind":"shape","id":"sh/baxore1g","slide":30,"bbox":[90,180,250,40]}
+{"kind":"textbox","id":"sh/wb6pkz2l","slide":30,"text":"Student","textPreview":"Student","textChars":7,"textLines":1,"bbox":[98,184,234,32]}
+{"kind":"textbox","id":"sh/xwf6t4j6","slide":30,"text":"student_id PK","textPreview":"student_id PK","textChars":13,"textLines":1,"bbox":[106,230,218,45]}
+{"kind":"shape","id":"sh/yxo7m9kr","slide":30,"bbox":[500,165,280,145]}
+{"kind":"shape","id":"sh/jyxove1c","slide":30,"bbox":[500,165,280,40]}
+{"kind":"textbox","id":"sh/kzqpoj2x","slide":30,"text":"Enrollment","textPreview":"Enrollment","textChars":10,"textLines":1,"bbox":[508,169,264,32]}
+{"kind":"textbox","id":"sh/l0z6xoji","slide":30,"text":"enrollment_id PK\nstudent_id FK\nclass_id FK","textPreview":"enrollment_id PK | student_id FK | class_id FK","textChars":42,"textLines":3,"bbox":[516,215,248,85]}
+{"kind":"shape","id":"sh/e14napkn","slide":30,"bbox":[940,180,250,105]}
+{"kind":"shape","id":"sh/z2doju18","slide":30,"bbox":[940,180,250,40]}
+{"kind":"textbox","id":"sh/3694rqh0","slide":30,"text":"TeachingClass","textPreview":"TeachingClass","textChars":13,"textLines":1,"bbox":[948,184,234,32]}
+{"kind":"textbox","id":"sh/il03il0f","slide":30,"text":"class_id PK","textPreview":"class_id PK","textChars":11,"textLines":1,"bbox":[956,230,218,45]}
+{"kind":"shape","id":"sh/p8bmtgzq","slide":30,"bbox":[340,235,160,1]}
+{"kind":"shape","id":"sh/47ilkvi5","slide":30,"bbox":[780,235,160,1]}
+{"kind":"textbox","id":"sh/vi94n6ho","slide":30,"text":"1　　　　0..*","textPreview":"1　　　　0..*","textChars":9,"textLines":1,"bbox":[345,200,150,25]}
+{"kind":"textbox","id":"sh/uh03e103","slide":30,"text":"0..*　　　　1","textPreview":"0..*　　　　1","textChars":9,"textLines":1,"bbox":[785,200,150,25]}
+{"kind":"shape","id":"sh/hkrmpgzu","slide":30,"bbox":[200,430,880,95]}
+{"kind":"textbox","id":"sh/gjilgbi9","slide":30,"text":"关联表还能保存","textPreview":"关联表还能保存","textChars":7,"textLines":1,"bbox":[220,442,840,30]}
+{"kind":"textbox","id":"sh/zet4zah8","slide":30,"text":"enrolled_at、状态以及后续成绩。多对多关系因此获得自己的业务信息。","textPreview":"enrolled_at、状态以及后续成绩。多对多关系因此获得自己的业务信息。","textChars":38,"textLines":1,"bbox":[220,480,840,33]}
+{"kind":"notes","id":"nt/axl7rt","slide":30,"text":"92—94分钟。解释为什么Student与TeachingClass之间需要Enrollment。"}
+{"kind":"slide","id":"sl/7b8mty","slide":31,"title":"v0.2完整关系模式","textShapes":16}
+{"kind":"shape","id":"sh/1wzqxw7y","slide":31,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/eto721on","slide":31,"text":"v0.2完整关系模式","textPreview":"v0.2完整关系模式","textChars":10,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/fuh8v6p8","slide":31,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/ojqp8b6p","slide":31,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/pkzq1g7a","slide":31,"text":"04 关系表","textPreview":"04 关系表","textChars":6,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/2h8761oj","slide":31,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/nih8z6p4","slide":31,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/4n6pwr6l","slide":31,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/5ofqpc76","slide":31,"text":"31 / 42","textPreview":"31 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/pc7ix8f6","slide":31,"bbox":[65,140,250,105]}
+{"kind":"shape","id":"sh/obyh43e1","slide":31,"bbox":[65,140,250,40]}
+{"kind":"textbox","id":"sh/3ap0vyxg","slide":31,"text":"student","textPreview":"student","textChars":7,"textLines":1,"bbox":[73,144,234,32]}
+{"kind":"textbox","id":"sh/29gz2twv","slide":31,"text":"student_id PK","textPreview":"student_id PK","textChars":13,"textLines":1,"bbox":[81,190,218,45]}
+{"kind":"shape","id":"sh/d0ri18fi","slide":31,"bbox":[65,300,250,105]}
+{"kind":"shape","id":"sh/czi18nex","slide":31,"bbox":[65,300,250,40]}
+{"kind":"textbox","id":"sh/by90zixc","slide":31,"text":"course","textPreview":"course","textChars":6,"textLines":1,"bbox":[73,304,234,32]}
+{"kind":"textbox","id":"sh/qd0z6dwr","slide":31,"text":"course_id PK","textPreview":"course_id PK","textChars":12,"textLines":1,"bbox":[81,350,218,45]}
+{"kind":"shape","id":"sh/l4bi5sfe","slide":31,"bbox":[65,460,250,105]}
+{"kind":"shape","id":"sh/03i1cne9","slide":31,"bbox":[65,460,250,40]}
+{"kind":"textbox","id":"sh/4jatovqh","slide":31,"text":"academic_term","textPreview":"academic_term","textChars":13,"textLines":1,"bbox":[73,464,234,32]}
+{"kind":"textbox","id":"sh/5kjux072","slide":31,"text":"term_id PK","textPreview":"term_id PK","textChars":10,"textLines":1,"bbox":[81,510,218,45]}
+{"kind":"shape","id":"sh/ihsbml8b","slide":31,"bbox":[440,220,270,170]}
+{"kind":"shape","id":"sh/ji1cvq9w","slide":31,"bbox":[440,220,270,40]}
+{"kind":"textbox","id":"sh/snutsvqd","slide":31,"text":"teaching_class","textPreview":"teaching_class","textChars":14,"textLines":1,"bbox":[448,224,254,32]}
+{"kind":"textbox","id":"sh/to3u107y","slide":31,"text":"class_id PK\ncourse_id FK\nterm_id FK","textPreview":"class_id PK | course_id FK | term_id FK","textChars":35,"textLines":3,"bbox":[456,270,238,110]}
+{"kind":"shape","id":"sh/6lcbq58n","slide":31,"bbox":[830,220,365,230]}
+{"kind":"shape","id":"sh/rmlczap8","slide":31,"bbox":[830,220,365,40]}
+{"kind":"textbox","id":"sh/8rqtgbq9","slide":31,"text":"enrollment","textPreview":"enrollment","textChars":10,"textLines":1,"bbox":[838,224,349,32]}
+{"kind":"textbox","id":"sh/9szapgru","slide":31,"text":"enrollment_id PK\nstudent_id FK\nclass_id + course_id + term_id FK\nstudent_id + course_id + term_id UNIQUE","textPreview":"enrollment_id PK | student_id FK | class_id + course_id + term_id FK | student_id + course_id + term_id UNIQUE","textChars":104,"textLines":4,"bbox":[846,270,333,170]}
+{"kind":"shape","id":"sh/b6pwve9c","slide":31,"bbox":[315,305,125,45]}
+{"kind":"shape","id":"sh/qlgf29sr","slide":31,"bbox":[315,405,125,105]}
+{"kind":"shape","id":"sh/d87exori","slide":31,"bbox":[710,305,120,1]}
+{"kind":"shape","id":"sh/c7yx4jax","slide":31,"bbox":[315,190,515,200]}
+{"kind":"textbox","id":"sh/3i5wru9g","slide":31,"text":"复合外键控制冗余一致性；组合唯一约束表达同课程同学期重复。","textPreview":"复合外键控制冗余一致性；组合唯一约束表达同课程同学期重复。","textChars":29,"textLines":1,"bbox":[260,615,760,30]}
+{"kind":"notes","id":"nt/7b8mty","slide":31,"text":"94—97分钟。按依赖方向阅读，不要求学生一次记住全部字段。"}
+{"kind":"slide","id":"sl/tw0sr9","slide":32,"title":"回归验收与制品追溯","textShapes":27}
+{"kind":"shape","id":"sh/dg3ax8je","slide":32,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/qdcrmd03","slide":32,"text":"回归验收与制品追溯","textPreview":"回归验收与制品追溯","textChars":9,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/relsvi1o","slide":32,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/0je9sni5","slide":32,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/1kna1sjq","slide":32,"text":"04 关系表","textPreview":"04 关系表","textChars":6,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/ehwrqd0z","slide":32,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/fi5szi1k","slide":32,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/gna9gji1","slide":32,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/hojqpoj6","slide":32,"text":"32 / 42","textPreview":"32 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"textbox","id":"sh/l0vm5gf6","slide":32,"text":"验收","textPreview":"验收","textChars":2,"textLines":1,"bbox":[75,122,150,32]}
+{"kind":"textbox","id":"sh/kzmlwbel","slide":32,"text":"预期","textPreview":"预期","textChars":2,"textLines":1,"bbox":[235,122,230,32]}
+{"kind":"textbox","id":"sh/zyd436xg","slide":32,"text":"规则 → UML/结构 → 证据","textPreview":"规则 → UML/结构 → 证据","textChars":16,"textLines":1,"bbox":[500,122,680,32]}
+{"kind":"shape","id":"sh/yx43u1wv","slide":32,"bbox":[70,132,1110,68]}
+{"kind":"textbox","id":"sh/9ofm90fi","slide":32,"text":"AC-001","textPreview":"AC-001","textChars":6,"textLines":1,"bbox":[75,135,150,62]}
+{"kind":"textbox","id":"sh/8n6l0vex","slide":32,"text":"正常选课成功","textPreview":"正常选课成功","textChars":6,"textLines":1,"bbox":[235,135,230,62]}
+{"kind":"textbox","id":"sh/7md47qxc","slide":32,"text":"主流程 → Enrollment → 03_model_checks.sql","textPreview":"主流程 → Enrollment → 03_model_checks.sql","textChars":38,"textLines":1,"bbox":[500,135,680,62]}
+{"kind":"textbox","id":"sh/ml43ylwr","slide":32,"text":"AC-002","textPreview":"AC-002","textChars":6,"textLines":1,"bbox":[75,207,150,62]}
+{"kind":"textbox","id":"sh/hsfmd0fe","slide":32,"text":"满班被拒绝","textPreview":"满班被拒绝","textChars":5,"textLines":1,"bbox":[235,207,230,62]}
+{"kind":"textbox","id":"sh/wr654vet","slide":32,"text":"BR-003 → capacity → 服务层验收","textPreview":"BR-003 → capacity → 服务层验收","textChars":25,"textLines":1,"bbox":[500,207,680,62]}
+{"kind":"shape","id":"sh/gve50zm5","slide":32,"bbox":[70,276,1110,68]}
+{"kind":"textbox","id":"sh/hwn6943q","slide":32,"text":"AC-003","textPreview":"AC-003","textChars":6,"textLines":1,"bbox":[75,279,150,62]}
+{"kind":"textbox","id":"sh/utwny94z","slide":32,"text":"关闭班被拒绝","textPreview":"关闭班被拒绝","textChars":6,"textLines":1,"bbox":[235,279,230,62]}
+{"kind":"textbox","id":"sh/fu5o7elk","slide":32,"text":"BR-002 → status → 服务层验收","textPreview":"BR-002 → status → 服务层验收","textChars":23,"textLines":1,"bbox":[500,279,680,62]}
+{"kind":"textbox","id":"sh/ozyp4jm1","slide":32,"text":"AC-004","textPreview":"AC-004","textChars":6,"textLines":1,"bbox":[75,351,150,62]}
+{"kind":"textbox","id":"sh/p076do3m","slide":32,"text":"同班重复失败","textPreview":"同班重复失败","textChars":6,"textLines":1,"bbox":[235,351,230,62]}
+{"kind":"textbox","id":"sh/2xw7294b","slide":32,"text":"BR-004 → UNIQUE → 04_negative_same_class.sql","textPreview":"BR-004 → UNIQUE → 04_negative_same_class.sql","textChars":44,"textLines":1,"bbox":[500,351,680,62]}
+{"kind":"shape","id":"sh/3ypobelw","slide":32,"bbox":[70,420,1110,68]}
+{"kind":"textbox","id":"sh/k3u5sfmx","slide":32,"text":"AC-005","textPreview":"AC-005","textChars":6,"textLines":1,"bbox":[75,423,150,62]}
+{"kind":"textbox","id":"sh/54361k3i","slide":32,"text":"跨班重复失败","textPreview":"跨班重复失败","textChars":6,"textLines":1,"bbox":[235,423,230,62]}
+{"kind":"textbox","id":"sh/7ut0nm9c","slide":32,"text":"BR-004 → 组合UNIQUE → 05_negative_cross_class.sql","textPreview":"BR-004 → 组合UNIQUE → 05_negative_cross_class.sql","textChars":47,"textLines":1,"bbox":[500,423,680,62]}
+{"kind":"textbox","id":"sh/mtkzuhsr","slide":32,"text":"AC-006","textPreview":"AC-006","textChars":6,"textLines":1,"bbox":[75,495,150,62]}
+{"kind":"textbox","id":"sh/9wvipwr2","slide":32,"text":"错误组合失败","textPreview":"错误组合失败","textChars":6,"textLines":1,"bbox":[235,495,230,62]}
+{"kind":"textbox","id":"sh/8vmhwrax","slide":32,"text":"BR-006 → 复合FK → 06_negative_fk.sql","textPreview":"BR-006 → 复合FK → 06_negative_fk.sql","textChars":34,"textLines":1,"bbox":[500,495,680,62]}
+{"kind":"textbox","id":"sh/z6t0jm90","slide":32,"text":"追溯链断裂，就无法说明“为什么有这个字段/约束”，也无法证明模型真的保护了规则。","textPreview":"追溯链断裂，就无法说明“为什么有这个字段/约束”，也无法证明模型真的保护了规则。","textChars":40,"textLines":1,"bbox":[130,585,1020,38]}
+{"kind":"notes","id":"nt/tw0sr9","slide":32,"text":"97—101分钟。旧能力必须继续通过，新事实必须有新增证据。随机抽一行，让学生从业务事实追到SQL脚本。"}
+{"kind":"slide","id":"sl/0m6sih","slide":33,"title":"DDL建立顺序","textShapes":20}
+{"kind":"shape","id":"sh/p8reh83e","slide":33,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/25gv6t43","slide":33,"text":"DDL建立顺序","textPreview":"DDL建立顺序","textChars":7,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/36pwfylo","slide":33,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/g3yd4jmx","slide":33,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/147edo3i","slide":33,"text":"04 关系表","textPreview":"04 关系表","textChars":6,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/e1gv2t4r","slide":33,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/f2pwbylc","slide":33,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/szed0jm1","slide":33,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/t07e9o3m","slide":33,"text":"33 / 42","textPreview":"33 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/dgva9kje","slide":33,"bbox":[70,230,190,90]}
+{"kind":"textbox","id":"sh/sfm90z2t","slide":33,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[85,250,45,40]}
+{"kind":"textbox","id":"sh/reds7u1o","slide":33,"text":"student / course / academic_term","textPreview":"student / course / academic_term","textChars":32,"textLines":1,"bbox":[130,245,115,48]}
+{"kind":"textbox","id":"sh/qd4rypk3","slide":33,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[264,250,34,35]}
+{"kind":"shape","id":"sh/5cva5kji","slide":33,"bbox":[308,230,190,90]}
+{"kind":"textbox","id":"sh/4r29wf2x","slide":33,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[323,250,45,40]}
+{"kind":"textbox","id":"sh/3qts3a1c","slide":33,"text":"teaching_class","textPreview":"teaching_class","textChars":14,"textLines":1,"bbox":[368,245,115,48]}
+{"kind":"textbox","id":"sh/ipkru5kr","slide":33,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[502,250,34,35]}
+{"kind":"shape","id":"sh/hoba10j6","slide":33,"bbox":[546,230,190,90]}
+{"kind":"textbox","id":"sh/gn29sf21","slide":33,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[561,250,45,40]}
+{"kind":"textbox","id":"sh/87698fah","slide":33,"text":"enrollment","textPreview":"enrollment","textChars":10,"textLines":1,"bbox":[606,245,115,48]}
+{"kind":"textbox","id":"sh/9sfahkb2","slide":33,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[740,250,34,35]}
+{"kind":"shape","id":"sh/m54r65sr","slide":33,"bbox":[784,230,190,90]}
+{"kind":"textbox","id":"sh/76xsfatc","slide":33,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[799,250,45,40]}
+{"kind":"textbox","id":"sh/k3m94val","slide":33,"text":"indexes","textPreview":"indexes","textChars":7,"textLines":1,"bbox":[844,245,115,48]}
+{"kind":"textbox","id":"sh/l4vad0b6","slide":33,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[978,250,34,35]}
+{"kind":"shape","id":"sh/y14r25sf","slide":33,"bbox":[1022,230,190,90]}
+{"kind":"textbox","id":"sh/z2dsbqt0","slide":33,"text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[1037,250,45,40]}
+{"kind":"textbox","id":"sh/4zqtgzap","slide":33,"text":"seed与checks","textPreview":"seed与checks","textChars":11,"textLines":1,"bbox":[1082,245,115,48]}
+{"kind":"shape","id":"sh/50zap4ra","slide":33,"bbox":[140,425,1000,115]}
+{"kind":"textbox","id":"sh/fu1cfytc","slide":33,"text":"01_schema.sql　建立结构\n02_seed.sql　准备示例数据\n03_checks.sql　查询正常结果","textPreview":"01_schema.sql　建立结构 | 02_seed.sql　准备示例数据 | 03_checks.sql　查询正常结果","textChars":58,"textLines":3,"bbox":[175,447,930,72]}
+{"kind":"notes","id":"nt/0m6sih","slide":33,"text":"97—100分钟。先建被引用表，删除时反向；Schema、Seed和Checks分离。"}
+{"kind":"slide","id":"sl/bdx0xj","slide":34,"title":"主键保护实体身份","textShapes":11}
+{"kind":"shape","id":"sh/ihgfqd03","slide":34,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/547ylszu","slide":34,"text":"主键保护实体身份","textPreview":"主键保护实体身份","textChars":8,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/4jyxsni9","slide":34,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/r69gn2h0","slide":34,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/650fux0f","slide":34,"text":"05 约束验证","textPreview":"05 约束验证","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/t8rypszq","slide":34,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/s7ixw7y5","slide":34,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/7a5wbyhg","slide":34,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/m9wfit0v","slide":34,"text":"34 / 42","textPreview":"34 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/kjmp8bex","slide":34,"bbox":[80,145,520,340]}
+{"kind":"textbox","id":"sh/5kv6hgfi","slide":34,"text":"没有PRIMARY KEY","textPreview":"没有PRIMARY KEY","textChars":13,"textLines":1,"bbox":[110,170,460,36]}
+{"kind":"textbox","id":"sh/ihk761wr","slide":34,"text":"student_id　student_name\nS001　　　 张同学\nS001　　　 张同学","textPreview":"student_id　student_name | S001　　　 张同学 | S001　　　 张同学","textChars":47,"textLines":3,"bbox":[135,240,410,130]}
+{"kind":"textbox","id":"sh/jitof6xc","slide":34,"text":"更新S001可能同时修改两行","textPreview":"更新S001可能同时修改两行","textChars":14,"textLines":1,"bbox":[125,410,430,35]}
+{"kind":"shape","id":"sh/s7mpcvet","slide":34,"bbox":[680,145,520,340]}
+{"kind":"textbox","id":"sh/t8v6l0fe","slide":34,"text":"student_id PRIMARY KEY","textPreview":"student_id PRIMARY KEY","textChars":22,"textLines":1,"bbox":[710,170,460,36]}
+{"kind":"textbox","id":"sh/6l47alwn","slide":34,"text":"每行具有唯一、非空、稳定身份\n其他表可以可靠引用\n重复S001会被拒绝","textPreview":"每行具有唯一、非空、稳定身份 | 其他表可以可靠引用 | 重复S001会被拒绝","textChars":35,"textLines":3,"bbox":[735,245,410,150]}
+{"kind":"textbox","id":"sh/7mdojqx8","slide":34,"text":"主键解决身份问题，不负责所有业务重复规则。","textPreview":"主键解决身份问题，不负责所有业务重复规则。","textChars":21,"textLines":1,"bbox":[170,555,940,35]}
+{"kind":"notes","id":"nt/bdx0xj","slide":34,"text":"100—102分钟。用没有主键的反例解释重复行和误更新。"}
+{"kind":"slide","id":"sl/o5f88q","slide":35,"title":"外键保护引用完整性","textShapes":10}
+{"kind":"shape","id":"sh/98fep4vu","slide":35,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/m54fe9wj","slide":35,"text":"外键保护引用完整性","textPreview":"外键保护引用完整性","textChars":9,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/n6dwned4","slide":35,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/03mxczed","slide":35,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/14vel4vy","slide":35,"text":"05 约束验证","textPreview":"05 约束验证","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/e14fapw7","slide":35,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/z2dwjuds","slide":35,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/cz2x8feh","slide":35,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/d0vehkvm","slide":35,"text":"35 / 42","textPreview":"35 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/h8z218f6","slide":35,"bbox":[80,145,500,330]}
+{"kind":"textbox","id":"sh/g7q183yl","slide":35,"text":"没有FOREIGN KEY","textPreview":"没有FOREIGN KEY","textChars":13,"textLines":1,"bbox":[110,170,440,35]}
+{"kind":"textbox","id":"sh/vmxkzyx0","slide":35,"text":"enrollment.class_id = X999\n但teaching_class中没有X999","textPreview":"enrollment.class_id = X999 | 但teaching_class中没有X999","textChars":49,"textLines":2,"bbox":[125,245,410,80]}
+{"kind":"textbox","id":"sh/uloj6tgf","slide":35,"text":"连接查询找不到教学班\n历史事实成为孤儿","textPreview":"连接查询找不到教学班 | 历史事实成为孤儿","textChars":19,"textLines":2,"bbox":[125,360,410,70]}
+{"kind":"shape","id":"sh/tkf2xofu","slide":35,"bbox":[700,145,500,330]}
+{"kind":"textbox","id":"sh/8j614jy9","slide":35,"text":"FOREIGN KEY","textPreview":"FOREIGN KEY","textChars":11,"textLines":1,"bbox":[730,170,440,35]}
+{"kind":"textbox","id":"sh/7ixkvyx4","slide":35,"text":"插入前确认目标存在\n删除父记录时保持历史一致\n不能替代业务唯一约束","textPreview":"插入前确认目标存在 | 删除父记录时保持历史一致 | 不能替代业务唯一约束","textChars":33,"textLines":3,"bbox":[745,245,410,155]}
+{"kind":"notes","id":"nt/o5f88q","slide":35,"text":"102—104分钟。解释孤儿记录以及连接查询为何会悄悄丢数据。"}
+{"kind":"slide","id":"sl/gxh82a","slide":36,"title":"同班唯一仍会漏掉跨班重复","textShapes":20}
+{"kind":"shape","id":"sh/gr2t43e9","slide":36,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/f6tsvido","slide":36,"text":"同班唯一仍会漏掉跨班重复","textPreview":"同班唯一仍会漏掉跨班重复","textChars":12,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/e5kb2dw3","slide":36,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/t4bat8vi","slide":36,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/s32t03ex","slide":36,"text":"05 约束验证","textPreview":"05 约束验证","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/r29srydc","slide":36,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/610rytwr","slide":36,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/d0va5svm","slide":36,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/czmtcne1","slide":36,"text":"36 / 42","textPreview":"36 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/ap0nut0b","slide":36,"bbox":[85,135,1110,68]}
+{"kind":"textbox","id":"sh/bq9o3ehw","slide":36,"text":"错误约束：UNIQUE(student_id, class_id)","textPreview":"错误约束：UNIQUE(student_id, class_id)","textChars":33,"textLines":1,"bbox":[120,148,1040,40]}
+{"kind":"textbox","id":"sh/wripwjih","slide":36,"text":"已有记录","textPreview":"已有记录","textChars":4,"textLines":1,"bbox":[80,240,300,32]}
+{"kind":"textbox","id":"sh/xsr65oz2","slide":36,"text":"尝试插入","textPreview":"尝试插入","textChars":4,"textLines":1,"bbox":[395,240,300,32]}
+{"kind":"textbox","id":"sh/2l0nq90f","slide":36,"text":"错误约束结果","textPreview":"错误约束结果","textChars":6,"textLines":1,"bbox":[710,240,210,32]}
+{"kind":"textbox","id":"sh/nm9ozehk","slide":36,"text":"业务结果","textPreview":"业务结果","textChars":4,"textLines":1,"bbox":[940,240,220,32]}
+{"kind":"shape","id":"sh/oni5sji5","slide":36,"bbox":[70,282,1110,96]}
+{"kind":"textbox","id":"sh/9or61ozq","slide":36,"text":"S001 + MATH101-01","textPreview":"S001 + MATH101-01","textChars":17,"textLines":1,"bbox":[80,285,300,90]}
+{"kind":"textbox","id":"sh/6hk72d0j","slide":36,"text":"S001 + MATH101-01","textPreview":"S001 + MATH101-01","textChars":17,"textLines":1,"bbox":[395,285,300,90]}
+{"kind":"textbox","id":"sh/7itobyh4","slide":36,"text":"拒绝","textPreview":"拒绝","textChars":2,"textLines":1,"bbox":[710,285,210,90]}
+{"kind":"textbox","id":"sh/325knaxg","slide":36,"text":"正确","textPreview":"正确","textChars":2,"textLines":1,"bbox":[940,285,220,90]}
+{"kind":"textbox","id":"sh/i1c3u5gv","slide":36,"text":"S001 + MATH101-01","textPreview":"S001 + MATH101-01","textChars":17,"textLines":1,"bbox":[80,385,300,90]}
+{"kind":"textbox","id":"sh/54nmp0fm","slide":36,"text":"S001 + MATH101-02","textPreview":"S001 + MATH101-02","textChars":17,"textLines":1,"bbox":[395,385,300,90]}
+{"kind":"textbox","id":"sh/43elwvy1","slide":36,"text":"允许","textPreview":"允许","textChars":2,"textLines":1,"bbox":[710,385,210,90]}
+{"kind":"textbox","id":"sh/rq54raxc","slide":36,"text":"错误","textPreview":"错误","textChars":2,"textLines":1,"bbox":[940,385,220,90]}
+{"kind":"shape","id":"sh/qpw3y5g7","slide":36,"bbox":[185,520,910,76]}
+{"kind":"textbox","id":"sh/dsnmtkfi","slide":36,"text":"遗漏范围","textPreview":"遗漏范围","textChars":4,"textLines":1,"bbox":[205,532,870,30]}
+{"kind":"textbox","id":"sh/srel0fyx","slide":36,"text":"class_id不同，但course_id和term_id相同。重复规则的业务范围比教学班更大。","textPreview":"class_id不同，但course_id和term_id相同。重复规则的业务范围比教学班更大。","textChars":48,"textLines":1,"bbox":[205,570,870,14]}
+{"kind":"notes","id":"nt/gxh82a","slide":36,"text":"104—106分钟。运行同班与跨班两个失败脚本前，先让学生判断。"}
+{"kind":"slide","id":"sl/hcflme","slide":37,"title":"组合唯一约束与受控冗余","textShapes":13}
+{"kind":"shape","id":"sh/tgrqhsvm","slide":37,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/6d0rmdcv","slide":37,"text":"组合唯一约束与受控冗余","textPreview":"组合唯一约束与受控冗余","textChars":11,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/7e98fidg","slide":37,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/g329snud","slide":37,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/h4balsvi","slide":37,"text":"05 约束验证","textPreview":"05 约束验证","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/uh0rqxc7","slide":37,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/f2t8jids","slide":37,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/4729w7u9","slide":37,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/p8bapcbu","slide":37,"text":"37 / 42","textPreview":"37 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/lo725cr6","slide":37,"bbox":[70,135,1140,105]}
+{"kind":"textbox","id":"sh/kny1c7ql","slide":37,"text":"UNIQUE (student_id, course_id, term_id)","textPreview":"UNIQUE (student_id, course_id, term_id)","textChars":39,"textLines":1,"bbox":[105,155,1070,55]}
+{"kind":"textbox","id":"sh/jmpk3290","slide":37,"text":"问题","textPreview":"问题","textChars":2,"textLines":1,"bbox":[90,285,150,34]}
+{"kind":"textbox","id":"sh/ylgjax8f","slide":37,"text":"Enrollment原本只有class_id，无法直接建立该唯一约束。","textPreview":"Enrollment原本只有class_id，无法直接建立该唯一约束。","textChars":35,"textLines":1,"bbox":[255,280,900,45]}
+{"kind":"textbox","id":"sh/tcr29c72","slide":37,"text":"处理","textPreview":"处理","textChars":2,"textLines":1,"bbox":[90,365,150,34]}
+{"kind":"textbox","id":"sh/8bilg7qh","slide":37,"text":"冗余保存course_id和term_id，直接表达业务唯一范围。","textPreview":"冗余保存course_id和term_id，直接表达业务唯一范围。","textChars":33,"textLines":1,"bbox":[255,360,900,45]}
+{"kind":"textbox","id":"sh/7qpk72pc","slide":37,"text":"控制","textPreview":"控制","textChars":2,"textLines":1,"bbox":[90,445,150,34]}
+{"kind":"textbox","id":"sh/6pgjeh8r","slide":37,"text":"FOREIGN KEY(class_id, course_id, term_id)保证冗余值与教学班一致。","textPreview":"FOREIGN KEY(class_id, course_id, term_id)保证冗余值与教学班一致。","textChars":53,"textLines":1,"bbox":[255,440,900,45]}
+{"kind":"textbox","id":"sh/9gn2xsry","slide":37,"text":"冗余不是随意复制；它必须有业务目的，并由约束保持一致。","textPreview":"冗余不是随意复制；它必须有业务目的，并由约束保持一致。","textChars":27,"textLines":1,"bbox":[150,565,980,34]}
+{"kind":"notes","id":"nt/hcflme","slide":37,"text":"106—109分钟。解释为什么需要冗余，以及怎样用复合外键控制风险。"}
+{"kind":"slide","id":"sl/d9qzc2","slide":38,"title":"索引支持常用查询","textShapes":19}
+{"kind":"shape","id":"sh/lk7q1wba","slide":38,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/yhgr6hsj","slide":38,"text":"索引支持常用查询","textPreview":"索引支持常用查询","textChars":8,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/zip8zmt4","slide":38,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/cfy947ad","slide":38,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/dg7qxcby","slide":38,"text":"05 约束验证","textPreview":"05 约束验证","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/qdgr2hsn","slide":38,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/bep8vmt8","slide":38,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/obe907ah","slide":38,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/pcnqtcb2","slide":38,"text":"38 / 42","textPreview":"38 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"textbox","id":"sh/tsrmlkf2","slide":38,"text":"查询问题","textPreview":"查询问题","textChars":4,"textLines":1,"bbox":[80,122,400,32]}
+{"kind":"textbox","id":"sh/sri5cfyh","slide":38,"text":"建议索引","textPreview":"建议索引","textChars":4,"textLines":1,"bbox":[510,122,390,32]}
+{"kind":"textbox","id":"sh/rqp4jahw","slide":38,"text":"代价","textPreview":"代价","textChars":2,"textLines":1,"bbox":[930,122,230,32]}
+{"kind":"shape","id":"sh/6pg3a5gb","slide":38,"bbox":[70,172,1110,101]}
+{"kind":"textbox","id":"sh/5o7mh0zq","slide":38,"text":"查某课程某学期的教学班","textPreview":"查某课程某学期的教学班","textChars":11,"textLines":1,"bbox":[80,175,400,95]}
+{"kind":"textbox","id":"sh/4nyl8vyl","slide":38,"text":"teaching_class(course_id, term_id)","textPreview":"teaching_class(course_id, term_id)","textChars":34,"textLines":1,"bbox":[510,175,390,95]}
+{"kind":"textbox","id":"sh/jmp4fqh0","slide":38,"text":"写入和存储增加","textPreview":"写入和存储增加","textChars":7,"textLines":1,"bbox":[930,175,230,95]}
+{"kind":"textbox","id":"sh/ilg36lgf","slide":38,"text":"统计某教学班选课人数","textPreview":"统计某教学班选课人数","textChars":10,"textLines":1,"bbox":[80,280,400,95]}
+{"kind":"textbox","id":"sh/hk7md0zu","slide":38,"text":"enrollment(class_id)","textPreview":"enrollment(class_id)","textChars":20,"textLines":1,"bbox":[510,280,390,95]}
+{"kind":"textbox","id":"sh/wjel4vy9","slide":38,"text":"维护索引需要时间","textPreview":"维护索引需要时间","textChars":8,"textLines":1,"bbox":[930,280,230,95]}
+{"kind":"shape","id":"sh/83i5kv65","slide":38,"bbox":[70,382,1110,101]}
+{"kind":"textbox","id":"sh/94rmt07q","slide":38,"text":"检查同课程同学期重复","textPreview":"检查同课程同学期重复","textChars":10,"textLines":1,"bbox":[80,385,400,95]}
+{"kind":"textbox","id":"sh/m10niloz","slide":38,"text":"UNIQUE自动提供相应结构","textPreview":"UNIQUE自动提供相应结构","textChars":14,"textLines":1,"bbox":[510,385,390,95]}
+{"kind":"textbox","id":"sh/n294rqpk","slide":38,"text":"首先表达业务约束","textPreview":"首先表达业务约束","textChars":8,"textLines":1,"bbox":[930,385,230,95]}
+{"kind":"shape","id":"sh/0zilgb69","slide":38,"bbox":[185,535,910,68]}
+{"kind":"textbox","id":"sh/l0rmpg7e","slide":38,"text":"边界","textPreview":"边界","textChars":2,"textLines":1,"bbox":[205,547,870,30]}
+{"kind":"textbox","id":"sh/yx03elo3","slide":38,"text":"索引提高访问速度，但不能替代主键、外键、CHECK或业务唯一约束。","textPreview":"索引提高访问速度，但不能替代主键、外键、CHECK或业务唯一约束。","textChars":33,"textLines":1,"bbox":[205,585,870,6]}
+{"kind":"notes","id":"nt/d9qzc2","slide":38,"text":"109—111分钟。运行07_query_plan.sql。说明小数据量可能仍使用顺序扫描。"}
+{"kind":"slide","id":"sl/5yk575","slide":39,"title":"教师SQL演示清单","textShapes":26}
+{"kind":"shape","id":"sh/0zad8feh","slide":39,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/zy1wfadw","slide":39,"text":"教师SQL演示清单","textPreview":"教师SQL演示清单","textChars":9,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/exsv65wr","slide":39,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/943elkve","slide":39,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/o3uxcfet","slide":39,"text":"06 实践提交","textPreview":"06 实践提交","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/n2lwjad8","slide":39,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/m1sfa5wn","slide":39,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/58ze90vu","slide":39,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/47qd0ve9","slide":39,"text":"39 / 42","textPreview":"39 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"textbox","id":"sh/e9o3yd8f","slide":39,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[75,120,48,36]}
+{"kind":"textbox","id":"sh/faxkri90","slide":39,"text":"00_v01_counterexample.sql","textPreview":"00_v01_counterexample.sql","textChars":25,"textLines":1,"bbox":[145,120,430,38]}
+{"kind":"textbox","id":"sh/0bql0nql","slide":39,"text":"旧模型只能查到Course","textPreview":"旧模型只能查到Course","textChars":13,"textLines":1,"bbox":[610,120,540,38]}
+{"kind":"textbox","id":"sh/1cz2ts76","slide":39,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[75,190,48,36]}
+{"kind":"textbox","id":"sh/2x832x8r","slide":39,"text":"01_schema.sql + 02_seed.sql","textPreview":"01_schema.sql + 02_seed.sql","textChars":27,"textLines":1,"bbox":[145,190,430,38]}
+{"kind":"textbox","id":"sh/nyh4v2pc","slide":39,"text":"建立v0.2并准备两个班","textPreview":"建立v0.2并准备两个班","textChars":12,"textLines":1,"bbox":[610,190,540,38]}
+{"kind":"textbox","id":"sh/ozql4nqh","slide":39,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[75,260,48,36]}
+{"kind":"textbox","id":"sh/p0zmxs72","slide":39,"text":"03_checks.sql","textPreview":"03_checks.sql","textChars":13,"textLines":1,"bbox":[145,260,430,38]}
+{"kind":"textbox","id":"sh/a1836x8n","slide":39,"text":"查看正常数据","textPreview":"查看正常数据","textChars":6,"textLines":1,"bbox":[610,260,540,38]}
+{"kind":"textbox","id":"sh/b214z2p8","slide":39,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[75,330,48,36]}
+{"kind":"textbox","id":"sh/761kn25g","slide":39,"text":"04_negative_same_class.sql","textPreview":"04_negative_same_class.sql","textChars":26,"textLines":1,"bbox":[145,330,430,38]}
+{"kind":"textbox","id":"sh/m5sjuxov","slide":39,"text":"同班重复失败","textPreview":"同班重复失败","textChars":6,"textLines":1,"bbox":[610,330,540,38]}
+{"kind":"textbox","id":"sh/98j2pcn6","slide":39,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[75,400,48,36]}
+{"kind":"textbox","id":"sh/87alw761","slide":39,"text":"05_negative_cross_class.sql","textPreview":"05_negative_cross_class.sql","textChars":27,"textLines":1,"bbox":[145,400,430,38]}
+{"kind":"textbox","id":"sh/z21kj254","slide":39,"text":"跨班重复失败","textPreview":"跨班重复失败","textChars":6,"textLines":1,"bbox":[610,400,540,38]}
+{"kind":"textbox","id":"sh/y18jqxoj","slide":39,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[75,470,48,36]}
+{"kind":"textbox","id":"sh/l4j2lsna","slide":39,"text":"06_negative_fk.sql","textPreview":"06_negative_fk.sql","textChars":18,"textLines":1,"bbox":[145,470,430,38]}
+{"kind":"textbox","id":"sh/k3a1s76p","slide":39,"text":"错误组合外键失败","textPreview":"错误组合外键失败","textChars":8,"textLines":1,"bbox":[610,470,540,38]}
+{"kind":"textbox","id":"sh/byhkfi58","slide":39,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[75,540,48,36]}
+{"kind":"textbox","id":"sh/ad8jmdon","slide":39,"text":"07_query_plan.sql","textPreview":"07_query_plan.sql","textChars":17,"textLines":1,"bbox":[145,540,430,38]}
+{"kind":"textbox","id":"sh/0j6hgjml","slide":39,"text":"观察查询计划","textPreview":"观察查询计划","textChars":6,"textLines":1,"bbox":[610,540,540,38]}
+{"kind":"notes","id":"nt/5yk575","slide":39,"text":"111—113分钟。演示时逐个脚本运行，失败脚本不要批量执行。"}
+{"kind":"slide","id":"sl/4ldvi6","slide":40,"title":"三人小组课堂任务","textShapes":16}
+{"kind":"shape","id":"sh/h87y9sza","slide":40,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/u5gzedgz","slide":40,"text":"三人小组课堂任务","textPreview":"三人小组课堂任务","textChars":8,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/v6pg7ihk","slide":40,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/83exc3yt","slide":40,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/947y58ze","slide":40,"text":"06 实践提交","textPreview":"06 实践提交","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/mhwfadgn","slide":40,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/7i5g3yh8","slide":40,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/sziho7yd","slide":40,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/t0ryhczi","slide":40,"text":"40 / 42","textPreview":"40 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/hofa9s76","slide":40,"bbox":[75,140,1110,98]}
+{"kind":"shape","id":"sh/gn69gn6l","slide":40,"bbox":[90,158,275,55]}
+{"kind":"textbox","id":"sh/f2xs7ip0","slide":40,"text":"A 产品经理＋测试","textPreview":"A 产品经理＋测试","textChars":9,"textLines":1,"bbox":[105,165,245,40]}
+{"kind":"textbox","id":"sh/u1oredof","slide":40,"text":"定义BR-004；准备正常与失败数据","textPreview":"定义BR-004；准备正常与失败数据","textChars":18,"textLines":1,"bbox":[400,150,420,70]}
+{"kind":"textbox","id":"sh/t0fa587u","slide":40,"text":"解释为什么跨班重复应拒绝","textPreview":"解释为什么跨班重复应拒绝","textChars":12,"textLines":1,"bbox":[850,150,300,70]}
+{"kind":"shape","id":"sh/sz69c369","slide":40,"bbox":[75,265,1110,98]}
+{"kind":"shape","id":"sh/7yxs3ip4","slide":40,"bbox":[90,283,275,55]}
+{"kind":"textbox","id":"sh/6x4radoj","slide":40,"text":"B 需求分析师＋架构师","textPreview":"B 需求分析师＋架构师","textChars":11,"textLines":1,"bbox":[105,290,245,40]}
+{"kind":"textbox","id":"sh/dwzahc7e","slide":40,"text":"修改用例；绘制模型差异和关系模式","textPreview":"修改用例；绘制模型差异和关系模式","textChars":16,"textLines":1,"bbox":[400,275,420,70]}
+{"kind":"textbox","id":"sh/cvq9876t","slide":40,"text":"解释UML如何演化","textPreview":"解释UML如何演化","textChars":9,"textLines":1,"bbox":[850,275,300,70]}
+{"kind":"shape","id":"sh/wbil0fi1","slide":40,"bbox":[75,390,1110,98]}
+{"kind":"shape","id":"sh/xcr2tkjm","slide":40,"bbox":[90,408,275,55]}
+{"kind":"textbox","id":"sh/a903y50v","slide":40,"text":"C 项目经理＋程序员","textPreview":"C 项目经理＋程序员","textChars":10,"textLines":1,"bbox":[105,415,245,40]}
+{"kind":"textbox","id":"sh/va9kra1g","slide":40,"text":"编写并运行SQL；整理执行记录","textPreview":"编写并运行SQL；整理执行记录","textChars":15,"textLines":1,"bbox":[400,400,420,70]}
+{"kind":"textbox","id":"sh/87ilwvi5","slide":40,"text":"解释一个约束的作用","textPreview":"解释一个约束的作用","textChars":9,"textLines":1,"bbox":[850,400,300,70]}
+{"kind":"shape","id":"sh/98r2p0jq","slide":40,"bbox":[215,525,850,82]}
+{"kind":"textbox","id":"sh/mlg3ul0z","slide":40,"text":"本次轮换","textPreview":"本次轮换","textChars":4,"textLines":1,"bbox":[235,537,810,30]}
+{"kind":"textbox","id":"sh/n6pknq1k","slide":40,"text":"成员1：A→B　成员2：B→C　成员3：C→A；下一实践继续顺时针轮换。","textPreview":"成员1：A→B　成员2：B→C　成员3：C→A；下一实践继续顺时针轮换。","textChars":36,"textLines":1,"bbox":[235,575,810,20]}
+{"kind":"notes","id":"nt/4ldvi6","slide":40,"text":"113—116分钟。实际小组活动从100分钟开始，本页用于明确岗位交付与抽问。"}
+{"kind":"slide","id":"sl/jmw54v","slide":41,"title":"组间同伴检查","textShapes":16}
+{"kind":"shape","id":"sh/jyl0ra58","slide":41,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/kze1kf6t","slide":41,"text":"组间同伴检查","textPreview":"组间同伴检查","textChars":6,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/l0nitkne","slide":41,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/61wjmpoz","slide":41,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/7m50vu5k","slide":41,"text":"06 实践提交","textPreview":"06 实践提交","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/8ne1oz65","slide":41,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/ton2xkna","slide":41,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/upwjqpov","slide":41,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/vqpkzu5g","slide":41,"text":"41 / 42","textPreview":"41 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"textbox","id":"sh/nix0rmts","slide":41,"text":"需求","textPreview":"需求","textChars":2,"textLines":1,"bbox":[90,130,145,45]}
+{"kind":"textbox","id":"sh/mhozihs7","slide":41,"text":"选择对象是否为TeachingClass；重复范围是否明确","textPreview":"选择对象是否为TeachingClass；重复范围是否明确","textChars":29,"textLines":1,"bbox":[270,130,870,45]}
+{"kind":"shape","id":"sh/9kfitwbi","slide":41,"bbox":[270,190,870,1]}
+{"kind":"textbox","id":"sh/oj6hkrad","slide":41,"text":"UML","textPreview":"UML","textChars":3,"textLines":1,"bbox":[90,216,145,45]}
+{"kind":"textbox","id":"sh/zudgnmtg","slide":41,"text":"Course、Term、TeachingClass、Enrollment关系是否一致","textPreview":"Course、Term、TeachingClass、Enrollment关系是否一致","textChars":42,"textLines":1,"bbox":[270,216,870,45]}
+{"kind":"shape","id":"sh/et4zehsv","slide":41,"bbox":[270,276,870,1]}
+{"kind":"textbox","id":"sh/1wfypcbm","slide":41,"text":"SQL","textPreview":"SQL","textChars":3,"textLines":1,"bbox":[90,302,145,45]}
+{"kind":"textbox","id":"sh/0v6hgra1","slide":41,"text":"主键、外键、NOT NULL和UNIQUE是否保护对应规则","textPreview":"主键、外键、NOT NULL和UNIQUE是否保护对应规则","textChars":29,"textLines":1,"bbox":[270,302,870,45]}
+{"kind":"shape","id":"sh/jqh0z6t0","slide":41,"bbox":[270,362,870,1]}
+{"kind":"textbox","id":"sh/yp8zq1sf","slide":41,"text":"运行","textPreview":"运行","textChars":2,"textLines":1,"bbox":[90,388,145,45]}
+{"kind":"textbox","id":"sh/ulc3y5cn","slide":41,"text":"同班、跨班和错误外键是否真的失败","textPreview":"同班、跨班和错误外键是否真的失败","textChars":16,"textLines":1,"bbox":[270,388,870,45]}
+{"kind":"shape","id":"sh/vmlkrad8","slide":41,"bbox":[270,448,870,1]}
+{"kind":"textbox","id":"sh/g7ul0fud","slide":41,"text":"修改","textPreview":"修改","textChars":2,"textLines":1,"bbox":[90,474,145,45]}
+{"kind":"textbox","id":"sh/h832tkvy","slide":41,"text":"记录发现的问题和修改后Commit","textPreview":"记录发现的问题和修改后Commit","textChars":17,"textLines":1,"bbox":[270,474,870,45]}
+{"kind":"textbox","id":"sh/i9c32pcj","slide":41,"text":"制品：同伴检查表.md或peer-review-v0.2.md","textPreview":"制品：同伴检查表.md或peer-review-v0.2.md","textChars":31,"textLines":1,"bbox":[240,580,800,30]}
+{"kind":"notes","id":"nt/jmw54v","slide":41,"text":"116—118分钟。交换模型与SQL，留下检查意见和修改证据。"}
+{"kind":"slide","id":"sl/orhy1n","slide":42,"title":"GitHub提交与退出标准","textShapes":20}
+{"kind":"shape","id":"sh/9cbid87a","slide":42,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/mpkj2doj","slide":42,"text":"GitHub提交与退出标准","textPreview":"GitHub提交与退出标准","textChars":13,"textLines":1,"bbox":[65,28,990,58]}
+{"kind":"shape","id":"sh/7qt0bip4","slide":42,"bbox":[56,92,1168,2]}
+{"kind":"shape","id":"sh/wfm18n61","slide":42,"bbox":[1090,27,134,34]}
+{"kind":"textbox","id":"sh/hgvihs7m","slide":42,"text":"06 实践提交","textPreview":"06 实践提交","textChars":7,"textLines":1,"bbox":[1098,29,118,28]}
+{"kind":"shape","id":"sh/ud4j6dov","slide":42,"bbox":[56,683,1168,1]}
+{"kind":"textbox","id":"sh/ved0fipg","slide":42,"text":"编程能力提升 · 实践一 · 第03次课","textPreview":"编程能力提升 · 实践一 · 第03次课","textChars":20,"textLines":1,"bbox":[78,687,430,18]}
+{"kind":"textbox","id":"sh/4jm1c76x","slide":42,"text":"选课系统 v0.2","textPreview":"选课系统 v0.2","textChars":9,"textLines":1,"bbox":[548,687,184,18]}
+{"kind":"textbox","id":"sh/5kv2lsni","slide":42,"text":"42 / 42","textPreview":"42 / 42","textChars":7,"textLines":1,"bbox":[1120,687,96,18]}
+{"kind":"shape","id":"sh/pk7uh0vu","slide":42,"bbox":[55,115,610,455]}
+{"kind":"textbox","id":"sh/ozyd8fu9","slide":42,"text":"docs/\n├── decisions/{DEC-001.md, ADR-001-*.md}\n├── requirements/{requirements-v0.1.md, v0.2.md}\n├── models/{usecase, activity, sequence, domain, relational}.puml\n├── reviews/peer-review-v0.2.md\n└── iterations/{v0.1.md, v0.2.md}\ndatabase/{01_schema.sql, 02_seed.sql, 03_model_checks.sql}\nREADME.md","textPreview":"docs/ | ├── decisions/{DEC-001.md, ADR-001-*.md} | ├── requirements/{requirements-v0.1.md, v0.2.md} | ├── models/{usecase, activity, sequ...","textChars":296,"textLines":8,"bbox":[78,135,565,360]}
+{"kind":"textbox","id":"sh/3ypcfado","slide":42,"text":"标签 p1-iter-2-class-term","textPreview":"标签 p1-iter-2-class-term","textChars":23,"textLines":1,"bbox":[100,520,520,30]}
+{"kind":"textbox","id":"sh/2xgv65c3","slide":42,"text":"退出前能够","textPreview":"退出前能够","textChars":5,"textLines":1,"bbox":[715,130,430,35]}
+{"kind":"textbox","id":"sh/dorelkvq","slide":42,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[695,190,48,38]}
+{"kind":"textbox","id":"sh/cnydcfu5","slide":42,"text":"说明Course与TeachingClass区别","textPreview":"说明Course与TeachingClass区别","textChars":24,"textLines":1,"bbox":[757,190,438,42]}
+{"kind":"shape","id":"sh/bmpwjad0","slide":42,"bbox":[757,248,438,1]}
+{"kind":"textbox","id":"sh/qlgva5cf","slide":42,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[695,256,48,38]}
+{"kind":"textbox","id":"sh/tsnu9gvm","slide":42,"text":"从用例指出五个实体","textPreview":"从用例指出五个实体","textChars":9,"textLines":1,"bbox":[757,256,438,42]}
+{"kind":"shape","id":"sh/sred0be1","slide":42,"bbox":[757,314,438,1]}
+{"kind":"textbox","id":"sh/kbidgvmx","slide":42,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[695,322,48,38]}
+{"kind":"textbox","id":"sh/5crep03i","slide":42,"text":"解释一个主键和一个外键","textPreview":"解释一个主键和一个外键","textChars":11,"textLines":1,"bbox":[757,322,438,42]}
+{"kind":"shape","id":"sh/i9gvel4r","slide":42,"bbox":[757,380,438,1]}
+{"kind":"textbox","id":"sh/ja9cnqlc","slide":42,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[695,388,48,38]}
+{"kind":"textbox","id":"sh/szidkvmt","slide":42,"text":"证明跨班重复被拒绝","textPreview":"证明跨班重复被拒绝","textChars":9,"textLines":1,"bbox":[757,388,438,42]}
+{"kind":"shape","id":"sh/t0ret03e","slide":42,"bbox":[757,446,438,1]}
+{"kind":"textbox","id":"sh/6d0vil43","slide":42,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[695,454,48,38]}
+{"kind":"textbox","id":"sh/7e9wrqlo","slide":42,"text":"指出本组同伴检查修改","textPreview":"指出本组同伴检查修改","textChars":10,"textLines":1,"bbox":[757,454,438,42]}
+{"kind":"textbox","id":"sh/g32dof25","slide":42,"text":"下一轮才引入外校学生与共享协议。","textPreview":"下一轮才引入外校学生与共享协议。","textChars":16,"textLines":1,"bbox":[690,580,420,30]}
+{"kind":"textbox","id":"sh/h4bexk3q","slide":42,"text":"Issue、分支和PR可作为过程证据，但本次不设为必交。","textPreview":"Issue、分支和PR可作为过程证据，但本次不设为必交。","textChars":28,"textLines":1,"bbox":[690,615,440,28]}
+{"kind":"notes","id":"nt/orhy1n","slide":42,"text":"118—120分钟。抽问一名成员，再明确课后提交。Issue、分支和PR不在本页设为必交。"}

@@ -1,0 +1,1 @@
+package edu.ynu.practice4.service; public class BusinessException extends RuntimeException{private final String code;public BusinessException(String c,String m){super(m);code=c;}public String getCode(){return code;}}

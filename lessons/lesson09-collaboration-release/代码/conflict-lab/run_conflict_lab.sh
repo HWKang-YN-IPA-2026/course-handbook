@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-source_dir="$(cd "$(dirname "$0")/../../../lesson07-maven-handover/代码/practice-02-maven" && pwd)"
+source_dir="$(cd "$(dirname "$0")/../../../第07次课/代码/practice-02-maven" && pwd)"
 lab_dir="${1:-/private/tmp/practice2-conflict-lab}"
 rm -rf "$lab_dir"; mkdir -p "$lab_dir"; cp -R "$source_dir"/. "$lab_dir"/; rm -rf "$lab_dir/target"
 git -C "$lab_dir" init -q; git -C "$lab_dir" config user.name 'Teacher Demo'; git -C "$lab_dir" config user.email 'teacher-demo@example.invalid'

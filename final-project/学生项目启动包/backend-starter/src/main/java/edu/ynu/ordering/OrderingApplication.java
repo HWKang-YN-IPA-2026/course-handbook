@@ -1,0 +1,1 @@
+package edu.ynu.ordering; import org.springframework.boot.*; import org.springframework.boot.autoconfigure.SpringBootApplication; @SpringBootApplication public class OrderingApplication{public static void main(String[]a){SpringApplication.run(OrderingApplication.class,a);}}

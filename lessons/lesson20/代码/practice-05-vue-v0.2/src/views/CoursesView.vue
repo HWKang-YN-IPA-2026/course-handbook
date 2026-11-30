@@ -1,0 +1,1 @@
+<script setup>const courses=[{code:'DB',name:'数据库'},{code:'SE',name:'软件工程'}]</script><template><section><h2>课程列表</h2><ul><li v-for="c in courses" :key="c.code">{{c.code}} · {{c.name}}</li></ul></section></template>

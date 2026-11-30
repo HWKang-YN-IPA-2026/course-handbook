@@ -1,0 +1,1 @@
+package edu.ynu.practice4.repository; import edu.ynu.practice4.entity.AcademicTerm; import org.springframework.data.jpa.repository.JpaRepository; public interface TermRepository extends JpaRepository<AcademicTerm,String>{}

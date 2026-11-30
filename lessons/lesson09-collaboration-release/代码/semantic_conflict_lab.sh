@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-src="$(cd "$(dirname "$0")/../../lesson07-maven-handover/代码/practice-02-maven" && pwd)"; lab="${1:-/private/tmp/practice2-semantic-conflict}"
+src="$(cd "$(dirname "$0")/../../第07次课/代码/practice-02-maven" && pwd)"; lab="${1:-/private/tmp/practice2-semantic-conflict}"
 rm -rf "$lab"; mkdir -p "$lab"; cp -R "$src"/. "$lab"/; rm -rf "$lab/target"
 git -C "$lab" init -q; git -C "$lab" config user.name 'Teacher Demo'; git -C "$lab" config user.email teacher-demo@example.invalid; git -C "$lab" add .; git -C "$lab" commit -qm 'build: baseline'
 git -C "$lab" switch -qc feature/capacity-rule; sed -i.bak 's/enrolled == capacity/enrolled >= capacity - 1/' "$lab/src/main/java/edu/ynu/practice2/EnrollmentPolicy.java"; rm "$lab"/src/main/java/edu/ynu/practice2/*.bak; git -C "$lab" commit -qam 'feat: reserve the last seat'

@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: ${P4_DB_URL:jdbc:postgresql://localhost:5432/practice45}
+    username: ${P4_DB_USER:${USER:postgres}}
+    password: ${P4_DB_PASSWORD:}
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false

@@ -1,0 +1,1 @@
+import{describe,it,expect}from'vitest';import{errorMessage}from'./api.js';describe('api errors',()=>it('uses backend business message',()=>expect(errorMessage({response:{data:{message:'class is full'}}})).toBe('class is full')));

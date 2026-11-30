@@ -1,0 +1,1 @@
+package edu.ynu.practice4.repository; import edu.ynu.practice4.entity.Student; import org.springframework.data.jpa.repository.JpaRepository; public interface StudentRepository extends JpaRepository<Student,String>{}

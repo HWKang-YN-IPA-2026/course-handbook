@@ -1,0 +1,19 @@
+@startuml
+start
+:把业务问题写成预期结果;
+:SELECT确认目标行和当前值;
+if (目标范围正确?) then (是)
+  :BEGIN;
+  :执行INSERT / UPDATE / DELETE;
+  :用RETURNING或SELECT复查;
+  if (结果符合预期?) then (是)
+    :COMMIT;
+  else (否)
+    :ROLLBACK;
+  endif
+else (否)
+  :修正WHERE或测试数据;
+endif
+:保存命令、结果和Commit;
+stop
+@enduml

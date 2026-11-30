@@ -1,0 +1,1 @@
+import{describe,it,expect}from'vitest';import{validateLogin}from'./login.js';describe('login',()=>{it('rejects bad student number',()=>expect(validateLogin('x')).toBeTruthy());it('accepts S001',()=>expect(validateLogin('S001')).toBe(''))});

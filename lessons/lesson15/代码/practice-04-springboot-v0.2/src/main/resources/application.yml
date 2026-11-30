@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: ${P4_DB_URL:jdbc:postgresql://localhost:5432/practice45}
+    username: ${P4_DB_USER:${USER:postgres}}
+    password: ${P4_DB_PASSWORD:}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  jackson:
+    default-property-inclusion: non_null
+management.endpoints.web.exposure.include: health,info
+server.port: ${P4_PORT:8080}

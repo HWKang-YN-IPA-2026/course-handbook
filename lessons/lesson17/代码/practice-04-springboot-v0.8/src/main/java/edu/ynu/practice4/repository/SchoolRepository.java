@@ -1,0 +1,1 @@
+package edu.ynu.practice4.repository; import edu.ynu.practice4.entity.School; import org.springframework.data.jpa.repository.JpaRepository; public interface SchoolRepository extends JpaRepository<School,String>{}
