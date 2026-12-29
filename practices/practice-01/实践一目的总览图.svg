@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">实践一的目的</title>
+  <desc id="desc">通过五轮需求逐步揭示和系统持续演化，把模糊的自然语言业务问题转化为需求、模型、数据库、程序和测试相互印证的可验证、可发布软件版本。</desc>
+  <defs>
+    <filter id="shadow" x="-10%" y="-15%" width="120%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#17243a" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#c04c68"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#fbfaf8"/>
+  <rect x="0" y="0" width="22" height="900" fill="#c04c68"/>
+
+  <text x="92" y="90" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="52" font-weight="700" fill="#23324a">实践一的目的</text>
+  <text x="92" y="142" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="25" fill="#6b7280">在需求逐步揭示中，让需求、模型、数据、代码和测试同步演化</text>
+
+  <g filter="url(#shadow)">
+    <rect x="92" y="225" width="270" height="340" rx="22" fill="#23324a"/>
+    <rect x="122" y="256" width="86" height="34" rx="17" fill="#c04c68"/>
+    <text x="165" y="280" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#ffffff">输入</text>
+    <text x="122" y="345" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#ffffff">业务问题</text>
+    <text x="122" y="395" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" fill="#dbe4f1">“用户需要登录”</text>
+    <line x1="122" y1="432" x2="316" y2="432" stroke="#718096" stroke-width="2"/>
+    <text x="122" y="474" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" fill="#f4dce3">表述模糊</text>
+    <text x="122" y="509" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" fill="#f4dce3">边界与规则未定义</text>
+    <text x="122" y="544" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" fill="#f4dce3">不能直接证明正确</text>
+  </g>
+
+  <line x1="382" y1="395" x2="445" y2="395" stroke="#c04c68" stroke-width="6" marker-end="url(#arrow)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="474" y="205" width="700" height="380" rx="24" fill="#ffffff" stroke="#ead6dc" stroke-width="2"/>
+    <text x="824" y="259" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#23324a">五轮迭代完成一次软件开发闭环</text>
+
+    <g>
+      <rect x="506" y="300" width="112" height="214" rx="18" fill="#f7ecef"/>
+      <circle cx="540" cy="339" r="21" fill="#c04c68"/><text x="540" y="347" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">02</text>
+      <text x="522" y="393" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#23324a">需求</text>
+      <text x="522" y="426" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#23324a">验收</text>
+      <text x="522" y="476" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#596579">说清规则</text>
+    </g>
+    <line x1="625" y1="407" x2="632" y2="407" stroke="#c04c68" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <g>
+      <rect x="636" y="300" width="112" height="214" rx="18" fill="#f4f1f2"/>
+      <circle cx="670" cy="339" r="21" fill="#c04c68"/><text x="670" y="347" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">03</text>
+      <text x="652" y="393" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#23324a">模型</text>
+      <text x="652" y="426" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#23324a">约束</text>
+      <text x="652" y="476" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#596579">表达结构</text>
+    </g>
+    <line x1="755" y1="407" x2="762" y2="407" stroke="#c04c68" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <g>
+      <rect x="766" y="300" width="112" height="214" rx="18" fill="#f7ecef"/>
+      <circle cx="800" cy="339" r="21" fill="#c04c68"/><text x="800" y="347" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">04</text>
+      <text x="782" y="393" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#23324a">SQL</text>
+      <text x="782" y="426" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#23324a">证据</text>
+      <text x="782" y="476" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#596579">验证数据</text>
+    </g>
+    <line x1="885" y1="407" x2="892" y2="407" stroke="#c04c68" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <g>
+      <rect x="896" y="300" width="112" height="214" rx="18" fill="#f4f1f2"/>
+      <circle cx="930" cy="339" r="21" fill="#c04c68"/><text x="930" y="347" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">05</text>
+      <text x="912" y="393" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#23324a">JDBC</text>
+      <text x="912" y="426" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#23324a">事务</text>
+      <text x="912" y="476" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#596579">实现规则</text>
+    </g>
+    <line x1="1015" y1="407" x2="1022" y2="407" stroke="#2f826c" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <g>
+      <rect x="1026" y="300" width="112" height="214" rx="18" fill="#e7f2ee"/>
+      <circle cx="1060" cy="339" r="21" fill="#2f826c"/><text x="1060" y="347" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">06</text>
+      <text x="1042" y="393" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#23324a">回归</text>
+      <text x="1042" y="426" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#23324a">发布</text>
+      <text x="1042" y="476" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#40685d">固定版本</text>
+    </g>
+  </g>
+
+  <line x1="1194" y1="395" x2="1242" y2="395" stroke="#c04c68" stroke-width="6" marker-end="url(#arrow)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="1270" y="225" width="244" height="340" rx="22" fill="#2f826c"/>
+    <rect x="1300" y="256" width="86" height="34" rx="17" fill="#ffffff" fill-opacity="0.2"/>
+    <text x="1343" y="280" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#ffffff">输出</text>
+    <text x="1300" y="345" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#ffffff">稳定 v1.0</text>
+    <text x="1300" y="397" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" fill="#e7f6f1">需求能够验证</text>
+    <text x="1300" y="434" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" fill="#e7f6f1">模型能够解释</text>
+    <text x="1300" y="471" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" fill="#e7f6f1">系统能够复现</text>
+    <text x="1300" y="508" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" fill="#e7f6f1">变化不会破坏旧功能</text>
+  </g>
+
+  <rect x="92" y="650" width="1422" height="146" rx="22" fill="#f1e6e9"/>
+  <text x="126" y="704" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#23324a">判断是否真正完成：每个业务事实都必须贯穿需求、模型、数据库、代码和测试</text>
+  <text x="126" y="754" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="23" fill="#4b5563">新需求为何改变旧设计？数据库如何约束规则？程序如何处理失败与并发？新增场景和全部旧场景是否同时通过？</text>
+
+  <text x="1512" y="854" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#8a9099">实践一｜需求、模型、数据、实现与验收</text>
+</svg>

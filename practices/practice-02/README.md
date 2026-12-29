@@ -23,9 +23,9 @@
 
 | 课次 | 版本 | 触发问题 | 阶段目标 | 细节入口 |
 |---|---|---|---|---|
-| 第07次课 | P2-v0.1 | 新负责人无法复现 | 岗位交接、任务分解、Maven构建、故障恢复和同伴复现 | [阶段说明](../../lessons/lesson07-maven-handover/阶段说明.md) |
-| 第08次课 | P2-v0.2 | 并行修改无法说明提交边界 | 配置基线、Git状态判断、Issue、分支、原子Commit和安全同步 | [阶段说明](../../lessons/lesson08-git-configuration/阶段说明.md) |
-| 第09次课 | practice-2-v1.0 | 多分支不能证明可合并发布 | PR、Review、冲突恢复、全量回归和发布固定 | [阶段说明](../../lessons/lesson09-collaboration-release/阶段说明.md) |
+| 第07次课 | P2-v0.1 | 新负责人无法复现 | 岗位交接、任务分解、Maven构建、故障恢复和同伴复现 | [阶段说明](../../lessons/lesson07-maven-handover/实践二阶段说明.md) |
+| 第08次课 | P2-v0.2 | 并行修改无法说明提交边界 | 配置基线、Git状态判断、Issue、分支、原子Commit和安全同步 | [阶段说明](../../lessons/lesson08-git-configuration/实践二阶段说明.md) |
+| 第09次课 | practice-2-v1.0 | 多分支不能证明可合并发布 | PR、Review、冲突恢复、全量回归和发布固定 | [阶段说明](../../lessons/lesson09-collaboration-release/实践二阶段说明.md) |
 
 ## 保存与维护规则
 

@@ -11,7 +11,9 @@
 | 总学时 | 48学时 |
 | 学时构成 | 讲授14学时、演示12学时、实践22学时 |
 | 先修课程 | 高级语言程序设计、面向对象程序设计与实践 |
-| 主要技术栈 | Java、MySQL、Maven、Git、JPA、Spring Boot、OpenAPI、Vue 3、Vite、Axios |
+| 主要技术栈 | Java、MySQL、PostgreSQL等关系数据库、Maven、Git、JPA、Spring Boot、OpenAPI、Vue 3、Vite、Axios |
+
+> 数据库环境可根据课程现有制品和机房条件选用MySQL、PostgreSQL等关系数据库，不要求学生同时使用多种数据库。同一实践内的数据库、JDBC驱动、SQL脚本、JPA配置和验收环境必须保持一致。
 
 > 说明：学生尚未修读“数据库原理”和“数据结构与算法”，因此本课程不将其列为先修课程，并在第一章增加关系数据库、数据表设计和SQL基础内容。本课程不设置AI辅助编程教学要求，所有教学活动均可在学校现有开发环境下完成。
 
@@ -25,7 +27,7 @@
 
 ### 课程目标1：开发工具与框架应用
 
-能够配置和使用IntelliJ IDEA、DataGrip、MySQL、Maven、Git、JPA、Spring Boot、OpenAPI、Vue 3、Vite和Axios，完成基本的软件项目开发。
+能够配置和使用IntelliJ IDEA、DataGrip、MySQL、PostgreSQL等关系数据库、Maven、Git、JPA、Spring Boot、OpenAPI、Vue 3、Vite和Axios，完成基本的软件项目开发。
 
 ### 课程目标2：数据库设计与数据访问
 
@@ -82,7 +84,7 @@
 
 ## 教学目标
 
-- 熟悉IntelliJ IDEA、DataGrip和MySQL的基本操作；
+- 熟悉IntelliJ IDEA、DataGrip以及MySQL、PostgreSQL等关系数据库的基本操作；
 - 理解关系数据库、数据表、字段、记录和数据类型等基本概念；
 - 能够根据简单业务需求设计数据表；
 - 能够定义主键、外键和必要约束；
@@ -93,7 +95,7 @@
 ## 教学内容
 
 1. 课程介绍、项目任务和开发规范；
-2. IntelliJ IDEA、DataGrip和MySQL环境配置；
+2. IntelliJ IDEA、DataGrip以及MySQL、PostgreSQL等关系数据库的环境配置；
 3. 关系数据库的基本概念；
 4. 数据库、数据表、字段、记录和数据类型；
 5. 实体、属性及实体之间的简单关系；
@@ -428,7 +430,7 @@
 
 ### 参考资料
 
-1. MySQL官方文档；
+1. MySQL、PostgreSQL等关系数据库的官方文档；
 2. Maven官方文档；
 3. Git官方文档；
 4. Jakarta Persistence规范及Hibernate文档；
